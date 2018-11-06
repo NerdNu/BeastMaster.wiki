@@ -25,3 +25,11 @@ The BeastMaster command interface strives to be as uniform as possible, to make 
  * `/beast-<noun> remove ...` will remove a _\<noun\>_ from that collection.
  * `/beast-<noun> list` lists all entries in the collection.
  * `/beast-<noun> add-<other-noun> ...` will add an element of type <other-noun> (in the `/beast-loot add-drop` example above, that would be_drop_) where _\<noun\>_ is the kind of thing that can contain other things (in this case, a _Loot Table_ contains _drops_).
+
+
+## General Commands
+
+ * `/beastmaster reload` - Reload the plugin configuration.
+
+***
+Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Overview](https://github.com/NerdNu/BeastMaster/wiki/Overview) ⬩ Next: [Zones](https://github.com/NerdNu/BeastMaster/wiki/Zones)
