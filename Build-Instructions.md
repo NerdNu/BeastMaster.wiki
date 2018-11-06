@@ -30,4 +30,4 @@ mvn install:install-file -DgroupId=net.sothatsit -DartifactId=blockstore \
      Run the above command somewhere else.
 
 ***
-Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Configuration and Permissions](https://github.com/NerdNu/BeastMaster/wiki/Configuration-and-Permissions) ⬩ Next: [Build Instructions](https://github.com/NerdNu/BeastMaster/wiki/Design-Aesthetics)
+Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Configuration and Permissions](https://github.com/NerdNu/BeastMaster/wiki/Configuration-and-Permissions) ⬩ Next: [Design Aesthetics](https://github.com/NerdNu/BeastMaster/wiki/Design-Aesthetics)
