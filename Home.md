@@ -44,10 +44,10 @@ For example:
 
 The BeastMaster command interface strives to be as uniform as possible, to make it easy to learn. To that end, verbs tend to do similar things, regardless of which command implements them:
 
- * `/beast-<noun> add ...` will add a new _<noun>_ to the collection of them managed by BeastMaster.
- * `/beast-<noun> remove ...` will remove a _<noun>_ from that collection.
+ * `/beast-<noun> add ...` will add a new _\<noun\>_ to the collection of them managed by BeastMaster.
+ * `/beast-<noun> remove ...` will remove a _\<noun\>_ from that collection.
  * `/beast-<noun> list` lists all entries in the collection.
- * `/beast-<noun> add-<other-noun> ...` will add an element of type <other-noun> (in the `/beast-loot add-drop` example above, that would be_drop_) where _<noun>_ is the kind of thing that can contain other things (in this case, a _Loot Table_ contains _drops_).
+ * `/beast-<noun> add-<other-noun> ...` will add an element of type <other-noun> (in the `/beast-loot add-drop` example above, that would be_drop_) where _\<noun\>_ is the kind of thing that can contain other things (in this case, a _Loot Table_ contains _drops_).
 
 
 ## BeastMaster Design Aesthetics
