@@ -1,1 +1,1 @@
-[Home]() ◆ [Overview]() ◆ [Zones]() ◆ [Items]() ◆ [Mobs]() ◆ [Loot Tables]() ◆ [Items]()
+[Home]() ⬩ [Overview]() ⬩ [Zones]() ⬩ [Items]() ⬩ [Mobs]() ⬩ [Loot Tables]() ⬩ [Items]()
