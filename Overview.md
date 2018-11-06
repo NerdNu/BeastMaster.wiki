@@ -16,3 +16,6 @@ BeastMaster's behaviour is defined in terms of the following concepts:
  * Items - these are items that can be dropped by a mob, or a block, and picked up by a player.
  * Loot Tables - assign random probabilities to the spawning of Mobs or Items.
  * Objectives - these are simple quests that the player must fulfil by travelling to a location.
+
+***
+Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Next: [Overview](https://github.com/NerdNu/BeastMaster/wiki/Overview)
