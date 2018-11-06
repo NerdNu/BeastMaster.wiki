@@ -13,3 +13,6 @@ A lot of plugins require that the administrator edit a configuration file of som
  * Sometimes, for brevity, plugin designers will opt to wedge a custom configuration language into YAML strings. These languages tend to be poorly documented. Typically, there is usually no EBNF specification of what constitutes valid syntax.
 
 By contrast, mutating the configuration by commands ensures that each small change is validated by plugin code, rather than at some far future point by a generic configuration parser. Which is not to say that configuring BeastMaster only with commands does not have any drawbacks: the chief disadvantage is that it is difficult to visualise a complex configuration as text seen through the limited-size window of the Minecraft chat box. A possible remedy would be to have BeastMaster generate a web page summarising the configuration after each change.
+
+***
+Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Build Instructions](https://github.com/NerdNu/BeastMaster/wiki/Build-Instructions)
