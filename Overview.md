@@ -1,4 +1,4 @@
-# High-Level Overview of Features
+## High-Level Overview of Features
 
 BeastMaster is a plugin that can change:
 
@@ -7,7 +7,7 @@ BeastMaster is a plugin that can change:
 
 BeastMaster also supports a simple quest objective, which is fulfilled by the player going to specified coordinates within a time limit.
 
-# BeastMaster Concepts
+## BeastMaster Concepts
 
 BeastMaster's behaviour is defined in terms of the following concepts:
 
