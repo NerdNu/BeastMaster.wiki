@@ -28,3 +28,6 @@ mvn install:install-file -DgroupId=net.sothatsit -DartifactId=blockstore \
    ```
    * NOTE: Maven gets confused by the presence of a `pom.xml` file in the current working directory. 
      Run the above command somewhere else.
+
+***
+Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Configuration and Permissions](https://github.com/NerdNu/BeastMaster/wiki/Configuration-and-Permissions) ⬩ Next: [Build Instructions](https://github.com/NerdNu/BeastMaster/wiki/Design-Aesthetics)
