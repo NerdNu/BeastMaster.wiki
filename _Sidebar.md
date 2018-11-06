@@ -8,5 +8,6 @@
  1. [Items](https://github.com/NerdNu/BeastMaster/wiki/Items)
  1. [Loot Tables](https://github.com/NerdNu/BeastMaster/wiki/Loot-Tables)
  1. [Objectives](https://github.com/NerdNu/BeastMaster/wiki/Objectives)
+ 1. [Permissions](https://github.com/NerdNu/BeastMaster/wiki/Permissions)
  1. [Design Aesthetics](https://github.com/NerdNu/BeastMaster/wiki/Design-Aesthetics)
 
