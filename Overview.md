@@ -18,4 +18,4 @@ BeastMaster's behaviour is defined in terms of the following concepts:
  * Objectives - these are simple quests that the player must fulfil by travelling to a location.
 
 ***
-Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Next: [Overview](https://github.com/NerdNu/BeastMaster/wiki/Overview)
+Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Next: [Command Interface](https://github.com/NerdNu/BeastMaster/wiki/Command-Interface)
