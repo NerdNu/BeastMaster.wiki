@@ -13,4 +13,4 @@
 
 
 ***
-Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Objectives](https://github.com/NerdNu/BeastMaster/wiki/Objectives) ⬩ Next: [Build Instructions](https://github.com/NerdNu/BeastMaster/wiki/Design-Aesthetics)
+Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Objectives](https://github.com/NerdNu/BeastMaster/wiki/Objectives) ⬩ Next: [Build Instructions](https://github.com/NerdNu/BeastMaster/wiki/Build-Instructions)
