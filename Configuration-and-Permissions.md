@@ -10,8 +10,14 @@
 ## Permissions
 
 | Permission | Default | Description | Children |
-| :---       | :---    | :---        | :--- |
-| `beastmaster.admin` | `op` | Permission to administer the plugin (run `/beastmaster reload`). | `beastmaster.zone`, `beastmaster.item`, `beastmaster.loot`, `beastmaster.mob`, `beastmaster.obj`, all `true` |
+| :---       | :---    | :---        | :---     |
+| `beastmaster.console` | `op` | Permission to administer the plugin. This permission only makes sense for those with console access. | |
+| `beastmaster.zone` | `op` | Permission to use the `/beast-zone` command. | |
+| `beastmaster.item` | `op` | Permission to use the `/beast-item` command. | |
+| `beastmaster.loot` | `op` | Permission to use the `/beast-loot` command. | |
+| `beastmaster.mob` | `op` | Permission to use the `/beast-mob` command. | |
+| `beastmaster.obj` | `op` | Permission to use the `/beast-obj` command. | |
+| `beastmaster.admin` | `op` | Permission to use all commands except those requiring console access. | `beastmaster.zone`, `beastmaster.item`, `beastmaster.loot`, `beastmaster.mob`, `beastmaster.obj`, all `true` |
 
 ***
 Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Objectives](https://github.com/NerdNu/BeastMaster/wiki/Objectives) ⬩ Next: [Build Instructions](https://github.com/NerdNu/BeastMaster/wiki/Build-Instructions)
