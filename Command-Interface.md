@@ -66,7 +66,7 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
      * `/beast-item list` - List all item types.
      * `/beast-item name [<text>]` - Set the displayed name of the item in the player's main hand, including colour codes beginning with '&'. Omitting text clears the name.
      * `/beast-item lore [<text>]` - Set the lore of the item in the player's main hand. Omitting text clears the lore. Multiple lines can be separated by the pipe symbol, '|'. Doubling up the pipe (i.e. '||') inserts a single pipe character.
-   * Permission: beastmaster.item
+   * Permission: `beastmaster.item`
 
 
 ## Loot Table Commands
@@ -79,7 +79,8 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
      * `/beast-loot remove <loot-id>` - Remove the definition of the specified loot table.
      * `/beast-loot info <loot-id>` - Describe the specified loot table.
      * `/beast-loot list` - List all loot tables.
-     * `/beast-loot add-drop <loot-id> <drop-type> [<id>] <percentage-chance> [<min>] [<max>]` - Create or modify a drop in the loot table.
+     * `/beast-loot add-drop <loot-id> <drop-type> [<id>] <percentage-chance> [<min>] [<max>]`
+       * Create or modify a drop in the loot table.
        * The `<drop-type>` can be nothing, default, item or mob; item and mob types require the `<id>` of the item or mob type to be specified.
        * `<percentage-chance>` is probability of the drop from 0.0 to 100.0.
        * `<min>` is the number of dropped items or mobs, and defaults to 1.
@@ -87,7 +88,8 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
      * `/beast-loot remove-drop <loot-id> <id>` - Remove the specified drop from the possible drops in the loot table.
      * `/beast-loot list-drops <loot-id>` - List all possible drops from this loot table.
      * `/beast-loot single <loot-id> <yes-or-no>` - Specifies whether the loot table will drop a single drop or multiple independent drops. 
-       * If yes, a single drop will be selected to drop and drop chances are interpreted as relative preference weights. If no, multiple drops may drop, according to their drop chances.
+       * If yes, a single drop will be selected to drop and drop chances are interpreted as relative preference weights.
+       * If no, multiple drops may drop, according to their drop chances.
      * `/beast-loot objective <loot-id> <item-id> (<obj-id>|none)` - Signify that this drop causes an objective to spawn, or not if the objective ID is "none". Only item drops can trigger an objective.
      * `/beast-loot logged <loot-id> <item-id> <yes-or-no>` - Enables or disables logging of this drop in the console.
      * `/beast-loot sound <loot-id> <item-id> <sound> [<range> <pitch>]` - Signify that this drop causes a sound to play. 
@@ -105,10 +107,10 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
 
  * `/beast-mob` - Configure mobs.
    * Usage:
-      * `/beast-mob help1 - Show usage help.
+      * `/beast-mob help` - Show usage help.
       * `/beast-mob add <mob-id> <parent-id>` - Define a new mob type as a subtype of the specified parent mob type. Mob type IDs are case insensitive, and all Bukkit API mob types are pre-defined with underscores omitted from their names. 
       * `/beast-mob remove <mob-id>` - Remove the definition of the specified mob type.
-      * `/beast-mob list§f - List all mob types.
+      * `/beast-mob list` - List all mob types.
       * `/beast-mob info <mob-id>` - Describe the specified mob type.
       * `/beast-mob get <mob-id> <property>` - Get the configured value of the specified property of the mob type.
       * `/beast-mob set <mob-id> <property> <value>` - Set the configured value of the specified property of the mob type. The value "default" sets the property to that inherited from the parent mob type.
