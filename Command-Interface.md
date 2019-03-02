@@ -44,12 +44,12 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
      * `/beast-zone help` - Show usage help.
      * `/beast-zone add <zone-id> <world>` - Add a new zone in the specified world.
      * `/beast-zone remove <zone-id>` - Remove the definition of the specified zone.
-     * `/beast-zone square <zone-id> <x> <z> <radius>` - Set the square bounds of the zone to be a square centred on (x,z) with the specified radius (half side-length).
+     * `/beast-zone square <zone-id> <x> <z> <radius>` - Set the bounds of the zone to be a square centred on (x,z) with the specified radius (half side-length).
      * `/beast-zone list` - List all zones.
      * `/beast-zone replace-mob <zone-id> <entity-type> <loot-id>` - Set the loot table that defines replacement of newly spawned mobs of the specified entity type in this zone. Use `none` as the loot table to disable replacement of a mob.
      * `/beast-zone list-replacements <zone-id>` - List the loot tables responsible for defining mob replacements in the specified zone.
      * `/beast-zone add-block <zone-id> <material> <loot-id>` - Add a block type to watch for break events. When a block of the specified material is broken, consult the specified loot table to see what drops. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
-     * `/beast-zone remove-block <zone-id> <material>` - Remove the custom loot drop for the specified block type. [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+     * `/beast-zone remove-block <zone-id> <material>` - Remove the custom loot drop for the specified block type. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
      * `/beast-zone list-blocks <zone-id>` - List all block types in the zone that drop special loot, and their corresponding loot tables.
    * Permission: `beastmaster.zone`
 
