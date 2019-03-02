@@ -9,8 +9,9 @@
 
 ## Permissions
 
- * `beastmaster.admin` - Permission to administer the plugin (run `/beastmaster reload`).
-
+| Permission | Default | Description | Children |
+| :---       | :---    | :---        | :--- |
+| `beastmaster.admin` | `op` | Permission to administer the plugin (run `/beastmaster reload`). | `beastmaster.zone`, `beastmaster.item`, `beastmaster.loot`, `beastmaster.mob`, `beastmaster.obj`, all `true` |
 
 ***
 Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Objectives](https://github.com/NerdNu/BeastMaster/wiki/Objectives) ⬩ Next: [Build Instructions](https://github.com/NerdNu/BeastMaster/wiki/Build-Instructions)
