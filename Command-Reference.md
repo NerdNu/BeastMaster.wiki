@@ -1,5 +1,11 @@
 ## Contents
 
+ 1. [Zone Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#zone-commands)
+ 1. [Item Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#item-commands)
+ 1. [Loot Table Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#loot-table-commands)
+ 1. [Mob Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#mob-commands)
+ 1. [Objective Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#objective-commands)
+ 1. [Administrative Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#administrative-commands)
 
 
 ## Zone Commands
