@@ -1,3 +1,7 @@
+## Contents
+
+
+
 ## Zone Commands
 
 Note: BeastMaster's zone support is currently incomplete and only works correctly for a single zone in a given world. A later version will support subdivision of zones into smaller volumes.
