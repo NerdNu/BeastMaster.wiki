@@ -65,6 +65,21 @@ Finally, we test the mob by spawning it at the current location:
 
 ## Example: Attack Potions Applied to a Mob
 
+The `attack-potions` property of custom mobs specifies the ID of a Potion Set that imparts effects on the victim of a custom mob's attacks. The potions are applied both when the mob directly strikes a player and when a projectile fired by the mob damages a player.
+
+First, let's create a potion set containing the attack potions:
+
+    /beast-potion add wasp-attacks
+    /beast-potion add-potion wasp-attacks 50 30 weakness 1
+    /beast-potion add-potion wasp-attacks 50 30 confusion 4
+    /beast-potion add-potion wasp-attacks 25 10 poison 1
+
+The attacks include a 50% chance of 30 seconds of weakness, a 50% chance of 30 seconds of confusion and a 25% chance of 10 seconds of poison. Note that these probabilities are independent, meaning that none, all or just some of these potion effects could be applied in a single strike.
+
+Then we configure the wasp to use the potion set and spawn a test mob:
+
+    /beast-mob set wasp attack-potions wasp-attacks
+    /beast-mob spawn wasp here
 
 
 ***
