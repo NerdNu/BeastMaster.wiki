@@ -17,9 +17,9 @@ For a custom mob to utilise a Potion Set, you must set its `potion-buffs` and/or
  * `/beast-potion list` - List all potion sets.
  * `/beast-potion info <potion-set-id>` - Describe the specified potion set.
  * `/beast-potion add-potion <potion-set-id> <percentage-chance> <seconds> <potion-type> <amplifier> [<particles>] [<ambient>] [<icon>]`
-   - Add or modify a potion in the set. Within any potion set, the <potion-type> is unique, so adding a new potion of the same type as an existing one overrides the latter.
+   - Add or modify a potion in the set. Within any potion set, the `<potion-type>` is unique, so adding a new potion of the same type as an existing one overrides the latter.
      - `<seconds>` is the duration of the potion effect, or "inf" to signify infinite duration.
-     - `<potion-type>` is the effect type, e.g. BLINDNESS.
+     - `<potion-type>` is the effect type, e.g. `BLINDNESS`.
      - `<amplifier>` is the potion level, starting at 1.
      - `<particles>` (yes/no/y/n/true/false/t/f/on/off) specifies whether particles should be visible.
      - `<ambient>` (yes/no/y/n/true/false/t/f/on/off) specifies whether the potion is "ambient" (like a beacon). Ambient potion effects have less obtrusive particles.
