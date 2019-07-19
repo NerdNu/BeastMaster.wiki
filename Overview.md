@@ -15,6 +15,7 @@ BeastMaster's behaviour is defined in terms of the following concepts:
  * Mobs - these are custom creatures, created by adding configuration to a vanilla Minecraft mob.
  * Items - these are items that can be dropped by a mob, or a block, and picked up by a player.
  * Loot Tables - assign random probabilities to the spawning of Mobs or Items.
+ * Potions Sets - randomly select potion effects to apply to mobs or players.
  * Objectives - these are simple quests that the player must fulfil by travelling to a location.
 
 ***
