@@ -81,6 +81,14 @@ Then we configure the wasp to use the potion set and spawn a test mob:
     /beast-mob set wasp attack-potions wasp-attacks
     /beast-mob spawn wasp here
 
+If, for example, you wanted to apply all the same potions to every arrow fired by a vanilla Minecraft skeleton, you could do the following:
+
+    /beast-mob set skeleton attack-potions wasp-attacks
+
+and of course, you can get skeletons back to normal with:
+
+    /beast-mob clear skeleton attack-potions
+
 
 ***
 Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Loot Tables](https://github.com/NerdNu/BeastMaster/wiki/Loot-Tables) ⬩ Next: [Command Interface](https://github.com/NerdNu/BeastMaster/wiki/Objectives)
