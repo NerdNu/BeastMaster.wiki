@@ -7,6 +7,7 @@
  1. [Mobs](https://github.com/NerdNu/BeastMaster/wiki/Mobs)
  1. [Items](https://github.com/NerdNu/BeastMaster/wiki/Items)
  1. [Loot Tables](https://github.com/NerdNu/BeastMaster/wiki/Loot-Tables)
+ 1. [Potion Sets](https://github.com/NerdNu/BeastMaster/wiki/Potion-Sets)
  1. [Objectives](https://github.com/NerdNu/BeastMaster/wiki/Objectives)
  1. [Command Reference](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference)
  1. [Configuration and Permissions](https://github.com/NerdNu/BeastMaster/wiki/Configuration-and-Permissions)
