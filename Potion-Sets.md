@@ -31,7 +31,7 @@ You can type `/beast-potion add-potion` to list available potion types. As of Mi
 
 ## Example: Potion Buffs Applied to a Mob
 
-Let's create a `wasp` mob from an invisible Vex wearing a custom player head. 
+Let's create a `wasp` mob from an invisible vex wearing a custom player head. 
 
 Firstly, define items for the wasp to wear as its head and wings, while holding the custom head and a set of elytras, respectively:
 
