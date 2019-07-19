@@ -31,6 +31,37 @@ You can type `/beast-potion add-potion` to list available potion types. As of Mi
 
 ## Example: Potion Buffs Applied to a Mob
 
+Let's create a `wasp` mob from an invisible Vex wearing a custom player head. 
+
+Firstly, define items for the wasp to wear as its head and wings, while holding the custom head and a set of elytras, respectively:
+
+    /beast-item define wasp-head
+    /beast-item define elytras 
+
+Firstly, we define a Potion Set called `wasp-buffs` containing the potions to be applied to the wasp:
+
+    /beast-potion add wasp-buffs
+    /beast-potion add-potion wasp-buffs 100 inf invisibility 1
+    /beast-potion add-potion wasp-buffs 100 inf increase_damage 3
+
+The `wasp-buffs` will have a 100% chance of imparting infinite duration invisibility and 100% chance of imparting strength 3 to the wasp.
+
+Now we define the custom mob:
+
+    /beast-mob add wasp vex
+    /beast-mob set wasp main-hand air
+    /beast-mob set wasp helmet wasp-head
+    /beast-mop set wasp helmet-drop-percent 1
+    /beast-mob set wasp chest-plate elytras
+    /beast-mop set wasp chest-plate-drop-percent 0
+    /beast-mob set wasp potion-buffs wasp-buffs
+
+The `main-hand` property is set to the built-in item `air` in order to remove the iron sword that vexes normally carry. The drop chance of the helmet slot is set to 1%, and we completely disallow the elytra drop. If you don't set `...-drop-percent` properties, vanilla Minecraft drop rates will apply.
+
+Finally, we test the mob by spawning it at the current location:
+
+    /beast-mob spawn wasp here
+
 
 ## Example: Attack Potions Applied to a Mob
 
