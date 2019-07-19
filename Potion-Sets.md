@@ -29,7 +29,7 @@ For a custom mob to utilise a Potion Set, you must set its `potion-buffs` and/or
 You can type `/beast-potion add-potion` to list available potion types. As of Minecraft 1.14.3, the available potion types are: `absorption`, `bad_omen`, `blindness`, `conduit_power`, `confusion`, `damage_resistance`, `dolphins_grace`, `fast_digging`, `fire_resistance`, `glowing`, `harm`, `heal`, `health_boost`, `hero_of_the_village`, `hunger`, `increase_damage`, `invisibility`, `jump`, `levitation`, `luck`, `night_vision`, `poison`, `regeneration`, `saturation`, `slow`, `slow_digging`, `slow_falling`, `speed`, `unluck`, `water_breathing`, `weakness`, `wither`
 
 
-## Example: Potion Buffs Applied to a Mob
+## Example: Potion Buffs Given to a Mob
 
 Let's create a `wasp` mob from an invisible vex wearing a custom player head. 
 
@@ -63,7 +63,7 @@ Finally, we test the mob by spawning it at the current location:
     /beast-mob spawn wasp here
 
 
-## Example: Attack Potions Applied to a Mob
+## Example: Attack Potions Imparted by a Mob
 
 The `attack-potions` property of custom mobs specifies the ID of a Potion Set that imparts effects on the victim of a custom mob's attacks. The potions are applied both when the mob directly strikes a player and when a projectile fired by the mob damages a player.
 
