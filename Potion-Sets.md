@@ -38,7 +38,7 @@ Firstly, define items for the wasp to wear as its head and wings, while holding 
     /beast-item define wasp-head
     /beast-item define elytras 
 
-Firstly, we define a Potion Set called `wasp-buffs` containing the potions to be applied to the wasp:
+Define a Potion Set called `wasp-buffs` containing the potions to be applied to the wasp:
 
     /beast-potion add wasp-buffs
     /beast-potion add-potion wasp-buffs 100 inf invisibility 1
