@@ -91,4 +91,4 @@ and of course, you can get skeletons back to normal with:
 
 
 ***
-Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Loot Tables](https://github.com/NerdNu/BeastMaster/wiki/Loot-Tables) ⬩ Next: [Command Interface](https://github.com/NerdNu/BeastMaster/wiki/Objectives)
+Start: [[Home]] ⬩ Previous: [[Loot Tables]] ⬩ Next: [[Disguises]]
