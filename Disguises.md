@@ -1,5 +1,6 @@
 Custom mobs can be disguise according to their `disguise` property. That property is a text description of the disguise as defined by the LibsDisguises plugin. You can find some examples of acceptable descriptions on the [Lib's Disguises Project Page](https://www.spigotmc.org/resources/libs-disguises.32453/) and in the [Lib's Disguises Command Documentation](https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/). However, some of the examples provided on those pages don't work. You will need to experiment and test the disguise by spawning the custom mob.
 
+
 ## Test Mob
 
 For the purposes of testing, we will define a simple test mob based on an endermite. We'll set the `disguise` property of that mob in the examples that follow.
@@ -40,9 +41,11 @@ Tall fire:
 
     /beast-mob set test-mob disguise zombie setburning setinvisible 
 
+
 ## Example: Herobrine
 
     /beast-mob set test-mob disguise player Herobrine
+
 
 ## Example: Player Without Skin Outer Layer
 
@@ -62,5 +65,5 @@ For reasons unknown, setting a custom name on the disguise causes the outer skin
     /beast-mob set test-mob name Rogue Astronaut
     /beast-mob set test-mob disguise player "Rogue Astronaut" setskin totemo setcustomname doesntmatter
 
-[[/images/rogue-astronaut.png]]
+[[/images/rogue-astronaut.png|frame]]
 
