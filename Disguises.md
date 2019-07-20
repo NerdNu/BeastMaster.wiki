@@ -71,6 +71,20 @@ For reasons unknown, setting a custom name on the disguise causes the outer skin
 
 [[/images/rogue-astronaut.png|frame]]
 
+
+## Example: Falling Blocks
+
+A magma block:
+
+    /beast-mob set test-mob disguise falling_block magma_block
+
+A glowing chorus flower:
+
+    /beast-mob set test-mob disguise falling_block chorus_flower setglowing
+
+Setting blocks on fire with `setburning` does not seem to work.
+
+
 ***
 
 Start: [[Home]] ⬩ Previous: [[Potion Sets]] ⬩ Next: [[Objectives]]
