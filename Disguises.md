@@ -46,7 +46,14 @@ Tall fire:
 
 ## Example: Player Without Skin Outer Layer
 
-    /beast-mob set test-mob disguise player 
+For reasons unknown, using a non-existent player account as the basis of a player disguise and then adding a skin with `setskin <player>` suppresses the outer skin layer:
+
+    /beast-mob set test-mob disguise player "Tech Admin" setskin totemo
+
+[[/images/tech-admin.png]]
+
+Note that the LibsDisguises `/disguisehelp player` command lists various modifiers for enabling or disabling skin parts. At the time of writing, these seem to be somewhat buggy.
+ 
 
 ## Example: Player With Skin Outer Layer
 
