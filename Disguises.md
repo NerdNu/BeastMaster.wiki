@@ -55,3 +55,5 @@ For reasons unknown, setting a custom name on the disguise causes the outer skin
     /beast-mob set test-mob name Rogue Astronaut
     /beast-mob set test-mob disguise player "Rogue Astronaut" setskin totemo setcustomname doesntmatter
 
+[[/images/rogue-astronaut.png]]
+
