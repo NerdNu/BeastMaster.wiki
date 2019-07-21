@@ -69,7 +69,7 @@ For reasons unknown, setting a custom name on the disguise causes the outer skin
     /beast-mob set test-mob name Rogue Astronaut
     /beast-mob set test-mob disguise player "Rogue Astronaut" setskin totemo setcustomname doesntmatter
 
-[[/images/rogue-astronaut.png|frame]]
+[[/images/rogue-astronaut.png]]
 
 
 ## Example: Falling Blocks
@@ -84,6 +84,37 @@ A glowing chorus flower:
 
 Setting blocks on fire with `setburning` does not seem to work.
 
+
+## Example: Armour Stand Wearing Armour
+
+For this example we'll create a new mob called `robot`, based on a skeleton, disguised as an armour stand.
+
+To prevent the mob from burning in the sun, we'll set the helmet as the same block as the disguise's head. That's not essential, but it means the disguise's head will appear to drop according to `helmet-drop-chance`.
+
+    /beast-mob add robot skeleton
+    /beast-mob set robot helmet observer
+
+Note that item `observer` must be defined as an observer block using `/beast-item define observer`.
+
+We set the disguise as follows:
+
+    /beast-mob set robot disguise armor_stand setshowarms setnobaseplate setarmor AIR,AIR,AIR,OBSERVER
+
+LibsDisguises expects 4 materials separated by commas after `setarmor`. They must be in upper case letters or you will get an error message. The armour items must be listed in the order boots, leggings, chestplate and finally the helmet.
+
+To prevent the skeleton from shooting a bow, we will empty its main hand:
+
+    /beast-mob set robot main-hand air
+
+We also set a high speed of movement, which combined with the gliding motion of armour stands creates a very disconcerting effect:
+
+    /beast-mob set robot speed 0.5
+
+Finally, we spawn the new mob:
+
+    /beast-mob spawn robot here
+
+[[/images/robot.png]]
 
 ***
 
