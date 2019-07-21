@@ -92,7 +92,7 @@ For this example we'll create a new mob called `robot`, based on a skeleton, dis
 To prevent the mob from burning in the sun, we'll set the helmet as the same block as the disguise's head. That's not essential, but it means the disguise's head will appear to drop according to `helmet-drop-chance`. As before, we set the mob's name so that death messages refer to it as a "Robot" rather than a "Skeleton".
 
     /beast-mob add robot skeleton
-    /beast-mob set name Robot
+    /beast-mob set robot name Robot
     /beast-mob set robot helmet observer
 
 Note that item `observer` must be defined as an observer block using `/beast-item define observer`.
