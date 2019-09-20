@@ -53,11 +53,11 @@ Then we can change the item and redefine `scimitar`:
 /enchant sharpness 3
 /beast-item redefine scimitar
 ```
-> Note that we are using `/beast-item redefine` instead of `/beast-item define`. Once an item ID has been defined, BeastMaster won't allow us to `define` the same ID again. This is a simple precaution to prevent us from accidentally redefining an item by mistake.
+> *Note that we are using `/beast-item redefine` instead of `/beast-item define`. Once an item ID has been defined, BeastMaster won't allow us to `define` the same ID again. This is a simple precaution to prevent us from accidentally redefining an item by mistake.*
 
 And that's it. All pigzombies that spawn from then on will hold the new, slightly less sharp scimitar.
 
-> Note that because the item definition is separate from the thing using it (in this case `pigzombie`), the latter changed automatically when we changed the former. We didn't have to redefine `pigzombie`. 
+> *Note that because the item definition is separate from the thing using it (in this case `pigzombie`), the latter changed automatically when we changed the former. We didn't have to redefine `pigzombie`.*
 
 ## Command Reference
 
