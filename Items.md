@@ -1,4 +1,4 @@
-Start: [[Home]] ⬩ Previous: [[Command Interface]] ⬩ Next: [[Zones]]
+Start: [[Home]] ⬩ Previous: [[Command Interface]] ⬩ Next: [[Mobs]]
 
 ***
 
@@ -81,5 +81,4 @@ And that's it. All pigzombies that spawn from then on will hold the new, slightl
 
 
 ***
-
-Start: [[Home]] ⬩ Previous: [[Command Interface]] ⬩ Next: [[Zones]]
+Start: [[Home]] ⬩ Previous: [[Command Interface]] ⬩ Next: [[Mobs]]
