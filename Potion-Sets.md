@@ -1,4 +1,4 @@
-Start: [[Home]] ⬩ Previous: [[Loot Tables]] ⬩ Next: [[Disguises]]
+Start: [[Home]] ⬩ Previous: [[Zones]] ⬩ Next: [[Disguises]]
 
 ***
 
@@ -95,4 +95,4 @@ and of course, you can get skeletons back to normal with:
 
 
 ***
-Start: [[Home]] ⬩ Previous: [[Loot Tables]] ⬩ Next: [[Disguises]]
+Start: [[Home]] ⬩ Previous: [[Zones]] ⬩ Next: [[Disguises]]
