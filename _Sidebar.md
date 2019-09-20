@@ -3,9 +3,9 @@
  1. [Home](https://github.com/NerdNu/BeastMaster/wiki)
  1. [[Overview]]
  1. [[Command Interface]]
+ 1. [[Items]]
  1. [[Zones]]
  1. [[Mobs]]
- 1. [[Items]]
  1. [[Loot Tables]]
  1. [[Potion Sets]]
  1. [[Disguises]]
