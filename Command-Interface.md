@@ -1,3 +1,7 @@
+Start: [[Home]] ⬩ Previous: [[Overview]] ⬩ Next: [[Items]]
+
+***
+
 BeastMaster has a kind of Object-Oriented command interface. Each concept that BeastMaster can configure is identified by distinct _noun_ that forms part of the name of the command that configures it.
 
 | Concept    | Noun  | Command       |
@@ -42,5 +46,5 @@ For detailed information on all commands, see the [Command Reference](https://gi
 
 
 ***
-Start: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Previous: [Overview](https://github.com/NerdNu/BeastMaster/wiki/Overview) ⬩ Next: [Zones](https://github.com/NerdNu/BeastMaster/wiki/Zones)
+Start: [[Home]] ⬩ Previous: [[Overview]] ⬩ Next: [[Items]]
 
