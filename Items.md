@@ -61,6 +61,23 @@ And that's it. All pigzombies that spawn from then on will hold the new, slightl
 
 ## Command Reference
 
+ * `/beast-item help` - Show usage help.
+
+ * `/beast-item define <item-id>` - Define a new item type as the thing held in the player's main hand. 
+ 
+ * `/beast-item redefine <item-id>` - Redefine the specified item type as the thing held in the player's main hand. 
+ 
+ * `/beast-item remove <item-id>` - Remove the definition of the specified item type.
+
+ * `/beast-item get <item-id> [<count>]` - Give the player `<count>` of the item type with the specified, previously defined ID.
+
+ * `/beast-item list` - List all item types.
+
+ * `/beast-item info <item-id>` - Describe the specified item.
+
+ * `/beast-item name [<text>]` - Set the displayed name of the item in the player's main hand, including colour codes beginning with '&'. Omitting text clears the name.
+
+ * `/beast-item lore [<text>]` - Set the lore of the item in the player's main hand. Omitting text clears the lore. Multiple lines can be separated by the pipe symbol, '|'. Doubling up the pipe (i.e. '||') inserts a single pipe character.
 
 
 ***
