@@ -48,7 +48,7 @@ Let's imagine that some time has passed and we no longer have our original item.
 /beast-item get scimitar
 ```
 
-Then, we can change the item and redefine `scimitar`:
+Then we can change the item and redefine `scimitar`:
 ```
 /enchant sharpness 3
 /beast-item redefine scimitar
