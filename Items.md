@@ -35,8 +35,8 @@ Now that BeastMaster knows what a `scimitar` is, we can use commands to make the
 
 For example, we can specify that all zombie pigmen spawn holding them in both hands:
 ```
-/beast-mob set main-hand pigzombie scimitar
-/beast-mob set off-hand pigzombie scimitar
+/beast-mob set pigzombie main-hand scimitar
+/beast-mob set pigzombie off-hand scimitar
 ```
 
 ## Redefining Items
