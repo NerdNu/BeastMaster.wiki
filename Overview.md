@@ -1,3 +1,7 @@
+Start: [[Home]] ⬩ Previous: [[Home]] ⬩ Next: [[Command Interface]]
+
+***
+
 ## High-Level Overview of Features
 
 BeastMaster is a plugin that can change:
@@ -19,4 +23,4 @@ BeastMaster's behaviour is defined in terms of the following concepts:
  * Objectives - these are simple quests that the player must fulfil by travelling to a location.
 
 ***
-Start: [[Home]] ⬩ Previous: [Home](https://github.com/NerdNu/BeastMaster/wiki) ⬩ Next: [Command Interface](https://github.com/NerdNu/BeastMaster/wiki/Command-Interface)
+Start: [[Home]] ⬩ Previous: [[Home]] ⬩ Next: [[Command Interface]]
