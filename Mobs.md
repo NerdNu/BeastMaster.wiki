@@ -27,7 +27,7 @@ For example, consider a mob type `ppp` (based on the predefined type `zombie`) a
 /beast-mob add ppp zombie
 /beast-mob add ccc ppp
 ```
-In this example, `ppp` is the "parent" of `ccc` which is the "child" of `ppp`.
+In this example, `ppp` is the "parent" of `ccc`, and `ccc` is the "child" of `ppp`. The predefined type `zombie` is the grandparent of `ccc`.
  
 We can inspect the properties of `ccc` by running `/beast-mob info ccc`:
 
