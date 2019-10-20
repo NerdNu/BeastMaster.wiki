@@ -33,7 +33,7 @@ We can inspect the properties of `ccc` by running `/beast-mob info ccc`:
 
 [[/images/ccc1.png]]
 
-> *Note that the child type, `ccc`, inherited the `entity-type` property from the grandparent type, `zombie`. The `entity-type` property cannot be changed. It's always inherited directly or indirectly from the oldest ancestor, which is always one of the predefined, built-in, vanilla Minecraft mobs and defines the 3-D model of the mob and its basic behaviours. You can, however, change `parent-type` property of custom mobs, and that will change the `entity-type` accordingly.*
+> *Note that the child type, `ccc`, inherited the `entity-type` property from the grandparent type, `zombie`. The line: `entity-type: zombie: ZOMBIE` means that the `entity-type` property has the value `ZOMBIE`, which it inherited from type `zombie`. The `entity-type` property cannot be changed. It's always inherited directly or indirectly from the oldest ancestor, which is always one of the predefined, built-in, vanilla Minecraft mobs and defines the 3-D model of the mob and its basic behaviours. You can, however, change `parent-type` property of custom mobs, and that will change the `entity-type` accordingly.*
 
 If we then set the `health` property of the `ppp` mob type by running `/beast-mob set ppp health 50`:
 
