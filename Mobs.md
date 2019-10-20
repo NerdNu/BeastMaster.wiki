@@ -18,7 +18,9 @@ The names of all of the predefined mob types are computed by converting the Bukk
 
 New custom mob types are defined in terms of some existing type, which is referred to as its "parent type". The newly defined type is the "child" of the "parent". 
 
-Mob types "inherit" the properties of their parent type as defaults. The child type is free to override these inherited default values.
+Mob types "inherit" the properties of their parent type (and all of its ancestors) as defaults. The child type is free to override these inherited default values.
+
+> The default value of any property of a mob type is that specified by the nearest *ancestor* (parent, grandparent, great grandparent, etc) of the type. The default property value applies only when the property is not overridden by the mob type itself.
 
 For example, consider a mob type `ppp` (based on the predefined type `zombie`) and another mob type `ccc` based on `ppp`:
 ```
@@ -41,8 +43,21 @@ then when we inspect `ccc` again (`/beast-mob info ccc`), we see that `ccc` has 
 
 The `/beast-mob info <mob-id>` command shows the origin of the value of each property listed. In the above image, we can see that the `health` value was inherited from the parent type `ppp` and the `entity-type` property was inherited from the predefined type `zombie`.
 
+If we were to change the value of the `health` property in type `ppp`, that change would immediately be reflected in `ccc`. Similarly, if we were to set additional properties of `ppp`, those will also immediately be inherited by `ccc`.
 
-## The `parent-type` Property
+If we want to override the inherited value of a property (say `health`) then we simply set the property to a specific value on the type where it applies:
+
+```
+/beast-mob set ccc health 100
+```
+
+In the above example, mob type `ccc` has 100 health (in half-hearts), irrespective of the `health` value inherited from its parent type `ppp`.
+
+
+## Special Properties: `parent-type` and `entity-type`
+When a new mob type is defined, with `/beast-mob add <mob-id> <parent-id>`, the `parent-type` property of the new type is set to the identifier (ID) of the parent type specified in the command. If you set the `parent-type` property of a mob type, it will inherit default values for its properties from the new parent. (Any prop
+
+## Unset Properties
 
 
 ## Temporal Scope of Properties
