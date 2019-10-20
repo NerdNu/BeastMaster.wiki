@@ -20,7 +20,7 @@ New custom mob types are defined in terms of some existing type, which is referr
 
 Mob types "inherit" the properties of their parent type (and all of its ancestors) as defaults. The child type is free to override these inherited default values.
 
-> Or, to put it another way, the default value of any property of a mob type is that specified by the nearest ancestor (parent, grandparent, great grandparent, etc) of the type. The default property value applies only when the property is not overridden by the mob type itself.*
+> *Or, to put it another way, the default value of any property of a mob type is that specified by the nearest ancestor (parent, grandparent, great grandparent, etc) of the type. The default property value applies only when the property is not overridden by the mob type itself.*
 
 For example, consider a mob type `ppp` (based on the predefined type `zombie`) and another mob type `ccc` based on `ppp`:
 ```
