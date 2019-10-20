@@ -21,7 +21,7 @@ The `/beast-mob list` command enumerates all mob types, starting with a list of 
 
 [[/images/predefined-mob-types.png]]
 
-The names of all of the predefined mob types are computed by converting the Bukkit API EntityType constants for mobs to lower case and removing underscores.
+The names of all of the predefined mob types are computed by converting the [Bukkit API EntityType constants](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for mobs to lower case and removing underscores. (Note that EntityType is used to describe any kind of entity, including things like arrows and paintings that are not mobs and are therefore excluded from the list of predefined types.)
 
 
 ## Mob Type Ancestry and Inheritance
