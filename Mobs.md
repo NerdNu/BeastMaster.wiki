@@ -45,7 +45,7 @@ then when we inspect `ccc` again (`/beast-mob info ccc`), we see that `ccc` has 
 
 The `/beast-mob info <mob-id>` command shows the origin of the value of each property listed. In the above image, we can see that the `health` value was inherited from the parent type `ppp` and the `entity-type` property value, `ZOMBIE`, was inherited from the predefined type `zombie`.
 
-If we were to change the value of the `health` property in type `ppp`, that change would immediately be reflected in `ccc`. Similarly, if we were to set additional properties of `ppp`, those will also immediately be inherited by `ccc`.
+If we were to change the value of the `health` property in type `ppp`, that change would immediately be reflected in `ccc`. Similarly, if we were to set additional properties of `ppp`, those would also immediately be inherited by `ccc`.
 
 If we want to override the inherited value of a property (say `health`) then we simply set the property to a specific value on the type where it applies:
 
