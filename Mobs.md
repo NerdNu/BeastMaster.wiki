@@ -79,9 +79,33 @@ After the above command, `ccc` would no longer inherit any properties from `ppp`
 ## Unset Properties
 There are many properties that *could* be applied to a mob type, but by default they are all unset (with the exception of `entity-type` which is always computed automatically from the oldest ancestor). When a property is not set and a value has not been inherited for that property from any ancestors, BeastMaster just gives you a mob that is identical to a vanilla mob with regard to that property. So, for example, if you don't set `main-hand-drop-percent` for a mob type or any of its ancestors, then the effective main hand drop chance is the vanilla Minecraft default, 8.5%.
 
+> *Note that there is no way (currently) to clear a property to the vanilla default in an ancestor that has inherited a non-default property value: `/beast-mob clear <mob-id> <property-id>` makes a property unset, which means it is inherited. If an ancestor sets a value for that property, that value will be inherited.
 
 ## Temporal Scope of Properties
 Most properties are appied only once, to configure a mob in the process of spawning. If you spawn a mob, and then change the properties of its type, then the previously spawned mob will have properties that differ from the mob type definition. However, any subsequently spawned mobs will be in synchrony with the new mob type definition.
+
+
+## Customising the Predefined Mob Types
+You are free to set the properties of any of the predefined mob types, e.g. `creeper`, `zombie`, `skeleton`, etc. For example:
+
+```
+/beast-mob set creeper speed 0.4
+```
+
+makes all subsequently spawned creepers disconcertingly fast. If none of the mob types derived from creepers change the `speed` property, they will also be the same speed, because they inherit that property value.
+
+Setting the properties of all predefined types is a simple way to customise mobs without needing to define new custom mob types. For example, you can customise the drops of a predefined type:
+
+```
+/beast-mob set shulker drops shulker-drops
+```
+
+assuming that `shulker-drops` is a loot table that drops items, this would change the drops of all shulkers spawned in a world. This could be used to make shulkers drop more than the default number of shulker shells, for instance.
+
+
+## Spawning Mobs
+
+TBD
 
 
 ## Mob Property Reference
