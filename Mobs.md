@@ -1,7 +1,19 @@
 Start: [[Home]] ⬩ Previous: [[Items]] ⬩ Next: [[Loot Tables]]
 ***
 
-BeastMaster allows you to customise the properties of Minecraft mobs and to define new types of mobs. The `/beast-mob` command is used to:
+The `/beast-mob` command allows you to customise the properties of Minecraft mobs and to define new types of mobs. 
+
+
+## The Mob Type Hierarchy
+Every mob spawned by BeastMaster has an associated mob type that defines the properties of the mob. Custom mobs are created by defining a new mob type in terms of some pre-existing type, and then configuring custom values for one or more of the new type's properties.
+
+
+
+
+## Temporal Scope of Properties
+
+
+The `/beast-mob` command is used to:
  
  * add (define) or new types of mobs,
  * remove custom mob type definitions,
