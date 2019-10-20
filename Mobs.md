@@ -45,7 +45,10 @@ In the case of `/beast-mob set`, you will also get a list of all properties of m
 
  * `/beast-mob clear <mob-id> <property>` - Clear the specified property of the mob type, so that it will be inherited from the parent type.
 
- * `/beast-mob spawn <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type either `here` (player location), `there` (where the player is looking) or at explicitly specified coordinates in a named world. A player must be in-game to use the `here` or `there` variants.
+ * `/beast-mob spawn <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type either `here` (player location), `there` (where the player is looking) or at explicitly specified coordinates in a named world. A player must be in-game to use the `here` or `there` variants. Examples:
+   * `/beast-mob spawn zombie here`
+   * `/beast-mob spawn zombie there`
+   * `/beast-mob spawn zombie world_the_end 10 64 20`
 
  * `/beast-mob statue <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type, as with `/beast-mob spawn ...`, but the spawned mob will have no AI and will therefore not move.
 
