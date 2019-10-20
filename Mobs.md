@@ -7,8 +7,13 @@ The `/beast-mob` command allows you to customise the properties of Minecraft mob
 ## The Mob Type Hierarchy
 Every mob spawned by BeastMaster has an associated mob type that defines the properties of the mob. Custom mobs are created by defining a new mob type in terms of some pre-existing type, and then configuring custom values for one or more of the new type's properties.
 
-
+The `/beast-mob list` command enumerates all mob types, starting with a list of all vanilla Minecraft mob types, which are "predefined":
 [[/images/predefined-mob-types.png]]
+
+Custom mob types must be defined either in terms of one of these types, or in terms of another custom type that has already been defined.
+
+## The `parent-type` Property
+
 
 ## Temporal Scope of Properties
 
