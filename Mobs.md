@@ -20,7 +20,7 @@ New custom mob types are defined in terms of some existing type, which is referr
 
 Mob types "inherit" the properties of their parent type (and all of its ancestors) as defaults. The child type is free to override these inherited default values.
 
-> The default value of any property of a mob type is that specified by the nearest *ancestor* (parent, grandparent, great grandparent, etc) of the type. The default property value applies only when the property is not overridden by the mob type itself.
+> Or, to put it another way, the default value of any property of a mob type is that specified by the nearest ancestor (parent, grandparent, great grandparent, etc) of the type. The default property value applies only when the property is not overridden by the mob type itself.*
 
 For example, consider a mob type `ppp` (based on the predefined type `zombie`) and another mob type `ccc` based on `ppp`:
 ```
@@ -32,6 +32,8 @@ In this example, `ppp` is the "parent" of `ccc`, and `ccc` is the "child" of `pp
 We can inspect the properties of `ccc` by running `/beast-mob info ccc`:
 
 [[/images/ccc1.png]]
+
+> *Note that the child type ccc inherited the `entity-type` property from the grandparent type `zombie`. The `entity-type` property cannot be changed. It's always inherited directly or indirectly from the oldest ancestor, which is always one of the predefined, built-in, vanilla Minecraft mobs and defines the 3-D model of the mob and its basic behaviours. You can, however, change `parent-type` property of custom mobs, and that will change the `entity-type` accordingly.*
 
 If we then set the `health` property of the `ppp` mob type by running `/beast-mob set ppp health 50`:
 
