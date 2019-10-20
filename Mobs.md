@@ -3,6 +3,16 @@ Start: [[Home]] ⬩ Previous: [[Items]] ⬩ Next: [[Loot Tables]]
 
 The `/beast-mob` command allows you to customise the properties of Minecraft mobs and to define new types of mobs. 
 
+Specifically, the `/beast-mob` command is used to:
+ 
+ * list all known mob types,
+ * add (define) new types of mobs,
+ * remove custom mob type definitions,
+ * spawn individual mobs, one per command, and
+ * to set, show or clear the properties of mobs. 
+
+> *Note that `/beast-mob` does not control natural spawning of mobs in the world; to do that, you need to use a loot table, as discussed in the [[Loot Tables]] section.*
+
 
 ## Mob Types
 Every mob spawned by BeastMaster has an associated mob type that defines the properties of the mob. Custom mobs are created by defining a new mob type in terms of some pre-existing type, and then configuring custom values for one or more of the new type's properties.
@@ -57,46 +67,24 @@ In the above example, mob type `ccc` has 100 health (in half-hearts), irrespecti
 
 
 ## Special Properties: `parent-type` and `entity-type`
-When a new mob type is defined, with `/beast-mob add <mob-id> <parent-id>`, the `parent-type` property of the new type is set to the identifier (ID) of the parent type specified in the command. If you set the `parent-type` property of a mob type, it will inherit default values for its properties from the new parent. (Any prop
+When a new mob type is defined, with `/beast-mob add <mob-id> <parent-id>`, the `parent-type` property of the new type is set to the identifier (ID) of the parent type specified in the command.
+
+If you set the `parent-type` property of a mob type, it will inherit default values for its properties from the new parent. For example, we could make `ccc` inherit its properties from `skeleton`:
+```
+/beast-mob set ccc parent-type skeleton
+```
+After the above command, `ccc` would no longer inherit any properties from `ppp`. It would only inherit the properties of the built in type `skeleton` (probably only `entity-type` value `SKELETON`).
+
 
 ## Unset Properties
+There are many properties that *could* be applied to a mob type, but by default they are all unset (with the exception of `entity-type` which is always computed automatically from the oldest ancestor). When a property is not set and a value has not been inherited for that property from any ancestors, BeastMaster just gives you a mob that is identical to a vanilla mob with regard to that property. So, for example, if you don't set `main-hand-drop-percent` for a mob type or any of its ancestors, then the effective main hand drop chance is the vanilla Minecraft default, 8.5%.
 
 
 ## Temporal Scope of Properties
+Most properties are appied only once, to configure a mob in the process of spawning. If you spawn a mob, and then change the properties of its type, then the previously spawned mob will have properties that differ from the mob type definition. However, any subsequently spawned mobs will be in synchrony with the new mob type definition.
 
 
-The `/beast-mob` command is used to:
- 
- * add (define) or new types of mobs,
- * remove custom mob type definitions,
- * spawn individual mobs, and
- * to set, show or clear the properties of mobs. 
-
-Note that `/beast-mob` does not control natural spawning of mobs in the world; to do that, you need to use a loot table, as discussed in the [[Loot Tables]] section.
-
-## Mob Properties
-
-TBD General discussion
-
-## Mob Types
-
-TBD, including `/beast-mob list`, discussion of inheritance...
-
-
-So, for example, let's define a new mob type called `buff-zombie`:
-```
-/beast-mob add buff-zombie zombie
-```
-
-New mobs are defined in terms of a pre-existing type of mob, referred to as its "parent" type. The new mob type is the "child" type and "inherits" all of the properties of the parent type. When a property is "inherited", the effect is the same as if the property was set to that value for the child type *except* that if the property is changed in the parent type, then the child automatically gets the new property value from the parent.
-
-For example, you can set the maximum health of all zombies spawned from now on like this:
-```
-/beast-mob set zombie health 40
-```
-The above command would set the `generic.maxHealth` [attribute](https://minecraft.gamepedia.com/Attribute) to 40 half-hearts, making zombies twice as resilient to damage (vanilla Minecraft zombies have 20 half-hearts of health). Note that the command only affects zombies that spawn subsequently; pre-existing zombies are unchanged. In the above example, `zombie` is the ID (identifier) of the affected mob type, and `health` is the name of the property that was changed.
-
-## Property Reference
+## Mob Property Reference
 
 TBD
 
@@ -134,7 +122,6 @@ In the case of `/beast-mob set`, you will also get a list of all properties of m
    * `/beast-mob spawn zombie world_the_end 10 64 20`
 
  * `/beast-mob statue <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type, as with `/beast-mob spawn ...`, but the spawned mob will have no AI and will therefore not move.
-
 
 ***
 Start: [[Home]] ⬩ Previous: [[Items]] ⬩ Next: [[Loot Tables]]
