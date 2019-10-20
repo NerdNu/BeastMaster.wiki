@@ -4,12 +4,31 @@ Start: [[Home]] ⬩ Previous: [[Items]] ⬩ Next: [[Loot Tables]]
 The `/beast-mob` command allows you to customise the properties of Minecraft mobs and to define new types of mobs. 
 
 
-## The Mob Type Hierarchy
+## Mob Types
 Every mob spawned by BeastMaster has an associated mob type that defines the properties of the mob. Custom mobs are created by defining a new mob type in terms of some pre-existing type, and then configuring custom values for one or more of the new type's properties.
 
-The `/beast-mob list` command enumerates all mob types, starting with a list of all vanilla Minecraft mob types, which are "predefined":
+The `/beast-mob list` command enumerates all mob types, starting with a list of all vanilla Minecraft mob types, which are predefined:
+
 [[/images/predefined-mob-types.png]]
 
+The names of all of the predefined mob types are computed by converting the Bukkit API EntityType constants for mobs to lower case and removing underscores.
+
+
+## Mob Type Ancestry and Inheritance
+
+New custom mob types are defined in terms of some existing type, which is referred to as its "parent type". The newly defined type is the "child" of the "parent". 
+
+Mob types "inherit" the properties of their parent type as defaults. The child type is free to override these inherited default values.
+
+For example, consider a mob type `ppp` (based on the predefined type `zombie`) and another mob type `ccc` based on `ppp`:
+```
+/beast-mob add ppp zombie
+/beast-mob add ccc ppp
+```
+In this example, `ppp` is the "parent" of `ccc` which is the "child" of `ppp`.
+ 
+ 
+ 
 Custom mob types must be defined either in terms of one of these types, or in terms of another custom type that has already been defined.
 
 ## The `parent-type` Property
