@@ -27,9 +27,17 @@ For example, consider a mob type `ppp` (based on the predefined type `zombie`) a
 ```
 In this example, `ppp` is the "parent" of `ccc` which is the "child" of `ppp`.
  
- 
- 
-Custom mob types must be defined either in terms of one of these types, or in terms of another custom type that has already been defined.
+We can inspect the properties of `ccc` by running `/beast-mob info ccc`:
+[[/images/ccc1.png]]
+
+If we then set the `health` property of the `ppp` mob type by running `/beast-mob set ppp health 50`:
+[[/images/ppp-health.png]]
+
+then when we inspect `ccc` again (`/beast-mob info ccc`), we see that `ccc` has inherited the parent's health value:
+[[/images/ccc2.png]]
+
+The `/beast-mob info <mob-id>` command shows the origin of the value of each property listed. In the above image, we can see that the `health` value came from the parent type `ppp`.
+
 
 ## The `parent-type` Property
 
