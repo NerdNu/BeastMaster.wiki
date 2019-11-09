@@ -135,10 +135,10 @@ All mob properties can be set on any mob type, but some properties that are spec
 
 | Property | Description | Valid Values |
 | :--- | :--- | :--- |
-| `parent-type` | | |
-| `entity-type` | | |
-| `drops` | | |
-| `health` | | |
+| `parent-type` | The Mob Type from which this mob inherits default values for its properties. | Any mob type other than the mob's own type. |
+| `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
+| `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any Loot Table ID. |
+| `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater. |
 | `experience` | | |
 | `follow-range` | | |
 | `attack-damage` | | |
@@ -154,23 +154,23 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `show-name-plate` | | |
 | `breath-second` | | |
 | `helmet` | | |
-| `helmet-drop-percent` | | |
+| `helmet-drop-percent` | | `0.0` to `100.0` |
 | `chest-plate` | | |
-| `chest-plate-drop-percent` | | |
+| `chest-plate-drop-percent` | | `0.0` to `100.0` |
 | `leggings` | | |
-| `leggings-drop-percent` | | |
+| `leggings-drop-percent` | | `0.0` to `100.0` |
 | `boots` | | |
-| `boots-drop-percent` | | |
+| `boots-drop-percent` | | `0.0` to `100.0` |
 | `main-hand` | | |
-| `main-hand-drop-percent` | | |
+| `main-hand-drop-percent` | | `0.0` to `100.0` |
 | `off-hand` | | |
-| `off-hand-drop-percent` | | |
+| `off-hand-drop-percent` | | `0.0` to `100.0` |
 | `can-despawn` | | |
 | `potion-buffs` | | |
 | `attack-potions` | | |
-| `disguise` | | |
-| `passenger` | | |
-| `passenger-percent` | | |
+| `disguise` | The disguise applied to the mob in LibsDisguises syntax. See [[Disguises]]. | |
+| `passenger` | The ID of a loot table that spawns a passenger mob or the ID of a mob type to be spawned as a passenger. | Loot Table ID or Mob Type ID |
+| `passenger-percent` | The percentage chance that a passenger will be spawned when `passenger` is set. If `passenger-percent` is unset, it is considered to be implicitly 100% when `passenger` has a value. | `0.0` to `100.0` |
 
 
 ## `/beast-mob` Command Help
