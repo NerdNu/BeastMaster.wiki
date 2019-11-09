@@ -148,7 +148,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `pick-up-percent` | The percentage chance that the mob will be able to pick up items. Whether a mob can pick up itmes or not is selected when the mob spawns and does not change (unless altered by a command). | `0.0` to `100.0` |
 | `baby-percent` | The percentage chance that a mob is a baby. | `0.0` to `100.0` |
 | `charged-percent` | The percentage chance that a creeper is charged. | `0.0` to `100.0` |
-| `size` | | |
+| `size` | The integer size of a slime or phantom. | `1` or greater. |
 | `glowing` | | |
 | `name` | | |
 | `show-name-plate` | | |
