@@ -129,7 +129,17 @@ The `statue` sub-command supports the same options as `/beast-mob spawn ...` for
 
 ## Mob Property Reference
 
-TBD
+All mob properties can be set on any mob type, but some properties that are specific to a particular kind of mob will have no effect. For example, `charged-percent` has no effect when it is applied to a mob type that is not based on `creeper`.
+
+> NOTE: This section is currently incomplete.
+
+| Property | Description | Example |
+| :--- | :--- | :--- |
+| `parent-type` | | |
+| `entity-type` | | |
+| `drops` | | |
+| `` | | |
+
 
 
 ## `/beast-mob` Command Help
