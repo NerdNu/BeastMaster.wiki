@@ -112,13 +112,20 @@ You can spawn a mob of any vanilla or custom type at your current location with 
 /beast-mob spawn creeper here
 ```
 
-Alternatively, you can spawn a mob on the block under your gaze with `/beast-mob spawn <type> there`. Or if you know the specific coordinates of the spawn location, you can specify them as `world x y z`, e.g.:
+Alternatively, you can spawn a mob at the location in your crosshairs with `/beast-mob spawn <type> there`. Or if you know the specific coordinates of the spawn location, you can specify them as `world x y z`, e.g.:
 
 ```
-/beast-mob spawn zombie world_nether 0.5 70 0.5
+/beast-mob spawn zombie world_nether 0.5 76 0.5
 ```
 
+For the purposes of previewing the appearance of mobs, or safely displaying mobs to players, you can spawn an inert version of a mob (whose AI has been disabled) using `/beast-mob statue ...`. For example:
 
+```
+/beast-mob statue spider there
+```
+
+The `statue` sub-command supports the same options as `/beast-mob spawn ...` for specifying the location of the mob, i.e. `here`, `there` and `world x y z`.
+ 
 
 ## Mob Property Reference
 
