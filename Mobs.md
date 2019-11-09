@@ -81,6 +81,7 @@ There are many properties that *could* be applied to a mob type, but by default 
 
 > *Note that there is no way (currently) to clear a property to the vanilla default in an ancestor that has inherited a non-default property value: `/beast-mob clear <mob-id> <property-id>` makes a property unset, which means it is inherited. If an ancestor sets a value for that property, that value will be inherited.
 
+
 ## Temporal Scope of Properties
 Most properties are appied only once, to configure a mob in the process of spawning. If you spawn a mob, and then change the properties of its type, then the previously spawned mob will have properties that differ from the mob type definition. However, any subsequently spawned mobs will be in synchrony with the new mob type definition.
 
@@ -105,7 +106,18 @@ assuming that `shulker-drops` is a loot table that drops items, this would chang
 
 ## Spawning Mobs
 
-TBD
+You can spawn a mob of any vanilla or custom type at your current location with `/beast-mob spawn <type> here`. For example:
+
+```
+/beast-mob spawn creeper here
+```
+
+Alternatively, you can spawn a mob on the block under your gaze with `/beast-mob spawn <type> there`. Or if you know the specific coordinates of the spawn location, you can specify them as `world x y z`, e.g.:
+
+```
+/beast-mob spawn zombie world_nether 0.5 70 0.5
+```
+
 
 
 ## Mob Property Reference
