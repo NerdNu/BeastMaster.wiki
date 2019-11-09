@@ -137,7 +137,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | :--- | :--- | :--- |
 | `parent-type` | The Mob Type from which this mob inherits default values for its properties. | Any mob type other than the mob's own type. |
 | `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
-| `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [[Loot Table|Loot-Tables]] ID. |
+| `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [Loot Table](wiki/Loot-Tables) ID. |
 | `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater. |
 | `experience` | | |
 | `follow-range` | | |
