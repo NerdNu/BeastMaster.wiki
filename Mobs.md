@@ -138,8 +138,39 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `parent-type` | | |
 | `entity-type` | | |
 | `drops` | | |
-| `` | | |
-
+| `health` | | |
+| `experience` | | |
+| `follow-range` | | |
+| `attack-damage` | | |
+| `attack-speed` | | |
+| `speed` | | |
+| `fying-speed` | | |
+| `pick-up-percent` | | |
+| `baby-percent` | | |
+| `charged-percent` | | |
+| `size` | | |
+| `glowing` | | |
+| `name` | | |
+| `show-name-plate` | | |
+| `breath-second` | | |
+| `helmet` | | |
+| `helmet-drop-percent` | | |
+| `chest-plate` | | |
+| `chest-plate-drop-percent` | | |
+| `leggings` | | |
+| `leggings-drop-percent` | | |
+| `boots` | | |
+| `boots-drop-percent` | | |
+| `main-hand` | | |
+| `main-hand-drop-percent` | | |
+| `off-hand` | | |
+| `off-hand-drop-percent` | | |
+| `can-despawn` | | |
+| `potion-buffs` | | |
+| `attack-potions` | | |
+| `disguise` | | |
+| `passenger` | | |
+| `passenger-percent` | | |
 
 
 ## `/beast-mob` Command Help
