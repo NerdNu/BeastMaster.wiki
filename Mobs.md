@@ -152,7 +152,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `glowing` | | |
 | `name` | | |
 | `show-name-plate` | | |
-| `breath-second` | | |
+| `breath-seconds` | | |
 | `helmet` | | |
 | `helmet-drop-percent` | | `0.0` to `100.0` |
 | `chest-plate` | | |
