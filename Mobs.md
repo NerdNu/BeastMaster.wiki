@@ -21,7 +21,9 @@ The `/beast-mob list` command enumerates all mob types, starting with a list of 
 
 [[/images/predefined-mob-types.png]]
 
-The names of all of the predefined mob types are computed by converting the [Bukkit API EntityType constants](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for mobs to lower case and removing underscores. (Note that EntityType is used to describe any kind of entity, including things like arrows and paintings that are not mobs and are therefore excluded from the list of predefined types.)
+The names of all of the predefined mob types are computed by converting the [Bukkit API EntityType constants](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for mobs to lower case and removing underscores. 
+
+> *Note that EntityType is used to describe any kind of entity, including things like arrows and paintings that are not mobs and are therefore excluded from the list of predefined types.*
 
 
 ## Mob Type Ancestry and Inheritance
@@ -139,13 +141,13 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
 | `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [Loot Table](Loot-Tables) ID. |
 | `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater. |
-| `experience` | The integer number of experience points in the XP orb dropped by the mob on death. (Note that this is not the same as XP levels. Typical hostile overworld mobs drop 5 XP. | `0` or more. |
+| `experience` | The integer number of experience points in the XP orb dropped by the mob on death. *(Note that this is not the same as XP levels. Typical hostile overworld mobs drop 5 XP.)* | `0` or more. |
 | `follow-range` | The value of the mob's `generic.followRange` [attribute](https://minecraft.gamepedia.com/Attribute), which is how far away (in blocks) a target must get before the mob loses interest. | `0.0` to `2048.0` blocks. |
 | `attack-damage` | The value of the mob's `generic.attackDamage` [attribute](https://minecraft.gamepedia.com/Attribute), which is the damage dealt in half-hearts. | `1.0` to `2048.0` |
 | `attack-speed` | | |
 | `speed` | | |
 | `fying-speed` | | |
-| `pick-up-percent` | The percentage chance that the mob will be able to pick up items. Whether a mob can pick up itmes or not is selected when the mob spawns and does not change (unless altered by a command). | `0.0` to `100.0` |
+| `pick-up-percent` | The percentage chance that the mob will be able to pick up items. Whether a mob can pick up items or not is selected when the mob spawns and does not change (unless altered by a command). | `0.0` to `100.0` |
 | `baby-percent` | The percentage chance that a mob is a baby. | `0.0` to `100.0` |
 | `charged-percent` | The percentage chance that a creeper is charged. | `0.0` to `100.0` |
 | `size` | The integer size of a slime or phantom. | `1` or greater. |
@@ -154,17 +156,17 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `show-name-plate` | | |
 | `breath-seconds` | | |
 | `helmet` | The ID of the [Item](Items) in the mob's helmet slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
-| `helmet-drop-percent` | | `0.0` to `100.0` |
+| `helmet-drop-percent` | The percentage chance that the mob will drop its helmet on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
-| `chest-plate-drop-percent` | | `0.0` to `100.0` |
+| `chest-plate-drop-percent` | The percentage chance that the mob will drop its chest plate on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `leggings` | The ID of the [Item](Items) in the mob's leggings slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
-| `leggings-drop-percent` | | `0.0` to `100.0` |
+| `leggings-drop-percent` | The percentage chance that the mob will drop its leggings on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `boots` | The ID of the [Item](Items) in the mob's boots slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
-| `boots-drop-percent` | | `0.0` to `100.0` |
+| `boots-drop-percent` | The percentage chance that the mob will drop its boots on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `main-hand` | The ID of the [Item](Items) in the mob's main hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
-| `main-hand-drop-percent` | | `0.0` to `100.0` |
+| `main-hand-drop-percent` | The percentage chance that the mob will drop the item held in its main hand on death. *(Note that if the mob is holding an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `off-hand` | The ID of the [Item](Items) in the mob's off hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
-| `off-hand-drop-percent` | | `0.0` to `100.0` |
+| `off-hand-drop-percent` | The percentage chance that the mob will drop the item held in its off hand on death. *(Note that if the mob is holding an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `can-despawn` | | |
 | `potion-buffs` | The ID of a Potion Set that randomly selects potion buffs applied to the mob when it spawns. | See [[Potion Sets]]. |
 | `attack-potions` | The ID of a Potion Set that randomly selects potion effects applied to the victim of the mob's melee and projectile attacks when the victim takes damage. | See [[Potion Sets]]. |
