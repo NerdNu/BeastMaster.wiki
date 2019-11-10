@@ -169,7 +169,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `potion-buffs` | The ID of a Potion Set that randomly selects potion buffs applied to the mob when it spawns. | See [[Potion Sets]]. |
 | `attack-potions` | The ID of a Potion Set that randomly selects potion effects applied to the victim of the mob's melee and projectile attacks when the victim takes damage. | See [[Potion Sets]]. |
 | `disguise` | The disguise applied to the mob in LibsDisguises syntax. | See [[Disguises]]. |
-| `passenger` | The ID of a loot table that spawns a passenger mob or the ID of a mob type to be spawned as a passenger. > *Note that BeastMaster currently allows mobs to stack 10 creatures tall. For example, if you set every creeper to spawn with a creeper as its passenger (`/beast-mob set creeper passenger creeper`) then every creeper spawned in the world will be part of a stack of creepers 10 mobs tall.* | [Loot Table](Loot-Tables) ID or Mob Type ID |
+| `passenger` | The ID of a loot table that spawns a passenger mob or the ID of a mob type to be spawned as a passenger. *Note that BeastMaster allows mobs to stack no more than 10 creatures tall. For example, if you set every creeper to spawn with a creeper as its passenger (`/beast-mob set creeper passenger creeper`) then every creeper spawned will be part of a stack of creepers 10 mobs tall.* | [Loot Table](Loot-Tables) ID or Mob Type ID |
 | `passenger-percent` | The percentage chance that a passenger will be spawned when `passenger` is set. If `passenger-percent` is unset, it is considered to be implicitly 100% when `passenger` has a value. | `0.0` to `100.0` |
 
 
