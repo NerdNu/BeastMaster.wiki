@@ -153,17 +153,17 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `name` | | |
 | `show-name-plate` | | |
 | `breath-seconds` | | |
-| `helmet` | | |
+| `helmet` | The ID of the [Item](Items) in the mob's helmet slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `helmet-drop-percent` | | `0.0` to `100.0` |
-| `chest-plate` | | |
+| `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `chest-plate-drop-percent` | | `0.0` to `100.0` |
-| `leggings` | | |
+| `leggings` | The ID of the [Item](Items) in the mob's leggings slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `leggings-drop-percent` | | `0.0` to `100.0` |
-| `boots` | | |
+| `boots` | The ID of the [Item](Items) in the mob's boots slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `boots-drop-percent` | | `0.0` to `100.0` |
-| `main-hand` | | |
+| `main-hand` | The ID of the [Item](Items) in the mob's main hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `main-hand-drop-percent` | | `0.0` to `100.0` |
-| `off-hand` | | |
+| `off-hand` | The ID of the [Item](Items) in the mob's off hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `off-hand-drop-percent` | | `0.0` to `100.0` |
 | `can-despawn` | | |
 | `potion-buffs` | The ID of a Potion Set that randomly selects potion buffs applied to the mob when it spawns. | See [[Potion Sets]]. |
