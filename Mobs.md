@@ -151,10 +151,10 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `baby-percent` | The percentage chance that a mob is a baby. | `0.0` to `100.0` |
 | `charged-percent` | The percentage chance that a creeper is charged. | `0.0` to `100.0` |
 | `size` | The integer size of a slime or phantom. | `1` or greater. |
-| `glowing` | | |
-| `name` | | |
-| `show-name-plate` | | |
-| `breath-seconds` | | |
+| `glowing` | Whether the mob is rendered with a white glowing outline. | `true`, `false`, `yes`, `no` and single letter abbreviations. |
+| `name` | The name of the mob, shown in death messages and on the name plate. | Text, including [formatting codes](https://minecraft.gamepedia.com/Formatting_codes) beginning with `&`. |
+| `show-name-plate` | Whether the mob's name is visible on its name plate when the player is not looking directly at the mob. | `true`, `false`, `yes`, `no` and single letter abbreviations. |
+| `breath-seconds` | The number of seconds the mob can hold its breath before it starts to suffocate. | `0.0` or more. |
 | `helmet` | The ID of the [Item](Items) in the mob's helmet slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `helmet-drop-percent` | The percentage chance that the mob will drop its helmet on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
@@ -167,7 +167,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `main-hand-drop-percent` | The percentage chance that the mob will drop the item held in its main hand on death. *(Note that if the mob is holding an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `off-hand` | The ID of the [Item](Items) in the mob's off hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `off-hand-drop-percent` | The percentage chance that the mob will drop the item held in its off hand on death. *(Note that if the mob is holding an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
-| `can-despawn` | | |
+| `can-despawn` | Whether the mob will despawn when players get too far away. By default, shulkers and named mobs don't despawn. Fox example, to make shulkers despawn, you could do: `/beast-mob set shulker can-despawn yes`. | `true`, `false`, `yes`, `no` and single letter abbreviations. |
 | `potion-buffs` | The ID of a Potion Set that randomly selects potion buffs applied to the mob when it spawns. | See [[Potion Sets]]. |
 | `attack-potions` | The ID of a Potion Set that randomly selects potion effects applied to the victim of the mob's melee and projectile attacks when the victim takes damage. | See [[Potion Sets]]. |
 | `disguise` | The disguise applied to the mob in LibsDisguises syntax. | See [[Disguises]]. |
