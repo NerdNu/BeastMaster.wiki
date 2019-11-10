@@ -133,20 +133,18 @@ The `statue` sub-command supports the same options as `/beast-mob spawn ...` for
 
 All mob properties can be set on any mob type, but some properties that are specific to a particular kind of mob will have no effect. For example, `charged-percent` has no effect when it is applied to a mob type that is not based on `creeper`.
 
-> NOTE: This section is currently incomplete.
-
 | Property | Description | Valid Values |
 | :--- | :--- | :--- |
 | `parent-type` | The Mob Type from which this mob inherits default values for its properties. | Any mob type other than the mob's own type. |
 | `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
 | `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [Loot Table](Loot-Tables) ID. |
-| `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater. |
-| `experience` | The integer number of experience points in the XP orb dropped by the mob on death. *(Note that this is not the same as XP levels. Typical hostile overworld mobs drop 5 XP.)* | `0` or more. |
-| `follow-range` | The value of the mob's `generic.followRange` [attribute](https://minecraft.gamepedia.com/Attribute), which is how far away (in blocks) a target must get before the mob loses interest. | `0.0` to `2048.0` blocks. |
+| `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater |
+| `experience` | The integer number of experience points in the XP orb dropped by the mob on death. *(Note that this is not the same as XP levels. Typical hostile overworld mobs drop 5 XP.)* | `0` or more |
+| `follow-range` | The value of the mob's `generic.followRange` [attribute](https://minecraft.gamepedia.com/Attribute), which is how far away (in blocks) a target must get before the mob loses interest. | `0.0` to `2048.0` blocks |
 | `attack-damage` | The value of the mob's `generic.attackDamage` [attribute](https://minecraft.gamepedia.com/Attribute), which is the damage dealt in half-hearts. | `1.0` to `2048.0` |
-| `attack-speed` | | |
-| `speed` | | |
-| `fying-speed` | | |
+| `attack-speed` | The value of the mob's `generic.attackSpeed` [attribute](https://minecraft.gamepedia.com/Attribute). *Note: this will be removed.* | |
+| `speed` | The value of the mob's `generic.movementSpeed` [attribute](https://minecraft.gamepedia.com/Attribute).  The mob's maximum speed in blocks/second is a bit over 43 times this value, but can be affected by various conditions. See the [Minecraft wiki entry](https://minecraft.gamepedia.com/Attribute) for more information. | `0.0` to `1024.0` |
+| `fying-speed` | The `generic.flyingSpeed` [attribute](https://minecraft.gamepedia.com/Attribute) of parrots in some unknown units. Other flying mobs are unaffected by this. | `0.0` to `1024.0` |
 | `pick-up-percent` | The percentage chance that the mob will be able to pick up items. Whether a mob can pick up items or not is selected when the mob spawns and does not change (unless altered by a command). | `0.0` to `100.0` |
 | `baby-percent` | The percentage chance that a mob is a baby. | `0.0` to `100.0` |
 | `charged-percent` | The percentage chance that a creeper is charged. | `0.0` to `100.0` |
@@ -154,7 +152,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `glowing` | Whether the mob is rendered with a white glowing outline. | `true`, `false`, `yes`, `no` and single letter abbreviations. |
 | `name` | The name of the mob, shown in death messages and on the name plate. | Text, including [formatting codes](https://minecraft.gamepedia.com/Formatting_codes) beginning with `&`. |
 | `show-name-plate` | Whether the mob's name is visible on its name plate when the player is not looking directly at the mob. | `true`, `false`, `yes`, `no` and single letter abbreviations. |
-| `breath-seconds` | The number of seconds the mob can hold its breath before it starts to suffocate. | `0.0` or more. |
+| `breath-seconds` | The number of seconds the mob can hold its breath before it starts to suffocate. | `0.0` or more |
 | `helmet` | The ID of the [Item](Items) in the mob's helmet slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `helmet-drop-percent` | The percentage chance that the mob will drop its helmet on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
