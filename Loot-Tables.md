@@ -5,7 +5,7 @@ BeastMaster uses loot tables to randomly select an [[item|Items]] or a [[mob|Mob
 
 The properties of a mob can be configured to specify loot tables that randomly select items to be:
 
- * dropped when a mob dies (e.g. `/beast-mob set creeper drops creeper-drops`),
+ * dropped when a mob dies <br>(e.g. `/beast-mob set creeper drops creeper-drops`),
  * worn by a mob as armour or held as weapon (e.g. `/beast-mob set zombie main-hand zombie-weapons-table`), or
  * dropped when a block is mined (e.g. `/beast-zone add-block world_nether quartz_ore quartz-ore-drops`).
 
