@@ -130,7 +130,7 @@ If you run `/beast-loot info knight-drops`, you will see that the loot table is 
 If you then go ahead and spawn some more `knight` statues (`/beast-mob statue knight here`) and kill them, you'll see they sometimes drop iron nuggets, sometimes 1 gold nugget, sometimes both and sometimes neither.
 
 
-# How Multiple-Selection Works
+## How Multiple-Selection Works
 
 When a multiple-selection loot table is called upon to produce drops, BeastMaster steps through *all of the entries in the table* and for each entry does the following:
 
