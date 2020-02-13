@@ -81,7 +81,7 @@ After the above command, `ccc` would no longer inherit any properties from `ppp`
 ## Unset Properties
 There are many properties that *could* be applied to a mob type, but by default they are all unset (with the exception of `entity-type` which is always computed automatically from the oldest ancestor). When a property is not set and a value has not been inherited for that property from any ancestors, BeastMaster just gives you a mob that is identical to a vanilla mob with regard to that property. So, for example, if you don't set `main-hand-drop-percent` for a mob type or any of its ancestors, then the effective main hand drop chance is the vanilla Minecraft default, 8.5%.
 
-> *Note that there is no way (currently) to clear a property to the vanilla default in an ancestor that has inherited a non-default property value: `/beast-mob clear <mob-id> <property-id>` makes a property unset, which means it is inherited. If an ancestor sets a value for that property, that value will be inherited.
+> *Note that there is no way (currently) to clear a property to the vanilla default in an ancestor that has inherited a non-default property value: `/beast-mob clear <mob-id> <property-id>` makes a property unset, which means it is inherited. If an ancestor sets a value for that property, that value will be inherited.*
 
 
 ## Temporal Scope of Properties
