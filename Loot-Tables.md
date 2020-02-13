@@ -14,7 +14,34 @@ The properties of a mob can be configured to specify loot tables that randomly s
 
 Consult the [[Mob Property Reference|Mobs#mob-property-reference]] for mob properties that can be assigned loot table IDs.
 
-[[Zones]] can also be configured to use loot tables to randomly select a replacement for individual types of *naturally spawned* mobs. For example, to replace endermen that spawn naturally in the `world_the_end` zone with a mob that is selected randomly from the `end-mobs` table, use `/beast-zone replace-mob world_the_end enderman end-mobs`.
+[[Zones]] can also be configured to use loot tables to randomly select a replacement for individual types of *naturally spawned* mobs. For example, to replace endermen that spawn naturally in the `world_the_end` zone with a mob that is selected randomly from the `end-mobs` table, use:
+
+    /beast-zone replace-mob world_the_end enderman end-mobs
+
+
+## Creating Loot Tables
+
+
+## Adding Drops to Loot Tables
+
+
+## How Drops Are Selected
+
+
+## The `default` Drop
+
+
+## The `nothing` Drop
+
+
+## Item Drops
+
+
+## Mob Drops
+
+
+
+## Loot Table Command Reference
 
 
 ***
