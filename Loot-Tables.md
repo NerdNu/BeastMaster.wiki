@@ -5,7 +5,7 @@ BeastMaster uses loot tables to randomly select an [[item|Items]] or a [[mob|Mob
 
 ----
 
-The properties of a mob can be configured to specify loot tables that randomly select things to be:
+The properties of a mob can be configured to specify loot tables that randomly select things that will be:
 
  * dropped when a mob dies,
    <br>e.g. `/beast-mob set creeper drops creeper-drops`,
