@@ -36,7 +36,7 @@ And we'll define some test items:
  * Holding an iron nugget, define `knight-silver` with: <br>`/best-item define knight-silver`
 
 
-## Creating a Loot Table to Select Worn Armour
+## Example: Creating a Loot Table to Select Worn Armour
 
 For our demonstration mob, we want to use a loot table to randomly select the chest plate worn by our knight, so we run the following commands:
 
@@ -82,12 +82,26 @@ That is exactly the same as saying:
 
 which adds the pre-define item `air` as a possible outcome of the selection process.
 
-When a loot table is used to select a single item, either because it is configured for single-selection, or because it's used in a context where it implicitly *has to be* single-selection, the table returns a *weighted selection* of its entries.
+When a loot table is used to select a single item, either because it is configured for single-selection, or because it's used in a context where it implicitly *has to be* single-selection, the table returns a *weighted selection* of its entries. With *weighted selection* the probability of selecting any loot table drop is the weight of that entry divided by the sum of the weights of all entries.
+
+So for example, if we set the weight for the nothing drop to 100:
+
+    /beast-loot add-drop knight-chest nothing 100
+
+then the total weight would be 30 + 30 + 100 = 160, and the chance of selecting a red leather chest plate, for example, would be 30 / 160 * 100% = 18.75%. The chance of the knight not wearing either chest plate would be 100 / 160 * 100% = 62.5%. Note however, that `/beast-loot info knight` will still show the drop probabilities as 30%, 30% and 100%. This is because it's not possible for a multiple-selection table to know in advance when it will be used for single-selection.
+
+
+## Explicitly Configuring Single-Selection
+
+You can configure a loot table
 
 ## Implicit Single-Selection Contexts
 
 
-## Adding Drops to Loot Tables
+## Example: Configuring Items Dropped on Mob Death
+
+
+## The Mathematics of Multiple-Selection
 
 
 ## How Drops Are Selected
