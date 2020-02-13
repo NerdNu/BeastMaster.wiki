@@ -158,6 +158,10 @@ If you set the percentage chance of the default drop to 100%, then you will get 
 
 Note that this doesn't change the number of items in each dropped item stack. Instead, it reduces how often the default drop is allowed to come into the world (in this case to 50% of the time). However, on average, over time, the effect on the total amount of default loot dropped by the mob is the same: a reduction to 50%.
 
+Similar considerations apply to loot tables that drop custom items when a block is mined. If you set up a loot table to drop custom loot when you mine dirt, for example, then it's extremely likely that you want to include the `default` drop with a probability of 100%, or else players will be confused that they mined dirt but they didn't get a dirt block.
+
+The `default` drop can also be used in the case of a loot table that controls the replacement of natural mob spawns in a zone. In that situation, the `default` drop signifies that the natural mob spawn should be allowed to proceed unchanged.
+
 
 ## The `nothing` Drop
 
