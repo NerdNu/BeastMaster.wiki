@@ -146,13 +146,22 @@ Imagine that you are using a multiple-selection loot table in a context where mu
 Minecraft has certain conventions for how often valuable items drop. Wither skulls drop at a rate of 2.5% (1 in 40), or 4% (1 in 25) when using Looting 3. If you have custom drops from a loot table that are notionally valuable, you probably don't want to set the total probability of one of them dropping much higher than about 5%; so if you have 10 of them, then you might reasonably choose to give each drop a probability of only 0.5%.
 
 
-## How Drops Are Selected
-
-
 ## The `default` Drop
+
+After a while of killing `knights` you will notice that they don't drop the normal things that wither skeletons would normally drop - skulls, bones, coal, stone swords. Those drops only occur when the loot table includes an entry for the `default` drop, for example:
+
+    /beast-loot add-drop knight-drops default 100
+
+If you set the percentage chance of the default drop to 100%, then you will get exactly the same amount of that vanilla Minecraft loot as the vanilla Minecraft mob would drop by default. But you can reduce that. For example, to halve the amount of default drops a mob produces:
+
+    /beast-loot add-drop knight-drops default 50
+
+Note that this doesn't change the number of items in each dropped item stack. Instead, it reduces how often the default drop is allowed to come into the world (in this case to 50% of the time). However, on average, over time, the effect on the total amount of default loot dropped by the mob is the same: a reduction to 50%.
 
 
 ## The `nothing` Drop
+
+Loot tables can be configured to drop nothing, as already demonstrated with the `knight-chest`. This kind of drop is only useful in the case where the loot table will be used to produce a single item. In the case of a multi-selection mode table, in a context where it *can* drop multiple items, all of the drops that are not `nothing` will have a chance to produce something that is not nothing. Even if the table drops "nothing", since it's multiple-selection, it can also drop "something" as well, and something plus nothing is something.
 
 
 ## Item Drops
@@ -160,6 +169,8 @@ Minecraft has certain conventions for how often valuable items drop. Wither skul
 
 ## Mob Drops
 
+
+## Drop Properties
 
 
 ## Loot Table Command Reference
