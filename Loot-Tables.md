@@ -83,7 +83,7 @@ That is exactly the same as saying:
 which adds the pre-defined item `air` as a possible outcome of the selection process.
 
 
-== Single-Selection is Weighted Selection ==
+## Single-Selection is Weighted Selection
 
 When a loot table is used to select a single item, either because it is configured for single-selection, or because it's used in a context where it implicitly *has to be* single-selection, the table returns a *weighted selection* of its entries. With *weighted selection* the probability of selecting any loot table drop is the weight of that entry divided by the sum of the weights of all entries.
 
