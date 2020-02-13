@@ -1,6 +1,5 @@
 Start: [[Home]] ⬩ Previous: [[Mobs]] ⬩ Next: [[Zones]]
 ***
-# Overview
 
 BeastMaster uses loot tables are used to randomly select an [[item|Items]] or a [[mob|Mobs]]. There are no pre-defined loot tables; you create them yourself using `/beast-loot add`.
 
