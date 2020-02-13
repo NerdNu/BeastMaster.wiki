@@ -70,7 +70,7 @@ And we can get a description of our new loot table with:
 
 If you spawn a few more knight statues, you may begin to suspect that something is not quite right. The total probability of the knight wearing a chest plate is 30% + 30% = 60%. The outcome is not specified the other 40% of the time. And yet all of the knights end up wearing either a red chestplate or a blue one. There are no knights that don't wear a chest plate.
 
-The reason for this is that, loot tables have two distinct modes of operation: *single-selection* and *multiple-selection*. Loot tables will, by default, select multiple items, but when used for certain specific purposes (such as selecting worn or held items), only a single item will be selected, as if the table had been configured for single-selection mode.
+The reason for this is that loot tables have two distinct modes of operation: *single-selection* and *multiple-selection*. Loot tables will, by default, select multiple items, but when used for certain specific purposes (such as selecting worn or held items), only a single item will be selected, as if the table had been configured for single-selection mode.
 
 We can change the `knight-chest` loot table to select no armour easily enough:
 
