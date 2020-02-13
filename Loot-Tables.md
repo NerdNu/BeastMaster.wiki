@@ -30,9 +30,40 @@ And we'll define some test items:
 
  * Holding a red leather chest plate, define the `red-chest` item with: <br>`/beast-item define red-chest`.
  * Holding a blue leather chest plate, define the `blue-chest` item with: <br>`/beast-item define blue-chest`.
+ * Holding a gold nugget, define `knight-gold` with: <br>`/best-item define knight-gold`
+ * Holding an iron nugget, define `knight-silver` with: <br>`/best-item define knight-silver`
 
 
-## Creating Loot Tables
+## Creating a Loot Table to Select Worn Armour
+
+For our demonstration mob, we want to use a loot table to randomly select the chest plate worn by our knight, so we run the following commands:
+
+    /beast-loot add knight-chest
+    /beast-loot add-drop knight-chest item red-chest 30
+    /beast-loot add-drop knight-chest item blue-chest 30
+
+Those commands create a the `knight-chest` loot table with a 30% chance of selecting the `red-chest` item and a 30% chance of selecting the `blue-chest` item.
+
+We can then configure the knight to wear whatever that table selects with:
+
+    /beast-mob set knight chest-plate knight-chest
+
+Finally, we can spawn an inert statue of our new mob with:
+
+    /beast-mob statue knight here
+
+
+## Single vs Multiple Selection Loot Tables
+
+
+
+## Listing Loot Tables and their Contents
+
+We can list all of the loot tables defined so far with:
+
+    /beast-loot list
+
+And we can get a description of our new 
 
 
 ## Adding Drops to Loot Tables
