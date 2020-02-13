@@ -118,7 +118,7 @@ We'll create another loot table to represent the items dropped by the knight whe
 
     /beast-loot add knight-drops
     /beast-loot add-drop knight-drops item knight-gold 20
-    /beast-loot add-drop knight-drops item knight-silver 40 10 20
+    /beast-loot add-drop knight-drops item knight-silver 40 5 10
     /beast-mob set knight drops knight-drops
 
 The last command configures the `knight` mob to drop items from the `knight-drops` loot table when it dies.
