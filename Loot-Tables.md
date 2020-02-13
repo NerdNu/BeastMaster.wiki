@@ -148,7 +148,7 @@ Minecraft has certain conventions for how often valuable items drop. Wither skul
 
 ## The `default` Drop
 
-After a while of killing `knights` you will notice that they don't drop the normal things that wither skeletons would normally drop - skulls, bones, coal, stone swords. Those drops only occur when the loot table includes an entry for the `default` drop, for example:
+After a while of killing `knights` you will notice that they don't drop the things that wither skeletons would normally drop - skulls, bones, coal, stone swords. Those drops only occur when the loot table includes an entry for the `default` drop, for example:
 
     /beast-loot add-drop knight-drops default 100
 
