@@ -1,12 +1,12 @@
 Start: [[Home]] ⬩ Previous: [[Mobs]] ⬩ Next: [[Zones]]
 ***
 
-BeastMaster uses loot tables are used to randomly select an [[item|Items]] or a [[mob|Mobs]]. There are no pre-defined loot tables; you create them yourself using `/beast-loot add`.
+BeastMaster uses loot tables to randomly select an [[item|Items]] or a [[mob|Mobs]]. There are no pre-defined loot tables; you create them yourself using `/beast-loot add`.
 
-The properties of a mob can be configured to specify loot tables that randomly select items that are:
+The properties of a mob can be configured to specify loot tables that randomly select items to be:
 
  * dropped when a mob dies (e.g. `/beast-mob set creeper drops creeper-drops`),
- * worn by a mob as armour or held as weapon (e.g. `/beast-mob set zombie drops zombie-weapons-table`), or
+ * worn by a mob as armour or held as weapon (e.g. `/beast-mob set zombie main-hand zombie-weapons-table`), or
  * dropped when a block is mined (e.g. `/beast-zone add-block world_nether quartz_ore quartz-ore-drops`).
 
 Consult the [[Mob Property Reference|Mobs#mob-property-reference]] for mob properties that can be assigned loot table IDs.
