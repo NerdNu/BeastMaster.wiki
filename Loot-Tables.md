@@ -28,8 +28,8 @@ In order to demonstrate loot table concepts, we'll define a test mob (a type of 
 
 And we'll define some test items:
 
- * Holding a red leather chest plate, define the `red-chest` item with: `/beast-item define red-chest`.
- * Holding a blue leather chest plate, define the `blue-chest` item with: `/beast-item define blue-chest`.
+ * Holding a red leather chest plate, define the `red-chest` item with: <br>`/beast-item define red-chest`.
+ * Holding a blue leather chest plate, define the `blue-chest` item with: <br>`/beast-item define blue-chest`.
 
 
 ## Creating Loot Tables
