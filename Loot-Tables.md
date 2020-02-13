@@ -70,7 +70,7 @@ And we can get a description of our new loot table with:
 
 If you spawn a few more knight statues, you may begin to suspect that something is not quite right. The total probability of the knight wearing a chest plate is 30% + 30% = 60%. The outcome is not specified the other 40% of the time. And yet all of the knights end up wearing either a red chestplate or a blue one. There are no knights that don't wear a chest plate.
 
-The reason for this is that, loot tables have two distinct modes of operation: single-selection and multiple-selection. Loot tables will, by default, select multiple items, but when used for certain specific purposes (such as selecting worn or held items), only a single item will be selected, as if the table had been configured for single-selection mode.
+The reason for this is that, loot tables have two distinct modes of operation: *single-selection* and *multiple-selection*. Loot tables will, by default, select multiple items, but when used for certain specific purposes (such as selecting worn or held items), only a single item will be selected, as if the table had been configured for single-selection mode.
 
 We can change the `knight-chest` loot table to select no armour easily enough:
 
@@ -80,7 +80,10 @@ That is exactly the same as saying:
 
     /beast-loot add-drop knight-chest item air 40
 
-which adds the pre-define item `air` as a possible outcome of the selection process.
+which adds the pre-defined item `air` as a possible outcome of the selection process.
+
+
+== Single-Selection is Weighted Selection ==
 
 When a loot table is used to select a single item, either because it is configured for single-selection, or because it's used in a context where it implicitly *has to be* single-selection, the table returns a *weighted selection* of its entries. With *weighted selection* the probability of selecting any loot table drop is the weight of that entry divided by the sum of the weights of all entries.
 
@@ -88,20 +91,59 @@ So for example, if we set the weight for the nothing drop to 100:
 
     /beast-loot add-drop knight-chest nothing 100
 
-then the total weight would be 30 + 30 + 100 = 160, and the chance of selecting a red leather chest plate, for example, would be 30 / 160 * 100% = 18.75%. The chance of the knight not wearing either chest plate would be 100 / 160 * 100% = 62.5%. Note however, that `/beast-loot info knight` will still show the drop probabilities as 30%, 30% and 100%. This is because it's not possible for a multiple-selection table to know in advance when it will be used for single-selection.
+then the total weight would be 30 + 30 + 100 = 160, and the chance of selecting a red leather chest plate, for example, would be 30 / 160 * 100% = 18.75%. The chance of the knight wearing nothing as a chest plate would be 100 / 160 * 100% = 62.5%. Note however, that `/beast-loot info knight` will still show the drop probabilities as 30%, 30% and 100%. This is because it's not possible for a multiple-selection table to know in advance when it will be used for a single-selection purpose.
 
 
 ## Explicitly Configuring Single-Selection
 
-You can configure a loot table
+You can configure a loot table to always select a single item in all cases:
+
+    /beast-loot single knight-chest yes
+
+Currently, this doesn't change the output of `/beast-loot info` to reflect the effective drop probabilities due to weighted selection, but it probably will in the future. Explicitly configuring single-selection mode is most useful for selecting a dropped item when a mob dies, or when a block is mined.
+
 
 ## Implicit Single-Selection Contexts
 
+The specific cases where a multiple-selection loot table behaves as a single-selection table are:
 
-## Example: Configuring Items Dropped on Mob Death
+ * when selecting armour for a mob to wear or items to hold,
+ * when selecting a mob to spawn as a passenger of another mob, and
+ * when selecting the mob that will replace a natural-spawned mob in a zone,
+
+
+## Example: Configuring Items Dropped on Mob Death - Multiple-Selection
+
+We'll create another loot table to represent the items dropped by the knight when it dies:
+
+    /beast-loot add knight-drops
+    /beast-loot add-drop knight-drops item knight-gold 20
+    /beast-loot add-drop knight-drops item knight-silver 40 10 20
+    /beast-mob set knight drops knight-drops
+
+The last command configures the `knight` mob to drop items from the `knight-drops` loot table when it dies.
+
+If you run `/beast-loot info knight-drops`, you will see that the loot table is described as `multiple` (meaning multiple-selection) and has two entries: a 20% chance of dropping one `knight-gold` and a 40% chance of dropping 5-10 `knight-silver`.
+
+> *Note that since no minimum or maximum number of `knight-gold` items to drop was specified, that loot table entry defaulted to dropping exactly one item (no more, no less).*
+
+If you then go ahead and spawn some more `knight` statues (`/beast-mob statue knight here`) and kill them, you'll see they sometimes drop iron nuggets, sometimes 1 gold nugget, sometimes both and sometimes neither.
+
+
+# How Multiple-Selection Works
+
+When a multiple-selection loot table is called upon to produce drops, BeastMaster steps through *all of the entries in the table* and for each entry does the following:
+
+ * Chose a random number from 0 to 100%.
+ * If the random number is less than the probability of the entry, then that entry is dropped. A new item stack of the entry's item type is created and the number of items in the stack is set as another random value between the minimum and maximum number of items specified.
+ * If the random number is greater than or equal to the probability of the entry, then BeastMaster moves on to the next one.
 
 
 ## The Mathematics of Multiple-Selection
+
+Imagine that you are using a multiple-selection loot table in a context where multiple items can be selected (e.g. mob death drops). Say the table has 10 entries which each drop a single item with a probability of 2%. The average chance of getting at least one item to drop is 10 * 2% = 20%.
+
+Minecraft has certain conventions for how often valuable items drop. Wither skulls drop at a rate of 2.5% (1 in 40), or 4% (1 in 25) when using Looting 3. If you have custom drops from a loot table that are notionally valuable, you probably don't want to set the total probability of one of them dropping much higher than about 5%; so if you have 10 of them, then you might reasonably choose to give each drop a probability of only 0.5%.
 
 
 ## How Drops Are Selected
