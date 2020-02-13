@@ -54,7 +54,7 @@ Finally, we can spawn an inert statue of our new mob with:
 
     /beast-mob statue knight here
 
-> *Note that you don't have to set up a loot table for each type of armour worn by your custom mobs. You can configure mobs to always wear a specific item, e.g. `/beast-mob set knight chest-plate red-chest`. This is just a conveniently simple example of using loot tables to select one thing from several options.
+> *Note that you don't have to set up a loot table for each type of armour worn by your custom mobs. You can configure mobs to always wear a specific item, e.g. `/beast-mob set knight chest-plate red-chest`. This is just a conveniently simple example of using loot tables to select one thing from several options.*
 
 
 ## Listing Loot Tables and their Contents
