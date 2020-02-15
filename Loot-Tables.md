@@ -197,9 +197,18 @@ Each property has a dedicated `/beast-loot` sub-command to configure the propert
 
     /beast-loot sound knight-drops knight-gold block_note_block_chime
 
-Recall that `knight-drops` is the name of the loot table assigned to the `drops` property of the `knight` mob.
+Recall that `knight-drops` is the name of the loot table assigned to the `drops` property of the `knight` mob. `block_note_block_chime` is one of the sound names in the Bukkit `Sound` API, listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 
 The following table describes all of the drop property sub-commands and their options:
+
+| Sub-Command | Arguments | Description |
+| :--- | :--- | :--- |
+| `glowing` | `` | |
+| `invulnerable` | `` | |
+| `logged` | `` | |
+| `objective` | `` | |
+| `sound` | `` | |
+| `xp` | `` | |
 
 
 ## Loot Table Command Reference
