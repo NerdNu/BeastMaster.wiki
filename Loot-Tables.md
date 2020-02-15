@@ -191,6 +191,15 @@ Loot tables can express several situations in which a mob can spawn:
 
 
 ## Drop Properties
+Each of the mob and item drops in a loot table can have additional properties that either modify the dropped item or mob, or cause additional things to happen when the drop is selected. For example, you can play a sound when a specific drop is selected, or make a dropped item glow.
+
+Each property has a dedicated `/beast-loot` sub-command to configure the property. The drop that is modified by the property is nominated by the identifier of the mob or item to be dropped. For example, to play a chime sound when a `knight` drops `knight-gold`, you would enter:
+
+    /beast-loot sound knight-drops knight-gold block_note_block_chime
+
+Recall that `knight-drops` is the name of the loot table assigned to the `drops` property of the `knight` mob.
+
+The following table describes all of the drop property sub-commands and their options:
 
 
 ## Loot Table Command Reference
