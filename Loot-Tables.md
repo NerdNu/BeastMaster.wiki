@@ -199,47 +199,52 @@ Each property has a dedicated `/beast-loot` sub-command to configure the propert
 
 Recall that `knight-drops` is the name of the loot table assigned to the `drops` property of the `knight` mob. `block_note_block_chime` is one of the sound names in the Bukkit `Sound` API, listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 
-The following table describes all of the drop property sub-commands and their options:
-
-| Sub-Command | Arguments | Description |
-| :--- | :--- | :--- |
-| `glowing` | `<loot-id> <yes-or-no>` | If the final argument is truthy (e.g. `yes`), then the dropped item or mob is given the glow effect, with infinite duration. |
-| `invulnerable` | `<loot-id> <yes-or-no>` | If the final argument is truthy, the dropped mob or item can not be damaged. |
-| `logged` | `<loot-id> <item-id> <yes-or-no>` | If the final argument is truthy, the item drop will be recorded in the server's console logs. If the drop is notionally "valuable", it's a good idea to turn logging on. |
-| `objective` | `<loot-id> <item-id> (<obj-id>|none)` | |
-| `sound` | `<loot-id> <item-id> <sound> [<range> <pitch>]` | |
-| `xp` | `` | |
+All of the drop properties default to an inert state where they have no effect. For example, the default `glowing` property is false (no glow effect) and the default `sound` is no sound (i.e. silence). The full list of drop property sub-commands is: `glowing`, `logged`, `invulnerable`, `objective`, `sound` and `xp`. These are described in the [[Loot Table Command Reference|Loot Tables#loot-table-command-reference]].
 
 
 ## Loot Table Command Reference
 
  * `/beast-loot help` - Show usage help.
+
  * `/beast-loot add <loot-id>` - Define a new loot table. 
+
  * `/beast-loot remove <loot-id>` - Remove the definition of the specified loot table.
+
  * `/beast-loot info <loot-id>` - Describe the specified loot table.
+
  * `/beast-loot list` - List all loot tables.
+
  * `/beast-loot add-drop <loot-id> <drop-type> [<id>] <percentage-chance> [<min>] [<max>]` - Create or modify a drop in the loot table. 
    * The `<drop-type>` can be `nothing`, `default`, `item` or `mob`; `item` and `mob` types require the `<id>` of the item or mob type to be specified.
    * `<percentage-chance>` is probability of the drop from 0.0 to 100.0.
    * `<min>` is the number of dropped items or mobs, and defaults to 1. 
    * `<max>` is the maximum number of dropped items or mobs and defaults to `<min>`.
+
  * `/beast-loot remove-drop <loot-id> <id>` - Remove the specified drop from the possible drops in the loot table.
+
  * `/beast-loot list-drops <loot-id>` - List all possible drops from this loot table.
+
  * `/beast-loot single <loot-id> <yes-or-no>` - Specifies whether the loot table will drop a single drop or multiple independent drops.
    * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`. If yes, a single drop will be selected to drop and drop chances are interpreted as relative preferences. If no, multiple drops may drop, according to their drop chances.
- * `/beast-loot objective <loot-id> <item-id> (<obj-id>|none)` - Signify that this drop causes an objective to spawn, or not if the objective ID is `none`. Only item drops can trigger an objective.
- * `/beast-loot logged <loot-id> <item-id> <yes-or-no>` - Enables or disables logging of this drop in the console.
+
+ * `/beast-loot glowing <loot-id> <drop-id> <yes-or-no>` - Controls whether the specified drop is glowing. (Default drops are not affected.)
    * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`.
- * `/beast-loot sound <loot-id> <item-id> <sound> [<range> <pitch>]` - Signify that this drop causes a sound to play.
+
+ * `/beast-loot invulnerable <loot-id> <drop-id> <yes-or-no>` - Controls whether the specified drop is invulnerable.
+   * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`.
+
+ * `/beast-loot logged <loot-id> <drop-id> <yes-or-no>` - Enables or disables logging of this drop in the console.
+   * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`.
+
+ * `/beast-loot objective <loot-id> <item-id> (<obj-id>|none)` - Signify that this drop causes an objective to spawn, or not if the objective ID is `none`. Only item drops can trigger an objective.
+
+ * `/beast-loot sound <loot-id> <drop-id> <sound> [<range> <pitch>]` - Signify that this drop causes a sound to play.
    * `<sound>` is a sound name from the Bukkit API or `none`. 
    * `<range>` is the range of the sound in blocks.
    * `<pitch>` is playback speed, from 0.5 to 2.0.
    * `<range>` and `<pitch>` can be omitted, in which case they default to 15.0 and 1.0, respectively.
- * `/beast-loot xp <loot-id> <item-id> <xp>` - Signify that this drop will be accompanied by a specified amount of XP, or 0 to suppress the XP. NOTE: This option does not affect XP from vanilla default drops.
- * `/beast-loot invulnerable <loot-id> <yes-or-no>` - Controls whether the specified drop is invulnerable.
-   * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`.
- * `/beast-loot glowing <loot-id> <yes-or-no>` - Controls whether the specified drop is glowing. (Default drops are not affected.)
-   * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`.
+
+ * `/beast-loot xp <loot-id> <drop-id> <xp>` - Signify that this drop will be accompanied by a specified amount of XP, or 0 to suppress the XP. NOTE: This option does not affect XP from vanilla default drops.
 
 ***
 Start: [[Home]] ⬩ Previous: [[Mobs]] ⬩ Next: [[Zones]]
