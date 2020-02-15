@@ -171,9 +171,23 @@ Loot tables can be configured to drop nothing, as already demonstrated with the 
 
 
 ## Item Drops
+These are the most commonly used drops. You've already seen an example of these:
+
+    /beast-loot add-drop knight-drops item knight-silver 40 5 10
+
+Note that the drop is specified as the word `item`, followed by the identifier of an [[item|Items]] that must be defined at the time the drop occurs.
 
 
 ## Mob Drops
+To add a mob drop to a loot table, specify the drop as the word `mob`, followed by the identifier of the [[mob type|Mobs]]. For example, to signify that there is a 10% chance of a cave spider spawn when you kill a `knight`, write:
+
+    /beast-loot add-drop knight-drops item cavespider 10
+ 
+Loot tables can express several situations in which a mob can spawn:
+
+ * As already demonstrated, you can configure a mob type's `drops` property with a loot table that includes a mob spawn, in order to spawn a mob when a mob dies. 
+ * You can set up the loot table that controls mining drops in a zone with a chance of spawning mobs when you mine a particular type of block. See [[Zones]].
+ * You can set up the loot table that controls replacement of natural mob spawns in a [[zone|Zones]] to spawn different mobs.
 
 
 ## Drop Properties
