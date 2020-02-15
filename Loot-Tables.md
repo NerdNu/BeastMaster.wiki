@@ -203,11 +203,11 @@ The following table describes all of the drop property sub-commands and their op
 
 | Sub-Command | Arguments | Description |
 | :--- | :--- | :--- |
-| `glowing` | `` | |
-| `invulnerable` | `` | |
-| `logged` | `` | |
-| `objective` | `` | |
-| `sound` | `` | |
+| `glowing` | `<loot-id> <yes-or-no>` | If the final argument is truthy (e.g. `yes`), then the dropped item or mob is given the glow effect, with infinite duration. |
+| `invulnerable` | `<loot-id> <yes-or-no>` | If the final argument is truthy, the dropped mob or item can not be damaged. |
+| `logged` | `<loot-id> <item-id> <yes-or-no>` | If the final argument is truthy, the item drop will be recorded in the server's console logs. If the drop is notionally "valuable", it's a good idea to turn logging on. |
+| `objective` | `<loot-id> <item-id> (<obj-id>|none)` | |
+| `sound` | `<loot-id> <item-id> <sound> [<range> <pitch>]` | |
 | `xp` | `` | |
 
 
