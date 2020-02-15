@@ -181,7 +181,7 @@ Note that the drop is specified as the word `item`, followed by the identifier o
 ## Mob Drops
 To add a mob drop to a loot table, specify the drop as the word `mob`, followed by the identifier of the [[mob type|Mobs]]. For example, to signify that there is a 10% chance of a cave spider spawn when you kill a `knight`, write:
 
-    /beast-loot add-drop knight-drops item cavespider 10
+    /beast-loot add-drop knight-drops mob cavespider 10
  
 Loot tables can express several situations in which a mob can spawn:
 
