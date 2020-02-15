@@ -187,7 +187,7 @@ Loot tables can be configured to drop nothing, as already demonstrated with the 
  * `/beast-loot info <loot-id>` - Describe the specified loot table.
  * `/beast-loot list` - List all loot tables.
  * `/beast-loot add-drop <loot-id> <drop-type> [<id>] <percentage-chance> [<min>] [<max>]` - Create or modify a drop in the loot table. 
-   * The `<drop-type>` can be nothing, default, item or mob; item and mob types require the `<id>` of the item or mob type to be specified.
+   * The `<drop-type>` can be `nothing`, `default`, `item` or `mob`; `item` and `mob` types require the `<id>` of the item or mob type to be specified.
    * `<percentage-chance>` is probability of the drop from 0.0 to 100.0.
    * `<min>` is the number of dropped items or mobs, and defaults to 1. 
    * `<max>` is the maximum number of dropped items or mobs and defaults to `<min>`.
