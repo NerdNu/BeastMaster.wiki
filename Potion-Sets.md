@@ -1,4 +1,5 @@
-Start: [[Home]] ⬩ Previous: [[Zones]] ⬩ Next: [[Disguises]]
+Start: [[Home]] ⬩ Previous: [[Zones]] ⬩ Next: [[Disguises]]<br>
+See also: [[Potion Set Command Reference|Command Reference#potion-set-commands]]
 
 ***
 
@@ -12,25 +13,9 @@ You can show the current contents of a Potion Set with `/beast-potion info <poti
 
 For a custom mob to utilise a Potion Set, you must set its `potion-buffs` and/or `attack-potions` properties to the identifier of the Potion Set that selects potion effects to apply.
 
+Commands for manipulating potions sets are documented in the [[Potion Set Command Reference|Command Reference#potion-set-commands]].
 
-## Command Reference
-
- * `/beast-potion help` - Show usage help.
- * `/beast-potion add <potion-set-id>` - Define a new potion set.
- * `/beast-potion remove <potion-set-id>` - Remove the specified potion set.
- * `/beast-potion list` - List all potion sets.
- * `/beast-potion info <potion-set-id>` - Describe the specified potion set.
- * `/beast-potion add-potion <potion-set-id> <percentage-chance> <seconds> <potion-type> <amplifier> [<particles>] [<ambient>] [<icon>]`
-   - Add or modify a potion in the set. Within any potion set, the `<potion-type>` is unique, so adding a new potion of the same type as an existing one overrides the latter. Note that the last three arguments are optional.
-     - `<seconds>` is the duration of the potion effect, or use `inf` to signify infinite duration.
-     - `<potion-type>` is the effect type, e.g. `BLINDNESS`.
-     - `<amplifier>` is the potion level, starting at 1.
-     - `<particles>` (yes/no/y/n/true/false/t/f/on/off) specifies whether particles should be visible.
-     - `<ambient>` (yes/no/y/n/true/false/t/f/on/off) specifies whether the potion is "ambient" (like a beacon). Ambient potion effects have less obtrusive particles.
-     - `<icon>` (yes/no/y/n/true/false/t/f/on/off) specifies whether the potion's icon should be shown in the client.
- * `/beast-potion remove-potion <potion-set-id> <potion-type>` - Remove the potion with the specified type.
-
-You can type `/beast-potion add-potion` to list available potion types. As of Minecraft 1.14.3, the available potion types are: `absorption`, `bad_omen`, `blindness`, `conduit_power`, `confusion`, `damage_resistance`, `dolphins_grace`, `fast_digging`, `fire_resistance`, `glowing`, `harm`, `heal`, `health_boost`, `hero_of_the_village`, `hunger`, `increase_damage`, `invisibility`, `jump`, `levitation`, `luck`, `night_vision`, `poison`, `regeneration`, `saturation`, `slow`, `slow_digging`, `slow_falling`, `speed`, `unluck`, `water_breathing`, `weakness`, `wither`
+You can type `/beast-potion add-potion` to list all [available potion types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html).
 
 
 ## Example: Potion Buffs Given to a Mob
