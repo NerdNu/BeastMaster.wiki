@@ -1,6 +1,6 @@
 ## Contents
 
- 1. [[Yes/No Arguments|Command-Reference#yes-no-arguments]]
+ 1. [[Yes/No Arguments|Command-Reference#yesno-arguments]]
  1. [[Bukkit API Links|Command-Reference#bukkit-api-links]]
  1. [[Zone Commands|Command-Reference#zone-commands]]
  1. [[Item Commands|Command-Reference#item-commands]]
