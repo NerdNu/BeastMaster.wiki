@@ -1,4 +1,6 @@
-Start: [[Home]] ⬩ Previous: [[Items]] ⬩ Next: [[Loot Tables]]
+Start: [[Home]] ⬩ Previous: [[Items]] ⬩ Next: [[Loot Tables]]<br>
+See also: [[Mob Command Reference|Command Reference#mob-commands]]
+
 ***
 
 The `/beast-mob` command allows you to customise the properties of Minecraft mobs and to define new types of mobs. 
