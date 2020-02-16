@@ -2,10 +2,11 @@
 
  1. [[Yes/No Arguments|Command-Reference#yesno-arguments]]
  1. [[Bukkit API Links|Command-Reference#bukkit-api-links]]
- 1. [[Zone Commands|Command-Reference#zone-commands]]
  1. [[Item Commands|Command-Reference#item-commands]]
- 1. [[Loot Table Commands|Command-Reference#loot-table-commands]]
  1. [[Mob Commands|Command-Reference#mob-commands]]
+ 1. [[Loot Table Commands|Command-Reference#loot-table-commands]]
+ 1. [[Zone Commands|Command-Reference#zone-commands]]
+ 1. [[Potion Set Commands|Command-Reference#potion-set-commands]]
  1. [[Objective Commands|Command-Reference#objective-commands]]
  1. [[Administrative Commands|Command-Reference#administrative-commands]]
 
@@ -25,22 +26,7 @@ Many commands expect arguments that are the standard vanilla Minecraft names of 
  * [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) - types of entities, including mobs.
  * [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - types of blocks and vanilla items.
  * [Sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - names of sound effects.
-
-
-## Zone Commands
-
-Note: BeastMaster's zone support is currently incomplete and only works correctly for a single zone in a given world. A later version will support subdivision of zones into smaller volumes.
-
- * `/beast-zone help` - Show usage help.
- * `/beast-zone add <zone-id> <world>` - Add a new zone in the specified world.
- * `/beast-zone remove <zone-id>` - Remove the definition of the specified zone.
- * `/beast-zone square <zone-id> <x> <z> <radius>` - Set the bounds of the zone to be a square centred on (x,z) with the specified radius (half side-length).
- * `/beast-zone list` - List all zones.
- * `/beast-zone replace-mob <zone-id> <entity-type> <loot-id>` - Set the loot table that defines replacement of newly spawned mobs of the specified [Bukkit entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) in this zone. Use `none` as the loot table to disable replacement of a mob.
- * `/beast-zone list-replacements <zone-id>` - List the loot tables responsible for defining mob replacements in the specified zone.
- * `/beast-zone add-block <zone-id> <material> <loot-id>` - Add a block type to watch for break events. When a block of the specified material is broken, consult the specified loot table to see what drops. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
- * `/beast-zone remove-block <zone-id> <material>` - Remove the custom loot drop for the specified block type. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
- * `/beast-zone list-blocks <zone-id>` - List all block types in the zone that drop special loot, and their corresponding loot tables.
+ * [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) - types of potion effects, which includes effects that can't be brewed into vanilla Minecraft potions; for example - beacon effects and dolphin's grace.
 
 
 ## Item Commands
@@ -54,6 +40,20 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
  * `/beast-item info <item-id>` - Describe the specified item.
  * `/beast-item name [<text>]` - Set the displayed name of the item in the player's main hand, including colour codes beginning with '&'. Omitting text clears the name.
  * `/beast-item lore [<text>]` - Set the lore of the item in the player's main hand. Omitting text clears the lore. Multiple lines can be separated by the pipe symbol, '|'. Doubling up the pipe (i.e. '||') inserts a single pipe character.
+
+
+## Mob Commands
+
+ * `/beast-mob help` - Show usage help.
+ * `/beast-mob add <mob-id> <parent-id>` - Define a new mob type as a subtype of the specified parent mob type. Mob type IDs are case insensitive, and all Bukkit API mob types are pre-defined with underscores omitted from their names. 
+ * `/beast-mob remove <mob-id>` - Remove the definition of the specified mob type.
+ * `/beast-mob list` - List all mob types.
+ * `/beast-mob info <mob-id>` - Describe the specified mob type.
+ * `/beast-mob get <mob-id> <property>` - Get the configured value of the specified property of the mob type.
+ * `/beast-mob set <mob-id> <property> <value>` - Set the configured value of the specified property of the mob type. The value "default" sets the property to that inherited from the parent mob type.
+ * `/beast-mob clear <mob-id> <property>` - Clear the specified property of the mob type, so that it will be inherited from the parent type.
+ * `/beast-mob spawn <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type either "here" (player location), "there" (where the player is looking) or at explicitly specified coordinates in a named world. A player must be in-game to use the "here" or "there" variants.
+ * `/beast-mob statue <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type, as with `/beast-mob spawn ...`, but the spawned mob will have no AI and will therefore not move.
 
 
 ## Loot Table Commands
@@ -86,18 +86,20 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
  * `/beast-loot xp <loot-id> <item-id> <xp>` - Signify that this drop will be accompanied by a specified amount of XP, or 0 to suppress the XP. NOTE: This option does not affect XP from vanilla default drops.
 
 
-## Mob Commands
+## Zone Commands
 
- * `/beast-mob help` - Show usage help.
- * `/beast-mob add <mob-id> <parent-id>` - Define a new mob type as a subtype of the specified parent mob type. Mob type IDs are case insensitive, and all Bukkit API mob types are pre-defined with underscores omitted from their names. 
- * `/beast-mob remove <mob-id>` - Remove the definition of the specified mob type.
- * `/beast-mob list` - List all mob types.
- * `/beast-mob info <mob-id>` - Describe the specified mob type.
- * `/beast-mob get <mob-id> <property>` - Get the configured value of the specified property of the mob type.
- * `/beast-mob set <mob-id> <property> <value>` - Set the configured value of the specified property of the mob type. The value "default" sets the property to that inherited from the parent mob type.
- * `/beast-mob clear <mob-id> <property>` - Clear the specified property of the mob type, so that it will be inherited from the parent type.
- * `/beast-mob spawn <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type either "here" (player location), "there" (where the player is looking) or at explicitly specified coordinates in a named world. A player must be in-game to use the "here" or "there" variants.
- * `/beast-mob statue <mob-id> (here|there|<world> <x> <y> <z>)` - Spawn a mob of the specified mob type, as with `/beast-mob spawn ...`, but the spawned mob will have no AI and will therefore not move.
+Note: BeastMaster's zone support is currently incomplete and only works correctly for a single zone in a given world. A later version will support subdivision of zones into smaller volumes.
+
+ * `/beast-zone help` - Show usage help.
+ * `/beast-zone add <zone-id> <world>` - Add a new zone in the specified world.
+ * `/beast-zone remove <zone-id>` - Remove the definition of the specified zone.
+ * `/beast-zone square <zone-id> <x> <z> <radius>` - Set the bounds of the zone to be a square centred on (x,z) with the specified radius (half side-length).
+ * `/beast-zone list` - List all zones.
+ * `/beast-zone replace-mob <zone-id> <entity-type> <loot-id>` - Set the loot table that defines replacement of newly spawned mobs of the specified [Bukkit entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) in this zone. Use `none` as the loot table to disable replacement of a mob.
+ * `/beast-zone list-replacements <zone-id>` - List the loot tables responsible for defining mob replacements in the specified zone.
+ * `/beast-zone add-block <zone-id> <material> <loot-id>` - Add a block type to watch for break events. When a block of the specified material is broken, consult the specified loot table to see what drops. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+ * `/beast-zone remove-block <zone-id> <material>` - Remove the custom loot drop for the specified block type. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+ * `/beast-zone list-blocks <zone-id>` - List all block types in the zone that drop special loot, and their corresponding loot tables.
 
       
 ## Objective Commands
