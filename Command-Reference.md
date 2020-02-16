@@ -104,6 +104,8 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
 
 ## Potion Set Commands
 
+> *Note: you can type `/beast-potion add-potion` to list all available potion types. These correspond to the Bukkit API [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) constants.*
+
  * `/beast-potion help` - Show usage help.
  * `/beast-potion add <potion-set-id>` - Define a new potion set.
  * `/beast-potion remove <potion-set-id>` - Remove the specified potion set.
