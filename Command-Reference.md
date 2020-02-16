@@ -1,11 +1,30 @@
 ## Contents
 
- 1. [Zone Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#zone-commands)
- 1. [Item Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#item-commands)
- 1. [Loot Table Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#loot-table-commands)
- 1. [Mob Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#mob-commands)
- 1. [Objective Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#objective-commands)
- 1. [Administrative Commands](https://github.com/NerdNu/BeastMaster/wiki/Command-Reference#administrative-commands)
+ 1. [[Yes/No Arguments|Command-Reference#yes-no-arguments]]
+ 1. [[Bukkit API Links|Command-Reference#bukkit-api-links]]
+ 1. [[Zone Commands|Command-Reference#zone-commands]]
+ 1. [[Item Commands|Command-Reference#item-commands]]
+ 1. [[Loot Table Commands|Command-Reference#loot-table-commands]]
+ 1. [[Mob Commands|Command-Reference#mob-commands]]
+ 1. [[Objective Commands|Command-Reference#objective-commands]]
+ 1. [[Administrative Commands|Command-Reference#administrative-commands]]
+
+
+## Yes/No Arguments
+
+Several BeastMaster commands accept a `<yes-or-no>` argument that specifies whether a particular option is enabled. These arguments accept the following synonyms for `yes` and `no`:
+
+ * `yes`: `y`, `true`, `t`, `on`
+ * `no`: `n`, `false`, `f`, `off`
+
+
+## Bukkit API Links
+
+Many commands expect arguments that are the standard names of things in the Bukkit plugin API (Application Programming Interface). Accordingly, here are links to lists of those standard names:
+
+ * [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) - types of entities, including mobs.
+ * [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - types of blocks and items.
+ * [Sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - names of sound effects.
 
 
 ## Zone Commands
