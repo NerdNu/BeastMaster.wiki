@@ -1,4 +1,4 @@
-Start: [[Home]] ⬩ Previous: [[Command Interface]] ⬩ Next: [[Mobs]]
+Start: [[Home]] ⬩ Previous: [[Command Interface]] ⬩ Next: [[Mobs]]<br>
 See also: [[Item Command Reference|Command Reference#item-commands]]
 
 ***
