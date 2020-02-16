@@ -227,6 +227,9 @@ All of the drop properties default to an inert state where they have no effect. 
  * `/beast-loot single <loot-id> <yes-or-no>` - Specifies whether the loot table will drop a single drop or multiple independent drops.
    * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`. If yes, a single drop will be selected to drop and drop chances are interpreted as relative preferences. If no, multiple drops may drop, according to their drop chances.
 
+ * `/beast-loot direct <loot-id> <item-id> <yes-or-no>` - Controls whether the specified drop is placed straight into the triggering player's inventory.
+   * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`.
+
  * `/beast-loot glowing <loot-id> <drop-id> <yes-or-no>` - Controls whether the specified drop is glowing. (Default drops are not affected.)
    * `<yes-or-no>` is case insensitive and can be one of `yes`/`no`/`y`/`n`/`true`/`false`/`t`/`f`/`on`/`off`.
 
