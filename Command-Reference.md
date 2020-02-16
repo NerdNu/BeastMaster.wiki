@@ -46,47 +46,68 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
 
 ## Item Commands
 
- * `/beast-item` - Configure items.
-   * `/beast-item help` - Show usage help.
-   * `/beast-item define <item-id>` - Define a new item type as the thing held in the player's main hand. 
-   * `/beast-item redefine <item-id>` - Redefine the specified item type as the thing held in the player's main hand. 
-   * `/beast-item remove <item-id>` - Remove the definition of the specified item type.
-   * `/beast-item get <item-id> [<count>]` - Give the player `<count>` of the item type with the specified, previously defined ID.
-   * `/beast-item list` - List all item types.
-   * `/beast-item name [<text>]` - Set the displayed name of the item in the player's main hand, including colour codes beginning with '&'. Omitting text clears the name.
-   * `/beast-item lore [<text>]` - Set the lore of the item in the player's main hand. Omitting text clears the lore. Multiple lines can be separated by the pipe symbol, '|'. Doubling up the pipe (i.e. '||') inserts a single pipe character.
+ * `/beast-item help` - Show usage help.
+
+ * `/beast-item define <item-id>` - Define a new item type as the thing held in the player's main hand. 
+ 
+ * `/beast-item redefine <item-id>` - Redefine the specified item type as the thing held in the player's main hand. 
+ 
+ * `/beast-item remove <item-id>` - Remove the definition of the specified item type.
+
+ * `/beast-item get <item-id> [<count>]` - Give the player `<count>` of the item type with the specified, previously defined ID.
+
+ * `/beast-item list` - List all item types.
+
+ * `/beast-item info <item-id>` - Describe the specified item.
+
+ * `/beast-item name [<text>]` - Set the displayed name of the item in the player's main hand, including colour codes beginning with '&'. Omitting text clears the name.
+
+ * `/beast-item lore [<text>]` - Set the lore of the item in the player's main hand. Omitting text clears the lore. Multiple lines can be separated by the pipe symbol, '|'. Doubling up the pipe (i.e. '||') inserts a single pipe character.
 
 
 ## Loot Table Commands
 
- * `/beast-loot` - Configure loot tables.
-   * Note that, in the following, `<yes-or-no>` is case insensitive and can be one of yes/no/true/false/t/f/on/off.
-   * `/beast-loot help` - Show usage help.
-   * `/beast-loot add <loot-id>` - Define a new loot table. 
-   * `/beast-loot remove <loot-id>` - Remove the definition of the specified loot table.
-   * `/beast-loot info <loot-id>` - Describe the specified loot table.
-   * `/beast-loot list` - List all loot tables.
-   * `/beast-loot add-drop <loot-id> <drop-type> [<id>] <percentage-chance> [<min>] [<max>]`
-     * Create or modify a drop in the loot table.
-     * The `<drop-type>` can be nothing, default, item or mob; item and mob types require the `<id>` of the item or mob type to be specified.
-     * `<percentage-chance>` is probability of the drop from 0.0 to 100.0.
-     * `<min>` is the number of dropped items or mobs, and defaults to 1.
-     * `<max>` is the maximum number of dropped items or mobs and defaults to `<min>`.
-   * `/beast-loot remove-drop <loot-id> <id>` - Remove the specified drop from the possible drops in the loot table.
-   * `/beast-loot list-drops <loot-id>` - List all possible drops from this loot table.
-   * `/beast-loot single <loot-id> <yes-or-no>` - Specifies whether the loot table will drop a single drop or multiple independent drops. 
-     * If yes, a single drop will be selected to drop and drop chances are interpreted as relative preference weights.
-     * If no, multiple drops may drop, according to their drop chances.
-   * `/beast-loot objective <loot-id> <item-id> (<obj-id>|none)` - Signify that this drop causes an objective to spawn, or not if the objective ID is "none". Only item drops can trigger an objective.
-   * `/beast-loot logged <loot-id> <item-id> <yes-or-no>` - Enables or disables logging of this drop in the console.
-   * `/beast-loot sound <loot-id> <item-id> <sound> [<range> <pitch>]` - Signify that this drop causes a sound to play. 
-     * `<sound>` is a sound name from the Bukkit API or "none".
-     * `<range>` is the range of the sound in blocks.
-     * `<pitch>` is playback speed, from 0.5 to 2.0.
-     * `<range>` and `<pitch>` can be omitted, in which case they default to 15.0 and 1.0, respectively.
-   * `/beast-loot xp <loot-id> <item-id> <xp>` - Signify that this drop will be accompanied by a specified amount of XP, or 0 to suppress the XP. NOTE: This option does not affect XP from vanilla default drops.
-   * `/beast-loot invulnerable <loot-id> <yes-or-no>` - Controls whether the specified drop is invulnerable.
-   * `/beast-loot glowing <loot-id> <yes-or-no>` - Controls whether the specified drop is glowing. (Default drops are not affected.)
+ * `/beast-loot help` - Show usage help.
+
+ * `/beast-loot add <loot-id>` - Define a new loot table. 
+
+ * `/beast-loot remove <loot-id>` - Remove the definition of the specified loot table.
+
+ * `/beast-loot info <loot-id>` - Describe the specified loot table.
+
+ * `/beast-loot list` - List all loot tables.
+
+ * `/beast-loot add-drop <loot-id> <drop-type> [<id>] <percentage-chance> [<min>] [<max>]` - Create or modify a drop in the loot table.
+   * The `<drop-type>` can be `nothing`, `default`, `item` or `mob`; `item` and `mob` types require the `<id>` of the item or mob type to be specified.
+   * `<percentage-chance>` is the probability of the drop from 0.0 to 100.0.
+   * `<min>` is the number of dropped items or mobs, and defaults to 1.
+   * `<max>` is the maximum number of dropped items or mobs and defaults to `<min>`.
+
+ * `/beast-loot remove-drop <loot-id> <id>` - Remove the specified drop from the possible drops in the loot table.
+
+ * `/beast-loot list-drops <loot-id>` - List all possible drops from this loot table.
+
+ * `/beast-loot single <loot-id> <yes-or-no>` - Specifies whether the loot table will drop a single drop or multiple independent drops. 
+   * If yes, a single drop will be selected to drop and drop chances are interpreted as relative preference weights.
+   * If no, multiple drops may drop, according to their drop chances.
+
+ * `/beast-loot direct <loot-id> <item-id> <yes-or-no>` - Controls whether the specified drop is placed straight into the triggering player's inventory.
+
+ * `/beast-loot glowing <loot-id> <id> <yes-or-no>` - Controls whether the specified drop is glowing. (Default drops are not affected.)
+
+ * `/beast-loot invulnerable <loot-id> <id> <yes-or-no>` - Controls whether the specified drop is invulnerable.
+
+ * `/beast-loot logged <loot-id> <id> <yes-or-no>` - Enables or disables logging of this drop in the console.
+
+ * `/beast-loot objective <loot-id> <item-id> (<obj-id>|none)` - Signify that this drop causes an objective to spawn, or not if the objective ID is "none". Only item drops can trigger an objective.
+
+ * `/beast-loot sound <loot-id> <id> <sound> [<range> <pitch>]` - Signify that this drop causes a sound to play. 
+   * `<sound>` is a sound name from the [Bukkit Sound API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) or `none`.
+   * `<range>` is the range of the sound in blocks.
+   * `<pitch>` is playback speed, from 0.5 to 2.0.
+   * `<range>` and `<pitch>` can be omitted, in which case they default to 15.0 and 1.0, respectively.
+
+ * `/beast-loot xp <loot-id> <item-id> <xp>` - Signify that this drop will be accompanied by a specified amount of XP, or 0 to suppress the XP. NOTE: This option does not affect XP from vanilla default drops.
 
 
 ## Mob Commands
