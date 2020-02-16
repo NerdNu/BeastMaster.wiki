@@ -20,10 +20,10 @@ Several BeastMaster commands accept a `<yes-or-no>` argument that specifies whet
 
 ## Bukkit API Links
 
-Many commands expect arguments that are the standard names of things in the Bukkit plugin API (Application Programming Interface). Accordingly, here are links to lists of those standard names:
+Many commands expect arguments that are the standard vanilla Minecraft names of things as defined in the Bukkit plugin API (Application Programming Interface). Accordingly, here are links to lists of those standard names:
 
  * [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) - types of entities, including mobs.
- * [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - types of blocks and items.
+ * [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - types of blocks and vanilla items.
  * [Sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - names of sound effects.
 
 
