@@ -17,7 +17,7 @@ If a custom item is defined with the same name as the vanilla material, then the
 
 ## Defining a Custom Item
 
-For example, we'll define a "scimitar" as a type of gold sword.
+As an example, we'll define a "scimitar" as a type of gold sword.
 
 Firstly let's get an unenchanted golden sword:
 ```
