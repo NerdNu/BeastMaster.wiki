@@ -5,9 +5,9 @@ See also: [[Item Command Reference|Command Reference#item-commands]]
 
 Minecraft items, also called item stacks, can be quite complicated. All items have a [material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#), like `dirt` or `cooked_beef` or `diamond_sword`. Items can also have a custom name, lore, enchantments and sometimes a damage value indicating wear and tear.
 
-If an item is not exactly the same as a vanilla Minecraft material, then BeastMaster requires you to separate the description of an item from the things that use it, like mobs and loot tables. You define an item by creating an example of it, and then while holding it, you tell BeastMaster the identifier (ID) used to refer to identical items.
+BeastMaster separates the description of an item from the things that use it, like mobs and loot tables. If an item is not exactly the same as a vanilla Minecraft material, then you must define a custom item. You define an item by creating an example of it, and then while holding it, you tell BeastMaster the identifier (ID) used to refer to identical items.
 
-However, BeastMaster also accepts case insensitive, vanilla material names in contexts where an item ID is expected, without first requiring you to define a custom item. For example, you can say `diamond_sword` to mean a full durability diamond sword in a loot table or mob property, as the following commands illustrate:
+However, BeastMaster also accepts case insensitive, vanilla material names in contexts where an item ID is expected, without first requiring you to define a custom item. For example, you can say `diamond_sword` to signify a full durability diamond sword in a loot table or mob property, as the following commands illustrate:
 
     /beast-mob set witherskeleton main-hand diamond_sword
     /beast-loot add-drop witherskeleton-drops item diamond_sword 5
