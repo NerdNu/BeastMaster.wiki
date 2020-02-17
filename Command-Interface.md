@@ -1,4 +1,5 @@
-Start: [[Home]] ⬩ Previous: [[Overview]] ⬩ Next: [[Items]]
+Start: [[Home]] ⬩ Previous: [[Overview]] ⬩ Next: [[Items]]<br>
+See also: [[Command Reference]]
 
 ***
 
