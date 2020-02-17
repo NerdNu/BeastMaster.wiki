@@ -5,13 +5,14 @@ See also: [[Command Reference]]
 
 BeastMaster has a kind of Object-Oriented command interface. Each concept that BeastMaster can configure is identified by distinct _noun_ that forms part of the name of the command that configures it.
 
-| Concept         | Noun  | Command       |
-| :---            | :---  | :---          |
-| [[Items]]       | item  | `/beast-item` |
-| [[Mobs]]        | mob   | `/beast-mob`  |
-| [[Loot Tables]] | loot  | `/beast-loot` |
-| [[Zones]]       | zone  | `/beast-zone` | 
-| [[Objectives]]  | obj   | `/beast-obj`  |
+| Concept          | Noun   | Command         |
+| :---             | :---   | :---            |
+| [[Items]]        | item   | `/beast-item`   |
+| [[Mobs]]         | mob    | `/beast-mob`    |
+| [[Loot Tables]]  | loot   | `/beast-loot`   |
+| [[Zones]]        | zone   | `/beast-zone`   |
+| [[Potions Sets]] | potion | `/beast-potion` |
+| [[Objectives]]   | obj    | `/beast-obj`    |
 
 Instances of the nouns are the objects to be manipulated. Each of the BeastMaster commands supports a set of _verbs_ that can be applied to that specific noun. In order to identify the specific instance of an object that will be affected, the command will also take an identifier or _ID_ of that object. The general form of BeastMaster commands is, therefore:
 
