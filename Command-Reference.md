@@ -74,7 +74,7 @@ Many commands expect arguments that are the standard vanilla Minecraft names of 
    * If yes, a single drop will be selected to drop and drop chances are interpreted as relative preference weights.
    * If no, multiple drops may drop, according to their drop chances.
  * `/beast-loot direct <loot-id> <item-id> <yes-or-no>` - Controls whether the specified drop is placed straight into the triggering player's inventory.
- * `/beast-loot glowing <loot-id> <id> <yes-or-no>` - Controls whether the specified drop is glowing. (Default drops are not affected.)
+ * `/beast-loot glowing <loot-id> <id> <yes-or-no>` - Controls whether the specified item or mob drop is glowing. (Default drops are not affected.)
  * `/beast-loot invulnerable <loot-id> <id> <yes-or-no>` - Controls whether the specified drop is invulnerable.
  * `/beast-loot logged <loot-id> <id> <yes-or-no>` - Enables or disables logging of this drop in the console.
  * `/beast-loot objective <loot-id> <item-id> (<obj-id>|none)` - Signify that this drop causes an objective to spawn, or not if the objective ID is "none". Only item drops can trigger an objective.
