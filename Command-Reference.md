@@ -1,6 +1,6 @@
 ## Contents
 
- 1. [[Yes/No Arguments|Command-Reference#yesno-arguments]]
+ 1. [["Truthy" Yes/No Arguments|Command-Reference#truthy-yesno-arguments]]
  1. [[Bukkit API Links|Command-Reference#bukkit-api-links]]
  1. [[Item Commands|Command-Reference#item-commands]]
  1. [[Mob Commands|Command-Reference#mob-commands]]
@@ -11,7 +11,7 @@
  1. [[Administrative Commands|Command-Reference#administrative-commands]]
 
 
-## Yes/No Arguments
+## "Truthy" Yes/No Arguments
 
 Several BeastMaster commands accept a `<yes-or-no>` argument that specifies whether a particular option is enabled. These arguments accept the following synonyms for `yes` and `no`:
 
