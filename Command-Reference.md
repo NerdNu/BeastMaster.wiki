@@ -71,7 +71,7 @@ Many commands expect arguments that are the standard vanilla Minecraft names of 
  * `/beast-loot remove-drop <loot-id> <id>` - Remove the specified drop from the possible drops in the loot table.
  * `/beast-loot list-drops <loot-id>` - List all possible drops from this loot table.
  * `/beast-loot single <loot-id> <yes-or-no>` - Specifies whether the loot table will drop a single drop or multiple independent drops. 
-   * If yes, a single drop will be selected to drop and drop chances are interpreted as relative preference weights.
+   * If yes, a single drop will be selected to drop and drop chances are interpreted as relative preferences in a weighted selection.
    * If no, multiple drops may drop, according to their drop chances.
  * `/beast-loot direct <loot-id> <item-id> <yes-or-no>` - Controls whether the specified drop is placed straight into the triggering player's inventory.
  * `/beast-loot glowing <loot-id> <id> <yes-or-no>` - Controls whether the specified item or mob drop is glowing. (Default drops are not affected.)
@@ -83,7 +83,7 @@ Many commands expect arguments that are the standard vanilla Minecraft names of 
    * `<range>` is the range of the sound in blocks.
    * `<pitch>` is playback speed, from 0.5 to 2.0.
    * `<range>` and `<pitch>` can be omitted, in which case they default to 15.0 and 1.0, respectively.
- * `/beast-loot xp <loot-id> <item-id> <xp>` - Signify that this drop will be accompanied by a specified amount of XP, or 0 to suppress the XP. NOTE: This option does not affect XP from vanilla default drops.
+ * `/beast-loot xp <loot-id> <id> <xp>` - Signify that this drop will be accompanied by a specified amount of XP, or 0 to suppress the XP. NOTE: This option does not affect XP from vanilla default drops.
 
 
 ## Zone Commands
@@ -116,9 +116,9 @@ Note: BeastMaster's zone support is currently incomplete and only works correctl
      - `<seconds>` is the duration of the potion effect, or use `inf` to signify infinite duration.
      - `<potion-type>` is the effect type, e.g. `BLINDNESS`.
      - `<amplifier>` is the potion level, starting at 1.
-     - `<particles>` (yes/no/y/n/true/false/t/f/on/off) specifies whether particles should be visible.
-     - `<ambient>` (yes/no/y/n/true/false/t/f/on/off) specifies whether the potion is "ambient" (like a beacon). Ambient potion effects have less obtrusive particles.
-     - `<icon>` (yes/no/y/n/true/false/t/f/on/off) specifies whether the potion's icon should be shown in the client.
+     - `<particles>` (truthy) specifies whether particles should be visible.
+     - `<ambient>` (truthy) specifies whether the potion is "ambient" (like a beacon). Ambient potion effects have less obtrusive particles.
+     - `<icon>` (truthy) specifies whether the potion's icon should be shown in the client.
  * `/beast-potion remove-potion <potion-set-id> <potion-type>` - Remove the potion with the specified type.
 
 
