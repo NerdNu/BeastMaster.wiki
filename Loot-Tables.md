@@ -137,7 +137,7 @@ If you then go ahead and spawn some more `knight` statues (`/beast-mob statue kn
 
 As noted in [[Customising the Predefined Mob Types|https://github.com/NerdNu/BeastMaster/wiki/Mobs#customising-the-predefined-mob-types]], you can easily change the drops of vanilla mobs. For example, to ensure that shulkers always drop one extra shulker shell, you could use the following commands:
 
- 1. `/beast-mob set drops shulker shulker-drops`
+ 1. `/beast-mob set shulker drops shulker-drops`
  1. `/beast-loot add shulker-drops`
  1. `/beast-loot add-drop shulker-drops default 100`
  1. `/beast-loot add-drop shulker-drops item shulker_shell 100`
