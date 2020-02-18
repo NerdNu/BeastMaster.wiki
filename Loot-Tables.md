@@ -147,7 +147,7 @@ The effect of these commands is as follows:
  1. All shulker mobs will drop loot according to a loot table called `shulker-drops`. It doesn't matter that the table has not yet been defined. The system will handle the error gracefully.
  1. Create the `shulker-drops` loot table as empty.
  1. Add the `default` drop with a 100% probability. This ensures that all vanilla-default drops will be dropped, as a starting point.
- 1. Add `shulker_shell` as an item drop with 100% probability. The number of items is omitted and so defaults to 1. If `shulker_shell` has not been explicitly defined as a custom item, then BeastMaster will drop an item of the [SHULKER_SHELL material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#SHULKER_SHELL).
+ 1. Add `shulker_shell` as an item drop with 100% probability. The number of items is omitted and so defaults to 1. If `shulker_shell` has not been explicitly defined as a custom item, then BeastMaster will drop an item of the [SHULKER_SHELL material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html#SHULKER_SHELL), as if an item had already been defined to be that. If an item named `shulker_shell` *is* defined, then that will be dropped.
 
 The net effect of the commands is to drop 1 more shulker shell than would be dropped by vanilla Minecraft when a shulker mob dies.
 
