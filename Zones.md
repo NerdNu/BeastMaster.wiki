@@ -23,7 +23,7 @@ The above command says that the zone named `world_nether` is a square of "radius
 
 ## Controlling Mob Replacement
 
-Within a given zone zone, you can specify a loot table to replace a particular kind of naturally spawned mob. For example:
+Within a given zone, you can specify a loot table to replace a particular kind of naturally spawned mob. For example:
 
     /beast-zone replace-mob world_nether pig_zombie nether-mobs
 
@@ -39,7 +39,7 @@ The output will show the EntityType of the natural spawn and the name of the loo
 
 > *Note that "natural spawn" has a specific meaning in Minecraft. It refers to mobs that spawn naturally, typically at low light levels, at least 24 blocks away from the player. There are a range of situations where mobs spawn that are not "natural spawns". For example, mob spawner blocks do not create natural spawns, nor do spawn eggs, nor skeleton traps.*
 
-The Bukkit API defines [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) constants representing the reason why a mob spawned. For the purposes of mob replacement, BeastMaster considers the following reasons for mob spawning to be "natural" and therefore configurable:
+The Bukkit API defines [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) constants representing the reason why a mob spawned. For the purposes of mob replacement, BeastMaster considers the following reasons for mob spawning to be "natural" and therefore replaceable:
 
  * `NATURAL` - All players were far enough away and the light level was low enough.
  * `CHUNK_GEN` - A new chunk was generated.
@@ -55,6 +55,11 @@ If you want to disable replacement of a particular mob type in a zone, use `none
     /beast-zone replace-mob world_nether pig_zombie none
 
 and then `PIG_ZOMBIE` spawns will not be replaced. However, as with all mob spawns, they will undergo *configuration* per the property settings of the predefined mob types.
+
+
+## Mob Replacement Gotchas
+
+Note that in custom-generated worlds, there may be non-vanilla biomes, which will cause mobs to spawn that are appropriate to that biome, but that would not be typical in a vanilla generated world in the same dimension. So don't forget to set up replacement of those mobs in custom-generated worlds.
 
 
 ## Controlling Mining Drops
