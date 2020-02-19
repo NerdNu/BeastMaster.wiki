@@ -39,7 +39,7 @@ The output will show the EntityType of the natural spawn and the name of the loo
 
 > *Note that "natural spawn" has a specific meaning in Minecraft. It refers to mobs that spawn naturally, typically at low light levels, at least 24 blocks away from the player. There are a range of situations where mobs spawn that are not "natural spawns". For example, mob spawner blocks do not create natural spawns, nor do spawn eggs, nor skeleton traps.*
 
-The Bukkit API defines [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) constants representing the reason why a mob spawns. For the purposes of mob replacement, BeastMaster considers the following reasons for mob spawning to be "natural" and therefore configurable:
+The Bukkit API defines [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) constants representing the reason why a mob spawned. For the purposes of mob replacement, BeastMaster considers the following reasons for mob spawning to be "natural" and therefore configurable:
 
  * `NATURAL` - All players were far enough away and the light level was low enough.
  * `CHUNK_GEN` - A new chunk was generated.
