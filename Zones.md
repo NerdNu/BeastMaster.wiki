@@ -59,7 +59,7 @@ and then `PIG_ZOMBIE` spawns will not be replaced. However, as with all mob spaw
 
 ## Mob Replacement Gotchas
 
-Note that in custom-generated worlds, there may be non-vanilla biomes, which will cause mobs to spawn that are appropriate to that biome, but that would not be typical in a vanilla generated world in the same dimension. So don't forget to set up replacement of those mobs in custom-generated worlds.
+Note that in custom-generated worlds, there may be non-vanilla biomes, which will cause mobs to spawn that are appropriate to that biome. Those mobs would not be typical in a vanilla generated world in the same dimension, so don't forget to set up their replacement.
 
 
 ## Controlling Mining Drops
