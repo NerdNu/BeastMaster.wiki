@@ -29,7 +29,15 @@ Within a given zone zone, you can specify a loot table to replace a particular k
 
 The above example assumes the existence of a loot table for spawning mobs called `nether-mobs`. As noted in [[Implicit Single Selection Contexts (Loot Tables)|Loot Tables#implicit-single-selection-contexts]], in that context, the table operates in single-selection mode; it will select only a single drop entry. 
 
-The second to last command line argument in `/beast-zone replace-mob ...` is the vanilla Minecraft [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the mob that is replaced. Note that the EntityType is different from BeastMaster's idea of "predefined mob types" in that the latter drops underscores from the EntityType names, e.g. EntityType `PIG_ZOMBIE` is mob type `pigzombie`. That may not have been the best choice and those predefined mob types might get renamed in the future, but this is how it is right now.
+The second to last command line argument in `/beast-zone replace-mob ...` is the vanilla Minecraft [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the mob that is replaced. Note that the EntityType is different from BeastMaster's idea of "predefined mob types" in that the latter drops underscores from the EntityType names, e.g. EntityType `PIG_ZOMBIE` is mob type `pigzombie`. That may not have been the best choice and those predefined mob types might get renamed in the future, but that's how it is right now.
+
+You can list all of the replacements of vanilla natural spawns within a specified zone:
+
+    /beast-zone list-replacements world_nether
+
+The output will show the EntityType of the natural spawn and the name of the loot table used to select a replacement.
+
+> *Note that "natural spawn" has a specific meaning in Minecraft. It refers to mobs that spawn naturally, typically at low light levels, at least 24 blocks away from the player. There are a range of situations where mobs spawn that are not "natural spawns". For example, mob spawner blocks do not create natural spawns, nor do spawn eggs, nor skeleton traps. In fact the only spawns that are natural spawns are those whose [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) is `NATURAL`.
 
 
 ***
