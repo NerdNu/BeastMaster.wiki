@@ -27,6 +27,7 @@ Many commands expect arguments that are the standard vanilla Minecraft names of 
  * [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - types of blocks and vanilla items.
  * [Sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - names of sound effects.
  * [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) - types of potion effects, which includes effects that can't be brewed into vanilla Minecraft potions; for example - beacon effects and dolphin's grace.
+ * [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) - reasons why mobs spawn.
 
 
 ## Item Commands
