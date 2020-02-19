@@ -50,5 +50,30 @@ The Bukkit API defines [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/or
  * `SILVERFISH_BLOCK` - A player mined a block with a silverfish in it.
  * `ENDER_PEARL` - A player threw a pearl, spawning a silverfish.
 
+If you want to disable replacement of a particular mob type in a zone, use `none` as the loot table name:
+
+    /beast-zone replace-mob world_nether pig_zombie none
+
+and then `PIG_ZOMBIE` spawns will not be replaced. However, as with all mob spawns, they will undergo *configuration* per the property settings of the predefined mob types.
+
+
+## Controlling Mining Drops
+
+Within a zone, you can specify a custom loot table to drop items or mobs when you mine specific types of blocks:
+
+    /beast-zone add-block world_nether QUARTZ_ORE quartz-ore-drops
+
+The affected type of block is designated by its Bukkit API [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name. In the example above, the loot table is called `quartz-ore-drops`. Since loot tables can drop mobs as well as items, you can use BeastMaster to make game mechanics similar to how silverfish spawn from mining infested stone.
+
+> *Only naturally generated blocks that have not been placed by a player can have custom drops.*
+ 
+You can remove the custom drops from a particular type of block in a given zone with, e.g.:
+
+    /beast-zone remove-block world_nether QUARTZ_ORE quartz-ore-drops
+
+You can list all of the blocks with custom mining drops using, e.g.:
+
+    /beast-zone list-blocks world_nether
+
 ***
 Start: [[Home]] ⬩ Previous: [[Loot Tables]] ⬩ Next: [[Potion Sets]]
