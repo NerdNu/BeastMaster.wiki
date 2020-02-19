@@ -23,11 +23,11 @@ Several BeastMaster commands accept a `<yes-or-no>` argument that specifies whet
 
 Many commands expect arguments that are the standard vanilla Minecraft names of things as defined in the Bukkit plugin API (Application Programming Interface). Accordingly, here are links to lists of those standard names:
 
- * [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) - types of entities. Most of these are mobs, but entities can also be decorative items like paintings or armour stands, minecarts, falling blocks and primed TNT.
- * [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - types of blocks and vanilla items.
- * [Sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - names of sound effects.
- * [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) - types of potion effects, which includes effects that can't be brewed into vanilla Minecraft potions; for example - beacon effects and dolphin's grace.
- * [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) - reasons why mobs spawn.
+ * [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) - Types of entities. Most of these are mobs, but entities can also be decorative items like paintings or armour stands, minecarts, falling blocks and primed TNT.
+ * [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) - Types of blocks and vanilla items.
+ * [Sound](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) - Names of sound effects.
+ * [PotionEffectType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) - Types of potion effects, which includes effects that can't be brewed into vanilla Minecraft potions; for example - beacon effects and dolphin's grace.
+ * [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) - Reasons why mobs spawn.
 
 
 ## Item Commands
