@@ -37,8 +37,18 @@ You can list all of the replacements of vanilla natural spawns within a specifie
 
 The output will show the EntityType of the natural spawn and the name of the loot table used to select a replacement.
 
-> *Note that "natural spawn" has a specific meaning in Minecraft. It refers to mobs that spawn naturally, typically at low light levels, at least 24 blocks away from the player. There are a range of situations where mobs spawn that are not "natural spawns". For example, mob spawner blocks do not create natural spawns, nor do spawn eggs, nor skeleton traps. In fact the only spawns that are natural spawns are those whose [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) is `NATURAL`.*
+> *Note that "natural spawn" has a specific meaning in Minecraft. It refers to mobs that spawn naturally, typically at low light levels, at least 24 blocks away from the player. There are a range of situations where mobs spawn that are not "natural spawns". For example, mob spawner blocks do not create natural spawns, nor do spawn eggs, nor skeleton traps.*
 
+The Bukkit API defines [SpawnReason](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) constants representing the reason why a mob spawns. For the purposes of mob replacement, BeastMaster considers the following reasons for mob spawning to be "natural" and therefore configurable:
+
+ * `NATURAL` - All players were far enough away and the light level was low enough.
+ * `CHUNK_GEN` - A new chunk was generated.
+ * `REINFORCEMENTS` - A zombie summoned a reinforcement.
+ * `INFECTION` - A zombie infected a villager.
+ * `VILLAGE_INVASION` - A bunch of zombies piled onto a village.
+ * `VILLAGE_DEFENSE` - An iron golem spawned to defend a village.
+ * `SILVERFISH_BLOCK` - A player mined a block with a silverfish in it.
+ * `ENDER_PEARL` - A player threw a pearl, spawning a silverfish.
 
 ***
 Start: [[Home]] ⬩ Previous: [[Loot Tables]] ⬩ Next: [[Potion Sets]]
