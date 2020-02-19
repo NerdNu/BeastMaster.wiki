@@ -29,7 +29,7 @@ Within a given zone zone, you can specify a loot table to replace a particular k
 
 The above example assumes the existence of a loot table for spawning mobs called `nether-mobs`. As noted in [[Implicit Single Selection Contexts (Loot Tables)|Loot Tables#implicit-single-selection-contexts]], in that context, the table operates in single-selection mode; it will select only a single drop entry. 
 
-The second to last command line argument in `/beast-zone replace-mob ...` is the vanilla Minecraft [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the mob that is replaced. Note that the EntityType is different from BeastMaster's idea of "predefined mob types" in that the latter drops underscores from the EntityType names, e.g. EntityType `PIG_ZOMBIE` is mob type pigzombie. That may not have been the best choice and those predefined mob types might get renamed in the future, but this is how it is right now.
+The second to last command line argument in `/beast-zone replace-mob ...` is the vanilla Minecraft [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the mob that is replaced. Note that the EntityType is different from BeastMaster's idea of "predefined mob types" in that the latter drops underscores from the EntityType names, e.g. EntityType `PIG_ZOMBIE` is mob type `pigzombie`. That may not have been the best choice and those predefined mob types might get renamed in the future, but this is how it is right now.
 
 
 ***
