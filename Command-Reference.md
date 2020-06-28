@@ -79,6 +79,7 @@ Many commands expect arguments that are the standard vanilla Minecraft names of 
  * `/beast-loot invulnerable <loot-id> <id> <yes-or-no>` - Controls whether the specified drop is invulnerable.
  * `/beast-loot logged <loot-id> <id> <yes-or-no>` - Enables or disables logging of this drop in the console.
  * `/beast-loot objective <loot-id> <item-id> (<obj-id>|none)` - Signify that this drop causes an objective to spawn, or not if the objective ID is "none". Only item drops can trigger an objective.
+ * `/beast-loot restricted <loot-id> <id> <yes-or-no>` - Specifies whether an item drop requires player involvement to happen. Only item drops can be restricted. Restricted drops only occur when a player kills a mob; not when it dies of natural causes.
  * `/beast-loot sound <loot-id> <id> <sound> [<range> <pitch>]` - Signify that this drop causes a sound to play. 
    * `<sound>` is a sound name from the [Bukkit Sound API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html) or `none`.
    * `<range>` is the range of the sound in blocks.
