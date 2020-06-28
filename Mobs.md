@@ -144,7 +144,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `boots` | The ID of the [Item](Items) in the mob's boots slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `boots-drop-percent` | The percentage chance that the mob will drop its boots on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `breath-seconds` | The number of seconds the mob can hold its breath before it starts to suffocate. | `0.0` or more |
-| `can-despawn` | Whether the mob will despawn when players get too far away. By default, shulkers and named mobs don't despawn. Fox example, to make shulkers despawn, you could do: `/beast-mob set shulker can-despawn yes`. | ["Truthy" Yes/No values](../Command-Reference#truthy-yesno-arguments) |
+| `can-despawn` | Whether the mob will despawn when players get too far away. By default, shulkers and named mobs don't despawn. Fox example, to make shulkers despawn, you could do: `/beast-mob set shulker can-despawn yes`. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `charged-percent` | The percentage chance that a creeper is charged. | `0.0` to `100.0` |
 | `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `chest-plate-drop-percent` | The percentage chance that the mob will drop its chest plate on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
