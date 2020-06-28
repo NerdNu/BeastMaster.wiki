@@ -86,6 +86,45 @@ There are many properties that *could* be applied to a mob type, but by default 
 > *Note that there is no way (currently) to clear a property to the vanilla default in an ancestor that has inherited a non-default property value: `/beast-mob clear <mob-id> <property-id>` makes a property unset, which means it is inherited. If an ancestor sets a value for that property, that value will be inherited.*
 
 
+## Tag Set Properties
+Several mob properties, such as `tags`, `groups` and `friend-groups`, only accept comma-separated, sorted sets of strings. compared case-insensitively.
+
+Under this scheme, the text "E,D,a,C,b" signifies the set of values {"a", "b", "C", "D", "E"} and is considered equivalent to the set of the same values with different letter cases. So, in the example, "A" is a member of the set, and "a,b,c,d,e" is another representation of the set, as is "A,B,C,D,E".
+
+> *Note that normally we would use longer tag names, e.g. `boss`, rather than just single letters. Adding a tag or set of tags to a mob labels that mob as belonging to some user-defined category.*
+
+For example, you might want to label undead mobs with a custom "undead" group:
+```
+/beast-mob set skeleton groups undead,shooty
+/beast-mob set zombie groups undead
+
+/beast-mob set skeleton friend-groups undead
+/beast-mob set zombie friend-groups undead
+```
+The above example puts skeletons and zombies in the custom `undead` group, and sets the `friend-groups` property of those mob types to `undead` so that they will not target or hurt each other. The skeleton mob type also has the `shooty` group, but the example makes no further use of that.
+
+The `tag` mob type property allows BeastMaster to configure the vanilla Minecraft scoreboard tags of mobs. Scoreboard tags are used in vanilla Minecraft [target selectors](https://minecraft.gamepedia.com/Commands#Target_selectors) to select particular entities as the targets of vanilla commands. Scoreboard tags can also be operated upon using the vanilla Minecraft 
+[/tag](https://minecraft.gamepedia.com/Commands/tag) command.
+
+As an example, you could use BeastMaster to apply the tag `friends` to all cats and dog, and then murder them all with a vanilla command:
+```
+/beast-mob set cat tag friends
+/beast-mob set dog tag friends
+/kill @e[tag=friends]
+```
+
+
+## Sound Properties
+Various mob type properties encode sound effects. Sounds are input as `<type> [<range>] [<pitch>|random]`, where the `<type>` is a Bukkit API Sound constant, and is case-insensitive. When omitted, the default range is 15 metres, and the default pitch (playback speed) is random, meaning it is selected randomly in the range 0.5 to 2.0.
+
+Examples:
+```
+/beast-mob set iron-giant spawn-sound block_anvil_fall
+/beast-mob set herobrine death-sound ENTITY_WITHER_DEATH 50.00 0.50
+/beast-mob set angry-bee entity_bee_hurt 20 random
+```
+
+
 ## Temporal Scope of Properties
 Most properties are appied only once, to configure a mob in the process of spawning. If you spawn a mob, and then change the properties of its type, then the previously spawned mob will have properties that differ from the mob type definition. However, any subsequently spawned mobs will be in synchrony with the new mob type definition.
 
