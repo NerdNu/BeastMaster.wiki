@@ -191,6 +191,7 @@ Loot tables can be configured to drop nothing, as already demonstrated with the 
 
 
 ## Item Drops
+
 These are the most commonly used drops. You've already seen an example of these:
 
     /beast-loot add-drop knight-drops item knight-silver 40 5 10
@@ -199,6 +200,7 @@ Note that the drop is specified as the word `item`, followed by the identifier o
 
 
 ## Mob Drops
+
 To add a mob drop to a loot table, specify the drop as the word `mob`, followed by the identifier of the [[mob type|Mobs]]. For example, to signify that there is a 10% chance of a cave spider spawn when you kill a `knight`, write:
 
     /beast-loot add-drop knight-drops mob cavespider 10
@@ -210,8 +212,20 @@ Loot tables can express several situations in which a mob can spawn:
  * You can set up the loot table that controls replacement of natural mob spawns in a [[zone|Zones]] to spawn different mobs.
 
 
+## Restricted Drops
+
+By default, all item drops are "restricted", meaning that a player must have caused the death of the mob that dropped the item in order for the drop to occur. BeastMaster attributes the death of a mob to a player if the mob dies within 5 seconds (100 ticks) of being damaged by that player. Note that *only* item drops can be "restricted" in this way.
+
+So, by default, if a mob dies due to natural causes, without the involvement of a player, none of the death drops marked "restricted" will occur. The `/beast-loot restricted` subcommand can be used to specify that a drop in a loot table is *not* restricted, thereby allowing it to occur even if no player was involved in the death of the mob.
+
+For example:
+
+    /beast-loot restricted knight-drops knight-silver false
+
+
 ## Drop Properties
-Each of the mob and item drops in a loot table can have additional properties that either modify the dropped item or mob, or cause additional things to happen when the drop is selected. For example, you can play a sound when a specific drop is selected, or make a dropped item glow.
+
+Each of the mob and item drops in a loot table can have additional properties that either modify the dropped item or mob, or cause additional things to happen when the drop is selected. The "restricted" property of drops is one such property that you have already seen. Other examples include playing a sound when a specific drop is selected, or making a dropped item glow.
 
 Each property has a dedicated `/beast-loot` sub-command to configure the property. The drop that is modified by the property is nominated by the identifier of the mob or item to be dropped. For example, to play a chime sound when a `knight` drops `knight-gold`, you would enter:
 
