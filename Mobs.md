@@ -189,7 +189,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `charged-percent` | The percentage chance that a creeper is charged. | `0.0` to `100.0` |
 | `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `chest-plate-drop-percent` | The percentage chance that the mob will drop its chest plate on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
-| `death-sound` | The sound played on mob death. | Any [[Sound|Mobs#sound-properties]]. |
+| `death-sound` | The sound played on mob death. | Any [Sound](Mobs#sound-properties). |
 | `disguise` | The disguise applied to the mob in LibsDisguises syntax. | See [[Disguises]]. |
 | `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [Loot Table](Loot-Tables) ID. |
 | `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
@@ -213,12 +213,12 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `passenger-percent` | The percentage chance that a passenger will be spawned when `passenger` is set. If `passenger-percent` is unset, it is considered to be implicitly 100% when `passenger` has a value. | `0.0` to `100.0` |
 | `pick-up-percent` | The percentage chance that the mob will be able to pick up items. Whether a mob can pick up items or not is selected when the mob spawns and does not change (unless altered by a command). | `0.0` to `100.0` |
 | `potion-buffs` | The ID of a Potion Set that randomly selects potion buffs applied to the mob when it spawns. | See [[Potion Sets]]. |
-| `projectile-launch-sound` | The sound played when the mob launches a projectile. | Any [[Sound|Mobs#sound-properties]]. |
+| `projectile-launch-sound` | The sound played when the mob launches a projectile. | Any [Sound](Mobs#sound-properties). |
 | `show-name-plate` | Whether the mob's name is visible on its name plate when the player is not looking directly at the mob. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `silent` | Prevents the mob from playing its default vanilla sounds. This is useful for disguised mobs that don't sound like their disguise. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `size` | The integer size of a slime or phantom. | `1` or greater. |
 | `slime-can-split` | If `true` or equivalent, a slime spawns smaller slimes upon death. Setting this property to `false` prevents slimes from "splitting". | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
-| `spawn-sound` | The sound played when the mob spawns. | Any [[Sound|Mobs#sound-properties]]. |
+| `spawn-sound` | The sound played when the mob spawns. | Any [Sound](Mobs#sound-properties). |
 | `speed` | The value of the mob's `generic.movementSpeed` [attribute](https://minecraft.gamepedia.com/Attribute). The mob's maximum speed in blocks/second is a bit over 43 times this value, but can be affected by various conditions. See the [Minecraft wiki entry](https://minecraft.gamepedia.com/Attribute) for more information. | `0.0` to `1024.0` |
 
 
