@@ -189,13 +189,15 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `chest-plate-drop-percent` | The percentage chance that the mob will drop its chest plate on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `death-sound` | The sound played on mob death. | Any [Sound](Mobs#sound-properties). |
-| `disguise` | The disguise applied to the mob in LibsDisguises syntax. | See [[Disguises]]. |
+| `disguise` | The disguise applied to the mob in LibsDisguises syntax. | Any [Disguise](Disguises). |
 | `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [Loot Table](Loot-Tables) ID. |
 | `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
 | `experience` | The integer number of experience points in the XP orb dropped by the mob on death. *(Note that this is not the same as XP levels. Typical hostile overworld mobs drop 5 XP.)* | `0` or more |
 | `fying-speed` | The `generic.flyingSpeed` [attribute](https://minecraft.gamepedia.com/Attribute) of parrots in some unknown units. Other flying mobs are unaffected by this. | `0.0` to `1024.0` |
 | `follow-range` | The value of the mob's `generic.followRange` [attribute](https://minecraft.gamepedia.com/Attribute), which is how far away (in blocks) a target must get before the mob loses interest. | `0.0` to `2048.0` blocks |
+| `friend-groups` | The set of groups that the mob type refuses to target or damage. The plugin consults the `groups` property of each potential target mob and does not target it if is a "friend". This property also prevents "friends" from accidental damage, for example with projectiles. | A [comma-separated set of strings](Mobs#tag-set-properties). |
 | `glowing` | Whether the mob is rendered with a white glowing outline. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
+| `groups` | The set of groups a mob type belongs to. | A [comma-separated set of strings](Mobs#tag-set-properties). |
 | `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater |
 | `helmet` | The ID of the [Item](Items) in the mob's helmet slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `helmet-drop-percent` | The percentage chance that the mob will drop its helmet on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
@@ -209,19 +211,28 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `off-hand` | The ID of the [Item](Items) in the mob's off hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `off-hand-drop-percent` | The percentage chance that the mob will drop the item held in its off hand on death. *(Note that if the mob is holding an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `parent-type` | The Mob Type from which this mob inherits default values for its properties. | Any mob type other than the mob's own type. |
-| `passenger` | The ID of a Loot Table that spawns a passenger mob or the ID of a Mob Type to be spawned as a passenger. *Note that BeastMaster allows mobs to stack no more than 10 creatures tall. For example, if you set every creeper to spawn with a creeper as its passenger (`/beast-mob set creeper passenger creeper`) then every creeper spawned will be part of a stack of creepers 10 mobs tall.* | [Loot Table](Loot-Tables) ID or Mob Type ID |
+| `passenger` | The ID of a Loot Table that spawns a passenger mob or the ID of a Mob Type to be spawned as a passenger. *Note that BeastMaster allows mobs to stack no more than 10 creatures tall. For example, if you set every creeper to spawn with a creeper as its passenger (`/beast-mob set creeper passenger creeper`) then every creeper spawned will be part of a stack of creepers 10 mobs tall.* | A [Loot Table](Loot-Tables) ID or [Mob Type](Mobs) ID. |
 | `passenger-percent` | The percentage chance that a passenger will be spawned when `passenger` is set. If `passenger-percent` is unset, it is considered to be implicitly 100% when `passenger` has a value. | `0.0` to `100.0` |
 | `pick-up-percent` | The percentage chance that the mob will be able to pick up items. Whether a mob can pick up items or not is selected when the mob spawns and does not change (unless altered by a command). | `0.0` to `100.0` |
 | `potion-buffs` | The ID of a Potion Set that randomly selects potion buffs applied to the mob when it spawns. | See [[Potion Sets]]. |
+| `projectile-disguise` | The disguise applied to all projectiles launched by the mob. | Any [Disguise](Disguises). |
 | `projectile-hurt-sound` | The sound played when the mob is hurt by a projectile. | Any [Sound](Mobs#sound-properties). |
+| `projectile-immunity-percent` | The percentage chance that a given projectile will bounce off the mob. | `0.0` to `100.0` |
+| `projectile-immunity-sound` | The sound played when a projectile bounces off the mob due to projectile immunity. | Any [Sound](Mobs#sound-properties). | 
 | `projectile-launch-sound` | The sound played when the mob launches a projectile. | Any [Sound](Mobs#sound-properties). |
-| `projectile-mobs` | The ID of a loot table or mob type that replaces any projectiles launched by the mob. In the case of a loot table, the DEFAULT drop causes the projectile to not be replaced. | A [Loot Table ID](Loot-Tables) or [Mob ID](Mobs). |
+| `projectile-mobs` | The ID of a loot table or mob type that replaces any projectiles launched by the mob. In the case of a loot table, the DEFAULT drop causes the projectile to not be replaced. | A [Loot Table](Loot-Tables) ID or [Mob Type](Mobs) ID. |
+| `projectile-removed` | If true, removes projectiles launched by the mob on impact, rather than sticking around until despawned. This is useful for removing awkward-looking disguised projectiles. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `show-name-plate` | Whether the mob's name is visible on its name plate when the player is not looking directly at the mob. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `silent` | Prevents the mob from playing its default vanilla sounds. This is useful for disguised mobs that don't sound like their disguise. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `size` | The integer size of a slime or phantom. | `1` or greater. |
 | `slime-can-split` | If `true` or equivalent, a slime spawns smaller slimes upon death. Setting this property to `false` prevents slimes from "splitting". | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `spawn-sound` | The sound played when the mob spawns. | Any [Sound](Mobs#sound-properties). |
 | `speed` | The value of the mob's `generic.movementSpeed` [attribute](https://minecraft.gamepedia.com/Attribute). The mob's maximum speed in blocks/second is a bit over 43 times this value, but can be affected by various conditions. See the [Minecraft wiki entry](https://minecraft.gamepedia.com/Attribute) for more information. | `0.0` to `1024.0` |
+| `support-health` | How low the mob's health must be for it to start summoning support mobs. If unset, it is taken to be the mob's maximum health. | `0.0` or higher |
+| `support-health-step` | How much the mob's health must decrease since the last time it spawned support mobs before it will again spawn support mobs. If unset, any health decrease is an opportunity to spawn support mobs. | `0.0` or greater |
+| `support-mobs` | The loot table ID or mob type ID that selects mobs to spawn when the mob is damaged. | A [Loot Table](Loot-Tables) ID or [Mob Type](Mobs) ID. |
+| `support-percent` | The percentage chance of spawning support mobs when the mob is damaged. If unset, it is effectively a 100% chance. | `0.0` to `100.0` |
+| `tags` | The set of [scoreboard tags](https://minecraft.gamepedia.com/Commands/tag) to be added to the mob when it spawns. Scoreboard tags can be used to restrict the targets of vanilla Minecraft commands using the `@e[tag=value]` or `@e[tag=!value]` target selectors. | A [comma-separated set of strings](Mobs#tag-set-properties). |
 | `teleport-sound` | The sound played when the mob teleports. | Any [Sound](Mobs#sound-properties). |
 
 
