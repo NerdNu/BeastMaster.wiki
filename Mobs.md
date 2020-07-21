@@ -174,7 +174,6 @@ The `statue` sub-command supports the same options as `/beast-mob spawn ...` for
 
 All mob properties can be set on any mob type, but some properties that are specific to a particular kind of mob will have no effect. For example, `charged-percent` has no effect when it is applied to a mob type that is not based on `creeper`.
 
-
 | Property | Description | Valid Values |
 | :--- | :--- | :--- |
 | `anger-ticks` | The duration in ticks of anger for bees and pigzombies. A positive value makes wolves angry for an indeterminate period. Enderman anger apparently can't be set through the Bukkit API. | `0` or more |
@@ -205,6 +204,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `leggings-drop-percent` | The percentage chance that the mob will drop its leggings on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `main-hand` | The ID of the [Item](Items) in the mob's main hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `main-hand-drop-percent` | The percentage chance that the mob will drop the item held in its main hand on death. *(Note that if the mob is holding an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
+| `melee-hurt-sound` | The sound played for all non-projectile damage to the mob. | Any [Sound](Mobs#sound-properties). |
 | `name` | The name of the mob, shown in death messages and on the name plate. | Text, including [formatting codes](https://minecraft.gamepedia.com/Formatting_codes) beginning with `&`. |
 | `off-hand` | The ID of the [Item](Items) in the mob's off hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `off-hand-drop-percent` | The percentage chance that the mob will drop the item held in its off hand on death. *(Note that if the mob is holding an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
@@ -213,13 +213,16 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `passenger-percent` | The percentage chance that a passenger will be spawned when `passenger` is set. If `passenger-percent` is unset, it is considered to be implicitly 100% when `passenger` has a value. | `0.0` to `100.0` |
 | `pick-up-percent` | The percentage chance that the mob will be able to pick up items. Whether a mob can pick up items or not is selected when the mob spawns and does not change (unless altered by a command). | `0.0` to `100.0` |
 | `potion-buffs` | The ID of a Potion Set that randomly selects potion buffs applied to the mob when it spawns. | See [[Potion Sets]]. |
+| `projectile-hurt-sound` | The sound played when the mob is hurt by a projectile. | Any [Sound](Mobs#sound-properties). |
 | `projectile-launch-sound` | The sound played when the mob launches a projectile. | Any [Sound](Mobs#sound-properties). |
+| `projectile-mobs` | The ID of a loot table or mob type that replaces any projectiles launched by the mob. In the case of a loot table, the DEFAULT drop causes the projectile to not be replaced. | A [Loot Table ID](Loot-Tables) or [Mob ID](Mobs). |
 | `show-name-plate` | Whether the mob's name is visible on its name plate when the player is not looking directly at the mob. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `silent` | Prevents the mob from playing its default vanilla sounds. This is useful for disguised mobs that don't sound like their disguise. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `size` | The integer size of a slime or phantom. | `1` or greater. |
 | `slime-can-split` | If `true` or equivalent, a slime spawns smaller slimes upon death. Setting this property to `false` prevents slimes from "splitting". | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `spawn-sound` | The sound played when the mob spawns. | Any [Sound](Mobs#sound-properties). |
 | `speed` | The value of the mob's `generic.movementSpeed` [attribute](https://minecraft.gamepedia.com/Attribute). The mob's maximum speed in blocks/second is a bit over 43 times this value, but can be affected by various conditions. See the [Minecraft wiki entry](https://minecraft.gamepedia.com/Attribute) for more information. | `0.0` to `1024.0` |
+| `teleport-sound` | The sound played when the mob teleports. | Any [Sound](Mobs#sound-properties). |
 
 
 ## `/beast-mob` Command Help
