@@ -233,7 +233,7 @@ Each property has a dedicated `/beast-loot` sub-command to configure the propert
 
 Recall that `knight-drops` is the name of the loot table assigned to the `drops` property of the `knight` mob. `block_note_block_chime` is one of the sound names in the Bukkit `Sound` API, listed [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 
-All of the drop properties default to an inert state where they have no effect. For example, the default `glowing` property is false (no glow effect) and the default `sound` is no sound (i.e. silence). The full list of drop property sub-commands is: `direct`, `glowing`, `logged`, `invulnerable`, `objective`, `sound` and `xp`. These are described in the [[Loot Table Command Reference|Command Reference#loot-table-commands]].
+All of the drop properties default to an inert state where they have no effect. For example, the default `glowing` property is false (no glow effect) and the default `sound` is no sound (i.e. silence). The full list of drop property sub-commands is: `always-fits`, `direct`, `glowing`, `logged`, `invulnerable`, `objective`, `sound` and `xp`. These are described in the [[Loot Table Command Reference|Command Reference#loot-table-commands]].
 
 ***
 Start: [[Home]] ⬩ Previous: [[Mobs]] ⬩ Next: [[Zones]]
