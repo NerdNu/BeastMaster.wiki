@@ -52,7 +52,7 @@ ZSL supports the following predicates:
  * `wg(name)` - Return true if the location is within the WorldGuard region of the specified name, or "*" to match any region, e.g. `wg("spawn")`.
  * `y(min,max)` - Return true if the location Y coordinate is within the range [min,max] (that is, between min and max, inclusive), e.g. `y(10.75,32)`.
 
-> *Note that `wg("*")` is exactly equivalent to the expression `! wg("__global__")`; in both cases, the expression is true if location is within a WorldGuard region that is not the global region.*
+> *Note that `wg("*")` is exactly equivalent to the expression `! wg("__global__")`; in both cases, the expression is true if the location is within a WorldGuard region that is not the global region.*
 
 
 ### ZSL Operators
