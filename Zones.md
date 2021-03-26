@@ -3,18 +3,27 @@ See also: [[Zone Command Reference|Command Reference#zone-commands]]
 
 ***
 
+> *NOTE: This page is currently a work in progress.*
+
 Zones are volumes of space where the following specific plugin behaviours are affected by the BeastMaster configuration:
 
  * replacement of vanilla mining drops with an item or mob selected by a [[Loot Table|Loot Tables]], and
  * replacement of naturally-spawned mobs, and optionally mob-spawner mobs under the control of a [[Loot Table|Loot Tables]].
 
 
-## Root Zones
+## Root Zones and the Zone Hierarchy
+
+Root zones are named after a world and encompass that entire world. They are created automatically by BeastMaster. For example, the Minecraft overworld is a world named "world" and the corresponding zone is also called "world".
+
+Each root zone is the root (highest ancestor) of a parent-child hierarchy of zones in a specific world. Each child zone must be created with reference to a specific parent zone, typically a root zone. (They can have their parent zone changed later, using the `/beast-zone parent` command.) Child zones enclose some subset of the spatial volume of their parent. The parent-child hierarchy is arbitrarily deep; that is, child zones can themselves have children, which can also have children, and so on and so forth.
 
 
-## Zone Hierarchy
+## Zone Inheritance
 
- 
+By default, child zones inherit replacement of mining drops and mob spawns from their parent zone. Inherited replacements are passed on to the children of a given zone.
+
+Inheritance of replaced mobs and mining drops can be disabled for a given zone using the `/beast-zone inherit-replacements` and `/beast-zone inherit-blocks` commands, respectively.
+
 
 ## Applicable Zone at a Location
 
