@@ -37,8 +37,8 @@ BeastMaster uses a custom language called Zone Specification Language (ZSL) to s
 
 The language has two main elements:
 
- * Predicates: these are *functions* that evaluate to either true or false. The parameters to these functions are either floating point numbers (including integers, i.e. the decimal point is optional), or strings enclosed in *"double-quotes"*.
- * Operators: these combine predicates to produce more complicated expressions. All of the operators currently implemented in ZSL combine one or two Boolean (true/false) values to produce another Boolean value.
+ * **Predicates**: these are *functions* that evaluate to either true or false. The parameters to these functions are either floating point numbers (including integers, i.e. the decimal point is optional), or strings enclosed in *"double-quotes"*.
+ * **Operators**: these combine predicates to produce more complicated expressions. All of the operators currently implemented in ZSL combine one or two Boolean (true/false) values to produce another Boolean value.
 
 ### ZSL Predicates
 ZSL supports the following predicates:
