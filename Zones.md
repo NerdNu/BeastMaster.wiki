@@ -58,7 +58,7 @@ ZSL supports the following predicates:
 ### ZSL Operators
 Below are listed the operators, in descending order of precedence:
 
- * `(x)` - Parentheses can be used to specify evaluation order. The expression x, in parentheses is evaluated as a single unit, irrespective of any other expressions outside the parentheses.
+ * `(x)` - Parentheses can be used to specify evaluation order. The expression x, in parentheses, is evaluated as a single unit, irrespective of any other expressions outside the parentheses.
  * `!x` - True if expression x is false ("NOT x"), e.g `! biome("PLAINS")` means "anywhere but in the PLAINS biome".
  * `x & y` - True if both expressions x and y are true, e.g. `y(0,15) & circle(0,0,500)` means "any location that is BOTH in the diamond layer AND within 500 blocks of (0,0)".
  * `x | y` - True if either expression x or y is true, e.g. `wg("sky-cage") | y(200,255)` means "EITHER in the WorldGuard region named "sky-cage", OR anywhere else between Y 200 and Y 255".
