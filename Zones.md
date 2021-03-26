@@ -138,8 +138,20 @@ or equivalently:
 
 
 ### Example: Biomes
+To create a zone that encompasses all savanna variants:
+```
+/beast-zone add savannas world biome("SAVANNA") | biome("SAVANNA_PLATEAU") | biome("SHATTERED_SAVANNA") | biome("SHATTERED_SAVANNA_PLATEAU")
+```
 
-### Example: Intersection of a Shape 
+A future version of BeastMaster will add wildcard support for the biome name.
+
+
+### Example: Intersections and Exclusion of Volumes
+The `&` operator computes the intersection of volumes of space. Expressions of the form (a & !b) can be used to carve out exclusions: "wherever a is true, except where b is true". For example, to define a zone that covers everywhere within a 1000 block radius of (0,0) EXCEPT in rivers OR below Y 16 OR in WorldGuard regions:
+```
+/beast-zone add near-spawn circle(0,0,1000) & !(biome("RIVER") | y(0,16) | wg("*"))
+```
+
 
 ## Controlling Mob Replacement
 
