@@ -17,6 +17,7 @@ Root zones are named after a world and encompass that entire world. They are cre
 
 Each root zone is the root (highest ancestor) of a parent-child hierarchy of zones in a specific world. Each child zone must be created with reference to a specific parent zone, typically a root zone. (They can have their parent zone changed later, using the `/beast-zone parent` command.) Child zones enclose some subset of the spatial volume of their parent. The parent-child hierarchy is arbitrarily deep; that is, child zones can themselves have children, which can also have children, and so on and so forth.
 
+ * TODO: Illustration of this.
 
 ## Zone Inheritance
 
