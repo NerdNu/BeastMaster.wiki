@@ -37,10 +37,43 @@ BeastMaster uses a custom language called Zone Specification Language (ZSL) to s
 
 The language has two main elements:
 
- * Predicates: these are *functions* that evaluate to either true or false.
+ * Predicates: these are *functions* that evaluate to either true or false. The parameters to these functions are either floating point numbers, or double-quoted strings.
  * Operators: these combine predicates to produce more complicated expressions. All of the operators currently implemented in ZSL combine one or two Boolean (true/false) values to produce another Boolean value.
 
+### ZSL Predicates
+ZSL supports the following predicates:
 
+ * `biome(type)` - Return true if the location is in the specified biome type, which must be specified as a double-quoted string, e.g. `biome("PLAINS")`.
+ * `circle(x,z,radius)` - Return true if the location is within radius blocks of (x,z), e.g. `circle(0.5,0.5,100)`.
+ * `donut(x,z,min,max)` - Return true if the location is between min and max blocks of (x,z).
+ * `rect(x1,z1,x2,z2)` - Return true if the location is within the rectangle (x1,z1) to (x2,z2).
+ * `square(x,z,side)` - Return true if the location is within the square of specified side length centred on (x,z).
+ * `wg(name)` - Return true if the location is within the WorldGuard region of the specified name, or "*" to match any region, e.g. `wg("spawn")`.
+ * `y(min,max)` - Return true if the location Y coordinate is within the range [min,max] (that is, between min and max, inclusive), e.g. `y(10.75,32)`.
+
+> *Note that `wg("*")` is exactly equivalent to the expression `! wg("__global__")`; in both cases, the expression is true if location is within a WorldGuard region that is not the global region.
+
+
+### ZSL Operators
+Below are listed the operators, in descending order of precedence:
+
+(x) - Parentheses can be used to specify evaluation order.
+!x - True if expression x is false ("NOT x").
+x & y - True if both expressions x and y are true.
+x | y - True if either expression x or y is true.
+x ^ y - True if either expression x or y is true, but not both ("exclusive OR").
+
+Higher precedence operators are evaluated before lower precendence ones, rather than evaluating the expression in the order it is written, left-to-right. If you want to be clear beyond doubt, then use parentheses to explicitly specify the evaluation order.
+
+So for example:
+```
+biome("OCEAN") | !wg("*") & biome("RIVER")
+```
+is evaluated as:
+```
+biome("OCEAN") | (!(wg("*")) & biome("RIVER"))
+```
+meaning "either in the OCEAN, or in a RIVER biome where there is no WordlGuard region".
 
 
 ## Creating Zones
