@@ -233,6 +233,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `support-mobs` | The loot table ID or mob type ID that selects mobs to spawn when the mob is damaged. | A [Loot Table](Loot-Tables) ID or [Mob Type](Mobs) ID. |
 | `support-percent` | The percentage chance of spawning support mobs when the mob is damaged. If unset, it is effectively a 100% chance. | `0.0` to `100.0` |
 | `tags` | The set of [scoreboard tags](https://minecraft.gamepedia.com/Commands/tag) to be added to the mob when it spawns. Scoreboard tags can be used to restrict the targets of vanilla Minecraft commands using the `@e[tag=value]` or `@e[tag=!value]` target selectors. | A [comma-separated set of strings](Mobs#tag-set-properties). |
+| `target-damager` | When true, mobs with this property immediately target their attacker (mob or player) when damaged. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `teleport-sound` | The sound played when the mob teleports. | Any [Sound](Mobs#sound-properties). |
 
 
