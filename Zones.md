@@ -38,6 +38,9 @@ Inheritance of replaced mobs and mining drops can be disabled for a given zone u
 
 To create a new zone, you specify the new zone's ID (name), the parent zone's ID, and the shape of the new zone in ZSL.
 
+> *Note that if the parent zone is a root zone, then the parent zone ID is just the world name.*
+
+
 ### Example: Simple Geometric Shapes
 
 To create a zone encompassing everywhere within 1500 blocks of the origin (0,0) of world_nether:
