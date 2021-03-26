@@ -91,18 +91,23 @@ Many commands expect arguments that are the standard vanilla Minecraft names of 
 
 ## Zone Commands
 
-Note: BeastMaster's zone support is currently incomplete and only works correctly for a single zone in a given world. A later version will support subdivision of zones into smaller volumes.
-
  * `/beast-zone help` - Show usage help.
- * `/beast-zone add <zone-id> <world>` - Add a new zone in the specified world.
+ * `/beast-zone language` - Show Zone Specification Language help. The Zone Specification Language is used to describe the shape of a zone and is the format for the <specification> parameter in the `/beast-zone add` and `/beast-zone spec` commands.
+ * `/beast-zone add <zone-id> <parent-id> <specification>` - Add a new zone with the specified parent and specification.
  * `/beast-zone remove <zone-id>` - Remove the definition of the specified zone.
- * `/beast-zone square <zone-id> <x> <z> <radius>` - Set the bounds of the zone to be a square centred on (x,z) with the specified radius (half side-length).
- * `/beast-zone list` - List all zones.
+ * `/beast-zone parent <zone-id> <parent-id>` - Change the parent of an existing zone.
+ * `/beast-zone spec <zone-id> <specification>` - Change the Zone Specification of an existing zone.
+ * `/beast-zone list [ <parent-id> ]` - List all root zones, or list only the zones with the given parent, if specified. A root zone is a zone that has the same name as a world and encompasses that entire world.
+ * `/beast-zone move-child <zone-id> <from-pos> <to-pos>` - Move one child of the specified zone from the list position <from-pos> to position <to-pos>, preserving the relative ordering of all other children. Position arguments can be specified as numbers, from 1 to the number of children, or the word "first" as a synonym for "1" and "last" to signify the number of child zones.
+ * `/beast-zone get (here | there | <world> <x> <y> <z>)` - Get the zone information where the player is, where the player is looking, or at specified coordinates.
  * `/beast-zone replace-mob <zone-id> <entity-type> <loot-id>` - Set the loot table that defines replacement of newly spawned mobs of the specified [Bukkit entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) in this zone. Use `none` as the loot table to disable replacement of a mob.
  * `/beast-zone list-replacements <zone-id>` - List the loot tables responsible for defining mob replacements in the specified zone.
  * `/beast-zone add-block <zone-id> <material> <loot-id>` - Add a block type to watch for break events. When a block of the specified material is broken, consult the specified loot table to see what drops. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
  * `/beast-zone remove-block <zone-id> <material>` - Remove the custom loot drop for the specified block type. The material must be a case-insensitive [Bukkit material name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
  * `/beast-zone list-blocks <zone-id>` - List all block types in the zone that drop special loot, and their corresponding loot tables.
+ * `/beast-zone inherit-replacements <zone-id> <yes-or-no>` - Specify whether the zone inherits custom mob replacements from its parent zone (by default, "yes").
+ * `/beast-zone inherit-blocks <zone-id> <yes-or-no>` - Specify whether the zone inherits custom block drops from its parent zone (by default, "yes").
+ * `/beast-zone replaces-spawner-mobs <zone-id> <yes-or-no>` - Specify whether the zone replaces mobs spawned by spawner blocks (by default, "no").
 
 
 ## Potion Set Commands
