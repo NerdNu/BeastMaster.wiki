@@ -31,6 +31,15 @@ Inheritance of replaced mobs and mining drops can be disabled for a given zone u
 
 
 ## The Zone Specification Language (ZSL)
+BeastMaster uses a custom language called Zone Specification Language (ZSL) to specify the volume encompassed by a zone.
+
+> *ZSL defines a mathematical expression applied to the location of a mined block or newly-spawned mob; if the expression evaluates to "true", then the location is in the corresponding zone.*
+
+The language has two main elements:
+
+ * Predicates: these are *functions* that evaluate to either true or false.
+ * Operators: these combine predicates to produce more complicated expressions. All of the operators currently implemented in ZSL combine one or two Boolean (true/false) values to produce another Boolean value.
+
 
 
 
@@ -60,9 +69,35 @@ To create a zone encompassing a rectangle in the SW quadrant of The End:
 ```
 
 
-### Example Y Coordinate Range
+### Example: Y Coordinate Ranges
+
+To create a zone encompassing the diamond layer in the overworld:
+```
+/beast-zone add diamond-layer world y(0,16)
+```
+
+To create a zone for Y coordinates below 32 or above 128, either:
+```
+/beast-zone add extreme-y world y(0,31) | y(129,255)
+```
+Or:
+```
+/beast-zone add extreme-y world !y(32,128)
+```
+
 
 ### Example: WorldGuard Regions
+To create a zone that encompasses a WorldGuard region named "dungeon" in the "events" world:
+```
+/beast-zone add dungeon events wg("dungeon")
+```
+
+
+
+You can use `wg("*")` to signify any WorldGuard region (except `__global__`).
+
+
+### Example: Biomes
 
 ### Example: Intersection of a Shape 
 
