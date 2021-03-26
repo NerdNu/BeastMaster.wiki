@@ -51,7 +51,7 @@ ZSL supports the following predicates:
  * `wg(name)` - Return true if the location is within the WorldGuard region of the specified name, or "*" to match any region, e.g. `wg("spawn")`.
  * `y(min,max)` - Return true if the location Y coordinate is within the range [min,max] (that is, between min and max, inclusive), e.g. `y(10.75,32)`.
 
-> *Note that `wg("*")` is exactly equivalent to the expression `! wg("__global__")`; in both cases, the expression is true if location is within a WorldGuard region that is not the global region.
+> *Note that `wg("*")` is exactly equivalent to the expression `! wg("__global__")`; in both cases, the expression is true if location is within a WorldGuard region that is not the global region.*
 
 
 ### ZSL Operators
@@ -74,6 +74,8 @@ is evaluated as:
 biome("OCEAN") | (!(wg("*")) & biome("RIVER"))
 ```
 meaning "either in the OCEAN, or in a RIVER biome where there is no WordlGuard region".
+
+> *Note that the expression `rect(x1,z1,x2,z2) & y(y1,y2)` is equivalent to saying "within the axis-aligned rectangular prism defined by opposite corners (x1,y1,z1) and (x2,y2,z2)".*
 
 
 ## Creating Zones
