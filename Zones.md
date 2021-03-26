@@ -37,7 +37,7 @@ BeastMaster uses a custom language called Zone Specification Language (ZSL) to s
 
 The language has two main elements:
 
- * Predicates: these are *functions* that evaluate to either true or false. The parameters to these functions are either floating point numbers, or double-quoted strings.
+ * Predicates: these are *functions* that evaluate to either true or false. The parameters to these functions are either floating point numbers (including integers, i.e. the decimal point is optional), or strings enclosed in *"double-quotes"*.
  * Operators: these combine predicates to produce more complicated expressions. All of the operators currently implemented in ZSL combine one or two Boolean (true/false) values to produce another Boolean value.
 
 ### ZSL Predicates
@@ -101,7 +101,6 @@ To create a zone encompassing a rectangle in the SW quadrant of The End:
 /beast-zone add sw-rect world_the_end rect(400,500,800,1000)
 ```
 
-
 ### Example: Y Coordinate Ranges
 
 To create a zone encompassing the diamond layer in the overworld:
@@ -125,9 +124,15 @@ To create a zone that encompasses a WorldGuard region named "dungeon" in the "ev
 /beast-zone add dungeon events wg("dungeon")
 ```
 
-
-
-You can use `wg("*")` to signify any WorldGuard region (except `__global__`).
+To create a zone that encompasses everywhere in the overworld above Y60, except where there is a WorldGuard region:
+```
+/beast-zone add world-y60 world y(60,255) & wg("__global__")
+```
+or equivalently:
+```
+/beast-zone add world-y60 world y(60,255) & !wg("*")
+```
+(note the `!` (NOT) operator).
 
 
 ### Example: Biomes
