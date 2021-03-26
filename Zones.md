@@ -30,24 +30,38 @@ Inheritance of replaced mobs and mining drops can be disabled for a given zone u
  * TODO: Include `/beast-zone get`
 
 
-## The Zone Specification Language
+## The Zone Specification Language (ZSL)
 
 
 
 ## Creating Zones
 
-To create a new zone, use `/beast-zone add`:
+To create a new zone, you specify the new zone's ID (name), the parent zone's ID, and the shape of the new zone in ZSL.
 
-    /beast-zone add world_nether world_nether
+### Example: Simple Geometric Shapes
 
-The third argument is the name of the zone and the final argument is the name of the world where the zone exists. Since the current implementation doesn't allow worlds to be sliced up into smaller areas it makes sense to just name the zone the same as the world.
+To create a zone encompassing everywhere within 1500 blocks of the origin (0,0) of world_nether:
+```
+/beast-zone add inner-nether world_nether circle(0,0,1500)
+```
 
-Zones have a bounding shape. In the current implementation only square is supported:
+To create a zone encompassing everywhere outside of that 1500 block circle:
+```
+/beast-zone add outer-nether world_nether !circle(0,0,1500)
+```
+ * Here, the `!` ("not") operator is used to negate the `circle()` predicate. The parent zone is `world_nether`, so the location must be in that world, but will be outside the circle.
 
-    /beast-zone square world_nether 0 0 3500
+To create a zone encompassing a rectangle in the SW quadrant of The End:
+```
+/beast-zone add sw-rect world_the_end rect(400,500,800,1000)
+```
 
-The above command says that the zone named `world_nether` is a square of "radius" 3500 (diameter 7000), centred on (0,0).
 
+### Example Y Coordinate Range
+
+### Example: WorldGuard Regions
+
+### Example: Intersection of a Shape 
 
 ## Controlling Mob Replacement
 
