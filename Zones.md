@@ -9,6 +9,22 @@ Zones are volumes of space where the following specific plugin behaviours are af
  * replacement of naturally-spawned mobs, and optionally mob-spawner mobs under the control of a [[Loot Table|Loot Tables]].
 
 
+## Root Zones
+
+
+## Zone Hierarchy
+
+ 
+
+## Applicable Zone at a Location
+
+ * TODO: Include `/beast-zone get`
+
+
+## The Zone Specification Language
+
+
+
 ## Creating Zones
 
 To create a new zone, use `/beast-zone add`:
