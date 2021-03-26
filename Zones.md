@@ -73,7 +73,7 @@ is evaluated as:
 ```
 biome("OCEAN") | (!(wg("*")) & biome("RIVER"))
 ```
-meaning "either in the OCEAN, or in a RIVER biome where there is no WordlGuard region".
+meaning "either in the OCEAN, or in a RIVER biome where there is no WorldGuard region".
 
 > *Note that the expression `rect(x1,z1,x2,z2) & y(y1,y2)` is equivalent to saying "within the axis-aligned rectangular prism defined by opposite corners (x1,y1,z1) and (x2,y2,z2)".*
 
