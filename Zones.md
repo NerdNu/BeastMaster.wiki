@@ -3,7 +3,10 @@ See also: [[Zone Command Reference|Command Reference#zone-commands]]
 
 ***
 
-Zones are volumes of space where plugin behaviours are enabled. The implementation of zones in BeastMaster is currently incomplete. A complete implementation of zones would be analogous to WorldGuard *regions*, with a parent-child hierarchy and inheritance of behaviours (such as spawning custom mobs). However, at the moment, zones only work reliably in scenarios where a zone encompasses the entirety of a world.
+Zones are volumes of space where the following specific plugin behaviours are affected by the BeastMaster configuration:
+
+ * replacement of vanilla mining drops with an item or mob selected by a [[Loot Table|Loot Tables]], and
+ * replacement of naturally-spawned mobs, and optionally mob-spawner mobs under the control of a [[Loot Table|Loot Tables]].
 
 
 ## Creating Zones
