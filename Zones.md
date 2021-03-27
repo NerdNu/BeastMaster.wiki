@@ -96,7 +96,7 @@ ZSL supports the following predicates:
 
 
 ### ZSL Operators
-Below are listed the operators, in descending order of precedence:
+Supported operators are listed below, in descending order of precedence:
 
  * `(x)` - Parentheses can be used to specify evaluation order. The expression x, in parentheses, is evaluated as a single unit, irrespective of any other expressions outside the parentheses.
  * `!x` - True if expression x is false ("NOT x"), e.g `! biome("PLAINS")` means "anywhere but in the PLAINS biome".
