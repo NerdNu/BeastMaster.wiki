@@ -66,9 +66,9 @@ To determine what zone is applicable at your current location, you can use `/bea
 
 > *Note that for a location to be within a child zone, that location must also be within that child's parent. For a location to be within a zone, it must be within all of that zone's ancestors, all the way up to the root zone.*
 
-The parent-child relationship between zones is like a logical "AND". With reference to the example hierarchy in the previous section, for a point to be in zone `D` it must in fact be in zone `D` AND zone `B` AND zone `world`.
+The parent-child relationship between zones is like a logical "AND". With reference to the example hierarchy in the previous section, for a point to be in zone `D` it must be within the volumes encompassed by zone `D` AND zone `B` AND zone `world`.
 
-Also the sibling relationship between zones is like a logical "OR ELSE". If a point is in zone `B` then it could be in zone `D`, OR ELSE it could be in zone `E` (but it can't be in `D` and `E` at the same time), OR ELSE it's not in a child of `B` at all.
+Also, the sibling relationship between zones is like a logical "OR ELSE". If a point is in the volume of zone `B` then it could be in zone `D`, OR ELSE it could be in zone `E` (but it can't be in `D` and `E` at the same time), OR ELSE it's not in a child of `B` at all - it's just in `B`.
 
 
 ## Zone Inheritance
