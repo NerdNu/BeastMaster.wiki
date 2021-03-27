@@ -194,6 +194,36 @@ The `&` operator computes the intersection of volumes of space. Expressions of t
 ```
 
 
+### Example: Parent Child Hierarchy
+We define zone `far-lands` to mean everywhere more than 2000 blocks from spawn:
+```
+/beast-zone add far-lands world !circle(0,0,2000)
+```
+
+Within the `far-lands`, there is a child zone called the `far-mountains`, which is any mountain biome in the `far-lands`:
+```
+/beast-zone add far-mountains far-lands biome("GRAVELLY_MOUNTAINS") |
+                                        biome("MODIFIED_GRAVELLY_MOUNTAINS") |
+                                        biome("MOUNTAINS") |
+                                        biome("SNOWY_MOUNTAINS") |
+                                        biome("SNOWY_TAIGA_MOUNTAINS") |
+                                        biome("TAIGA_MOUNTAINS") |
+                                        biome("WOODED_MOUNTAINS")
+```
+
+The `far-mountains` zone has it's own child zone called the `far-mountain-depths` which is anywhere in the `far-mountains` below Y40 provided that there is no WorldGuard protection region at the location:
+```
+/beast-zone add far-mountain-depths far-mountains y(0,39) & wg("__global__")
+```
+
+The zones are arranged in this parent-child hierarchy:
+
+ * `world` (root zone)
+   * `far-lands` (>2000 from spawn)
+     * `far-mountains` (mountain biomes >2000 from spawn)
+       * `far-mountain-depths` (unprotected blocks below Y40 in mountain biomes >2000 from spawn)
+
+
 ## Controlling Mob Replacement
 
 Within a given zone, you can specify a loot table to replace a particular kind of naturally spawned mob. For example:
