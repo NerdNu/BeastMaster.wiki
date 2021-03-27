@@ -58,8 +58,8 @@ BeastMaster uses a *recursive* algorithm to determine which zone applies at a pa
 
  1. Start at the root zone of the applicable world.
  1. Consider each of the children of the *"current zone"* in the order they are listed.
-   * If the location is within the bounds of the child zone, then the child is the "current zone" to consider. Go back to step 2.
- 1. The result is whatever the "current zone" is after all children have been considered.
+    - If the location is within the bounds of the child zone, then the child is the "current zone" to consider. Go back to step 2.
+ 3. The result is whatever the "current zone" is after all children have been considered.
 
 To determine what zone is applicable at your current location, you can use `/beast-zone get here` when in-game. There are also variations of that command that check the zone where you are looking, or at specific coordinates. Refer to the [[Zone Command Reference|Command Reference#zone-commands]] for details.
 
