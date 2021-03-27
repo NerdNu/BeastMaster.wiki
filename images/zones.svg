@@ -6,39 +6,39 @@
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="260" y="-20" width="304.839" height="315"/>
     <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="260" y="-20" width="304.839" height="315"/>
   </g>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="266.048" y="-3.92122">
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="266.048" y="-3.92122">
     <tspan x="266.048" y="-3.92122">world</tspan>
   </text>
   <g>
     <g>
-      <rect style="fill: #add8e6" x="429.835" y="202.164" width="128.693" height="88.3883"/>
-      <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="429.835" y="202.164" width="128.693" height="88.3883"/>
+      <rect style="fill: #add8e6" x="429.834" y="202.164" width="128.693" height="88.3883"/>
+      <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="429.834" y="202.164" width="128.693" height="88.3883"/>
     </g>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="434.442" y="283.774">
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="434.442" y="283.774">
       <tspan x="434.442" y="283.774">C</tspan>
     </text>
   </g>
   <g>
-    <rect style="fill: #eedab4" x="303.07" y="78.3545" width="208.447" height="163.194"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="303.07" y="78.3545" width="208.447" height="163.194"/>
+    <rect style="fill: #eedab4" x="303.07" y="78.3544" width="208.447" height="163.194"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="303.07" y="78.3544" width="208.447" height="163.194"/>
   </g>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="308.028" y="234.953">
-    <tspan x="308.028" y="234.953">B</tspan>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="308.028" y="234.954">
+    <tspan x="308.028" y="234.954">B</tspan>
   </text>
   <g>
     <ellipse style="fill: #f8f8cc" cx="458.918" cy="197.491" rx="61.5182" ry="61.5182"/>
     <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="458.918" cy="197.491" rx="61.5182" ry="61.5182"/>
     <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="458.918" cy="197.491" rx="61.5182" ry="61.5182"/>
   </g>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="407.096" y="224.349">
-    <tspan x="407.096" y="224.349">E</tspan>
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="407.096" y="224.348">
+    <tspan x="407.096" y="224.348">E</tspan>
   </text>
   <g>
-    <rect style="fill: #e6e6fa" x="355.725" y="89.3879" width="106.05" height="109.585"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="355.725" y="89.3879" width="106.05" height="109.585"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="355.725" y="89.3879" width="106.05" height="109.585"/>
+    <rect style="fill: #e6e6fa" x="355.724" y="89.3878" width="106.05" height="109.585"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="355.724" y="89.3878" width="106.05" height="109.585"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="355.724" y="89.3878" width="106.05" height="109.585"/>
   </g>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="362.31" y="191.391">
+  <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="362.31" y="191.391">
     <tspan x="362.31" y="191.391">D</tspan>
   </text>
   <g>
@@ -47,25 +47,25 @@
       <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="339.922" cy="85.0696" rx="60" ry="60"/>
       <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="339.922" cy="85.0696" rx="60" ry="60"/>
     </g>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="301.032" y="52.5427">
-      <tspan x="301.032" y="52.5427">A</tspan>
+    <text font-size="12.8" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="301.032" y="52.5426">
+      <tspan x="301.032" y="52.5426">A</tspan>
     </text>
   </g>
-  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" x1="416.926" y1="241.773" x2="501.071" y2="241.773"/>
-  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" x1="511.324" y1="164.345" x2="511.324" y2="230.813"/>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="449.137" y="178.118">
-    <tspan x="449.137" y="178.118">★</tspan>
-    <tspan x="449.137" y="194.118">L3</tspan>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" x1="416.926" y1="241.772" x2="501.07" y2="241.772"/>
+  <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" x1="511.324" y1="164.345" x2="511.324" y2="230.812"/>
+  <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="449.138" y="178.118">
+    <tspan x="449.138" y="178.118">★</tspan>
+    <tspan x="449.138" y="194.118">L3</tspan>
   </text>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="398.028" y="9.64239">
-    <tspan x="398.028" y="9.64239">★</tspan>
+  <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="398.028" y="9.64238">
+    <tspan x="398.028" y="9.64238">★</tspan>
     <tspan x="398.028" y="25.6424">L1</tspan>
   </text>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="380.229" y="115.114">
-    <tspan x="380.229" y="115.114">★</tspan>
-    <tspan x="380.229" y="131.114">L2</tspan>
+  <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="372.133" y="109.909">
+    <tspan x="372.133" y="109.909">★</tspan>
+    <tspan x="372.133" y="125.909">L2</tspan>
   </text>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="459.44" y="255.056">
+  <text font-size="12.8" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="459.44" y="255.056">
     <tspan x="459.44" y="255.056">★</tspan>
     <tspan x="459.44" y="271.056">L4</tspan>
   </text>
