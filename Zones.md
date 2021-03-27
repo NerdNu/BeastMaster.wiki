@@ -17,16 +17,37 @@ Root zones are named after a world and encompass that entire world. They are cre
 
 Each root zone is the root (highest ancestor) of a parent-child hierarchy of zones in a specific world. Each child zone must be created with reference to a specific parent zone, typically a root zone. (They can have their parent zone changed later, using the `/beast-zone parent` command.) Child zones enclose some subset of the spatial volume of their parent. The parent-child hierarchy is arbitrarily deep; that is, child zones can themselves have children, which can also have children, and so on and so forth.
 
-Consider the following zone hierarchy, where child zones are indented by one level:
 
- * `world` (root zone)
-     * `A`
-     * `B`
-         * `D`
-         * `E`
-     * `C`
+## Applicable Zone at a Location
+Consider the following zone hierarchy, where child zones are indented by one level.
 
 Zones A, B and C are the first, second and third children of the root zone in the overworld. Zones D and E are children of zone B.
+
+<table style="width: 100%; border:0px solid transparent;">
+<tr>
+<td>
+[[/images/zones.svg]]
+</td>
+
+<td>
+Hierarchy:
+<p>
+<ul>
+  <li><code>world</code> (root zone)</li>
+  <ul>
+    <li><code>A</code></li>
+    <li><code>B</code></li>
+    <ul>
+      <li><code>D</code></li>
+      <li><code>E</code></li>
+    </ul>
+    <li><code>C</code></li>
+  </ul>
+</ul>
+</td>
+</tr>
+</table>
+
 
 
 ## Zone Inheritance
@@ -34,11 +55,6 @@ Zones A, B and C are the first, second and third children of the root zone in th
 By default, child zones inherit replacement of mining drops and mob spawns from their parent zone. Inherited replacements are passed on to the children of a given zone.
 
 Inheritance of replaced mobs and mining drops can be disabled for a given zone using the `/beast-zone inherit-replacements` and `/beast-zone inherit-blocks` commands, respectively.
-
-
-## Applicable Zone at a Location
-
- * TODO: Include `/beast-zone get`
 
 
 ## The Zone Specification Language (ZSL)
