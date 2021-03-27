@@ -48,7 +48,10 @@ Hierarchy:
 </tr>
 </table>
 
+In the scenario depicted above:
 
+ * Location L1 (marked by the star) is in the `world` zone. There are no child zones at that location, so there is only one possibility.
+ * Location L2 is in zone `A`. Zone `B`, and its child `D`, also overlap the location, but `A` is the first child of `world` and takes precedence over any subsequent children.
 
 ## Zone Inheritance
 
