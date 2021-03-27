@@ -3,8 +3,6 @@ See also: [[Zone Command Reference|Command Reference#zone-commands]]
 
 ***
 
-> *NOTE: This page is currently a work in progress.*
-
 Zones are volumes of space where the following specific plugin behaviours are affected by the BeastMaster configuration:
 
  * replacement of vanilla mining drops with an item or mob selected by a [[Loot Table|Loot Tables]], and
@@ -19,9 +17,7 @@ Each root zone is the root (highest ancestor) of a parent-child hierarchy of zon
 
 
 ## Applicable Zone at a Location
-Consider the following zone hierarchy, where child zones are indented by one level.
-
-Zones A, B and C are the first, second and third children of the root zone in the overworld. Zones D and E are children of zone B.
+Consider the following zone hierarchy, where child zones are indented by one level relative to their parent. Zones A, B and C are the first, second and third children of the root zone in the overworld. Zones D and E are children of zone B.
 
 <table style="width: 100%; border:0px solid transparent;">
 <tr>
@@ -55,7 +51,7 @@ In the scenario depicted above:
  * Location L3 is in zone `D`. The children of a zone take precedence over the zone, so `D` takes precedence over `B`. Also, among `B`s children, `D` is listed before `E` and so takes precedence over `E`.
  * Location L4 is in zone `C`. This is because it is outside zone `B`, so none of `B`'s children are checked.
 
-> *Note that, as in the example, where zones overlap, the applicable zone will depend on the order of the children. BeastMaster's `/beast-zone move` command can be used to change the order of the children of a zone.
+> *Note that, as in the example, where zones overlap, the applicable zone will depend on the order of the children. BeastMaster's `/beast-zone move-child` command can be used to change the order of the children of a zone.
 
 > *Note also that for a location to be within a child zone, that location must also be within that child's parent. For a location to be within a zone, it must be within all of that zone's ancestors, all the way up to the root zone.*
 
@@ -66,8 +62,7 @@ BeastMaster uses a *recursive* algorithm to determine which zone applies at a pa
    * If the location is within the bounds of the child zone, then the child is the "current zone" to consider. Go back to step 2.
  1. The result is whatever the "current zone" is after all children have been considered.
 
-
-
+To determine what zone is applicable at your current location, you can use `/beast-zone get here` when in-game. There are also variations of that command that check the zone where you are looking, or at specific coordinates. Refer to the [[Zone Command Reference|Command Reference#zone-commands]] for details.
 
 
 ## Zone Inheritance
