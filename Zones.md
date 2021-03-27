@@ -102,7 +102,7 @@ Supported operators are listed below, in descending order of precedence:
  * `!x` - True if expression x is false ("NOT x"), e.g `! biome("PLAINS")` means "anywhere but in the PLAINS biome".
  * `x & y` - True if both expressions x and y are true, e.g. `y(0,15) & circle(0,0,500)` means "any location that is BOTH in the diamond layer AND within 500 blocks of (0,0)".
  * `x | y` - True if either expression x or y is true, e.g. `wg("sky-cage") | y(200,255)` means "EITHER in the WorldGuard region named "sky-cage", OR anywhere else between Y 200 and Y 255".
- * `x ^ y` - True if either expression x or y is true, but not both ("exclusive OR"), e.g. `square(0,0,500) ^ circle(0,0,550)` means "in the square or the circle, but not in both (basically the corners of the square only)".
+ * `x ^ y` - True if either expression x or y is true, but not both ("exclusive OR"), e.g. `square(0,0,500) ^ circle(0,0,500)` means "in the square or the circle, but not in both (basically the corners of the square only)".
 
 Higher precedence operators are evaluated before lower precendence ones, rather than evaluating the expression in the order it is written, left-to-right. If you want to be clear beyond doubt, then use parentheses to explicitly specify the evaluation order.
 
