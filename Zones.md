@@ -52,6 +52,23 @@ In the scenario depicted above:
 
  * Location L1 (marked by the star) is in the `world` zone. There are no child zones at that location, so there is only one possibility.
  * Location L2 is in zone `A`. Zone `B`, and its child `D`, also overlap the location, but `A` is the first child of `world` and takes precedence over any subsequent children.
+ * Location L3 is in zone `D`. The children of a zone take precedence over the zone, so `D` takes precedence over `B`. Also, among `B`s children, `D` is listed before `E` and so takes precedence over `E`.
+ * Location L4 is in zone `C`. This is because it is outside zone `B`, so none of `B`'s children are checked.
+
+> *Note that, as in the example, where zones overlap, the applicable zone will depend on the order of the children. BeastMaster's `/beast-zone move` command can be used to change the order of the children of a zone.
+
+> *Note also that for a location to be within a child zone, that location must also be within that child's parent. For a location to be within a zone, it must be within all of that zone's ancestors, all the way up to the root zone.*
+
+BeastMaster uses a *recursive* algorithm to determine which zone applies at a particular location. Since there is a root zone for every world, which encompasses the whole world, BeastMaster will always find the root zone if no other zone is applicable. The algorithm is:
+
+ 1. Start at the root zone of the applicable world.
+ 1. Consider each of the children of the *"current zone"* in the order they are listed.
+   * If the location is within the bounds of the child zone, then the child is the "current zone" to consider. Go back to step 2.
+ 1. The result is whatever the "current zone" is after all children have been considered.
+
+
+
+
 
 ## Zone Inheritance
 
