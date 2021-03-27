@@ -230,6 +230,15 @@ If you want to disable replacement of a particular mob type in a zone, use `none
 and then `PIG_ZOMBIE` spawns will not be replaced. However, as with all mob spawns, they will undergo *configuration* per the property settings of the predefined mob types.
 
 
+## Replacing Mob Spawner Mobs
+By default, BeastMaster does not replace mobs spawned by mob spawners. However, you can change this on a per-zone basis, e.g.:
+```
+/beast-zone replaces-spawner-mobs dungeon-zone yes
+```
+
+> *Note that this setting is not inherited from parent zones; you must configure it specifically in each zone where you require it.*
+
+
 ## Mob Replacement Gotchas
 
 Note that in custom-generated worlds, there may be non-vanilla biomes, which will cause mobs to spawn that are appropriate to that biome. Those mobs would not be typical in a vanilla generated world in the same dimension, so don't forget to set up their replacement.
