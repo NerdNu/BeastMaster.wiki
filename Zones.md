@@ -211,7 +211,7 @@ Within the `far-lands`, there is a child zone called the `far-mountains`, which 
                                         biome("WOODED_MOUNTAINS")
 ```
 
-The `far-mountains` zone has it's own child zone called the `far-mountain-depths` which is anywhere in the `far-mountains` below Y40 provided that there is no WorldGuard protection region at the location:
+The `far-mountains` zone has it's own child zone called the `far-mountain-depths` which is anywhere in the `far-mountains` below Y40, provided that there is no WorldGuard protection region at the location:
 ```
 /beast-zone add far-mountain-depths far-mountains y(0,39) & wg("__global__")
 ```
