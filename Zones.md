@@ -50,7 +50,7 @@ In the scenario depicted above:
  * Location L3 is in zone `D`. The children of a zone take precedence over the zone, so `D` takes precedence over `B`. Also, among `B`s children, `D` is listed before `E` and so takes precedence over `E`.
  * Location L4 is in zone `C`. This is because it is outside zone `B`, so none of `B`'s children are checked.
 
-> *Note that, as in the example, where zones overlap, the applicable zone will depend on the order of the children. BeastMaster's `/beast-zone move-child` command can be used to change the order of the children of a zone.
+> *Note that, as in the example, where zones overlap, the applicable zone will depend on the order of the children. BeastMaster's `/beast-zone move-child` command can be used to change the order of the children of a zone.*
 
 > *Note also that for a location to be within a child zone, that location must also be within that child's parent. For a location to be within a zone, it must be within all of that zone's ancestors, all the way up to the root zone.*
 
