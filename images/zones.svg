@@ -19,8 +19,8 @@
     </text>
   </g>
   <g>
-    <rect style="fill: #eedab4" x="302.877" y="38.595" width="208.093" height="203.531"/>
-    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="302.877" y="38.595" width="208.093" height="203.531"/>
+    <rect style="fill: #eedab4" x="303.07" y="78.3545" width="208.447" height="163.194"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="303.07" y="78.3545" width="208.447" height="163.194"/>
   </g>
   <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="308.028" y="234.953">
     <tspan x="308.028" y="234.953">B</tspan>
@@ -43,19 +43,19 @@
   </text>
   <g>
     <g>
-      <ellipse style="fill: #ffc0cb" cx="334.422" cy="108.069" rx="60" ry="60"/>
-      <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="334.422" cy="108.069" rx="60" ry="60"/>
-      <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="334.422" cy="108.069" rx="60" ry="60"/>
+      <ellipse style="fill: #ffc0cb" cx="339.922" cy="85.0696" rx="60" ry="60"/>
+      <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="339.922" cy="85.0696" rx="60" ry="60"/>
+      <ellipse style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" cx="339.922" cy="85.0696" rx="60" ry="60"/>
     </g>
-    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="295.532" y="75.5426">
-      <tspan x="295.532" y="75.5426">A</tspan>
+    <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="301.032" y="52.5427">
+      <tspan x="301.032" y="52.5427">A</tspan>
     </text>
   </g>
   <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" x1="416.926" y1="241.773" x2="501.071" y2="241.773"/>
   <line style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 4; stroke: #000000" x1="511.324" y1="164.345" x2="511.324" y2="230.813"/>
-  <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="474.137" y="254.618">
-    <tspan x="474.137" y="254.618">★</tspan>
-    <tspan x="474.137" y="270.618">L3</tspan>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="449.137" y="178.118">
+    <tspan x="449.137" y="178.118">★</tspan>
+    <tspan x="449.137" y="194.118">L3</tspan>
   </text>
   <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="398.028" y="9.64239">
     <tspan x="398.028" y="9.64239">★</tspan>
@@ -64,5 +64,9 @@
   <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="380.229" y="115.114">
     <tspan x="380.229" y="115.114">★</tspan>
     <tspan x="380.229" y="131.114">L2</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:middle;font-family:sans-serif;font-style:normal;font-weight:normal" x="459.44" y="255.056">
+    <tspan x="459.44" y="255.056">★</tspan>
+    <tspan x="459.44" y="271.056">L4</tspan>
   </text>
 </svg>
