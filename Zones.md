@@ -10,7 +10,7 @@ Zones are volumes of space where the following specific plugin behaviours are af
 
 
 ## Root Zones and the Zone Hierarchy
-Root zones are named after a world and encompass that entire world. They are created automatically by BeastMaster. For example, the Minecraft overworld is a world named "world" and the corresponding zone is also called "world".
+Root zones are named after a world and encompass that entire world. BeastMaster automatically creates a root zone for every loaded world. For example, the Minecraft overworld is a world named "world" and the corresponding zone is also called "world".
 
 Each root zone is the root (highest ancestor) of a parent-child hierarchy of zones in a specific world. Each child zone must be created with reference to a specific parent zone, typically a root zone. (They can have their parent zone changed later, using the `/beast-zone parent` command.) Child zones enclose some subset of the spatial volume of their parent. The parent-child hierarchy is arbitrarily deep; that is, child zones can themselves have children, which can also have children, and so on and so forth.
 
