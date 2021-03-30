@@ -91,12 +91,12 @@ The language has two main elements:
 ### ZSL Predicates
 ZSL supports the following predicates:
 
- * `biome(type)` - Return true if the location is in the specified biome type, which must be specified as a double-quoted string, e.g. `biome("PLAINS")`.
+ * `biome(type)` - Return true if the location is in the specified case-insensitive biome type, which must be specified as a double-quoted string, e.g. `biome("PLAINS")`. The type may contain the wildcard character, `*`, to match zero or more arbitrary characters. For example, `biome("*ocean*")` will match any biome with "ocean" in the name, including the `OCEAN` biome itself.
  * `circle(x,z,radius)` - Return true if the location is within radius blocks of (x,z), e.g. `circle(0.5,0.5,100)`.
  * `donut(x,z,min,max)` - Return true if the location is between min and max blocks of (x,z).
  * `rect(x1,z1,x2,z2)` - Return true if the location is within the rectangle (x1,z1) to (x2,z2).
  * `square(x,z,side)` - Return true if the location is within the square of specified side length centred on (x,z).
- * `wg(name)` - Return true if the location is within the WorldGuard region of the specified name, or "*" to match any region, e.g. `wg("spawn")`.
+ * `wg(name)` - Return true if the location is within the WorldGuard region of the specified case-insensitive name, or "*" to match any region, e.g. `wg("spawn")`. The name may contain the wildcard character, `*`, to match zero or more arbitrary characters. For example, `wg("maze*")` would match any WorldGuard region whose name begins with "maze".
  * `y(min,max)` - Return true if the location Y coordinate is within the range [min,max] (that is, between min and max, inclusive), e.g. `y(10.75,32)`.
 
 > *Note that `wg("*")` is exactly equivalent to the expression `! wg("__global__")`; in both cases, the expression is true if the location is within a WorldGuard region that is not the global region.*
@@ -115,13 +115,13 @@ Higher precedence operators are evaluated before lower precendence ones, rather 
 
 So for example:
 ```
-biome("OCEAN") | !wg("*") & biome("RIVER")
+biome("*OCEAN*") | !wg("*") & biome("RIVER")
 ```
 is evaluated as:
 ```
-biome("OCEAN") | (!(wg("*")) & biome("RIVER"))
+biome("*OCEAN*") | (!(wg("*")) & biome("RIVER"))
 ```
-meaning "either in the OCEAN, or in a RIVER biome where there is no WorldGuard region".
+meaning "either in an ocean biome, or in a RIVER biome where there is no WorldGuard region".
 
 > *Note that the expression `rect(x1,z1,x2,z2) & y(y1,y2)` is equivalent to saying "within the axis-aligned rectangular prism defined by opposite corners (x1,y1,z1) and (x2,y2,z2)".*
 
@@ -191,7 +191,10 @@ To create a zone that encompasses all savanna variants:
 /beast-zone add savannas world biome("SAVANNA") | biome("SAVANNA_PLATEAU") | biome("SHATTERED_SAVANNA") | biome("SHATTERED_SAVANNA_PLATEAU")
 ```
 
-A future version of BeastMaster will add wildcard support for the biome name.
+Using wildcards, a simpler way to define the above zone would be:
+```
+/beast-zone add savannas world biome("*savanna*")
+```
 
 
 ### Example: Intersection and Exclusion of Volumes
@@ -209,13 +212,7 @@ We define zone `far-lands` to mean everywhere more than 2000 blocks from spawn:
 
 Within the `far-lands`, there is a child zone called the `far-mountains`, which is any mountain biome in the `far-lands`:
 ```
-/beast-zone add far-mountains far-lands biome("GRAVELLY_MOUNTAINS") |
-                                        biome("MODIFIED_GRAVELLY_MOUNTAINS") |
-                                        biome("MOUNTAINS") |
-                                        biome("SNOWY_MOUNTAINS") |
-                                        biome("SNOWY_TAIGA_MOUNTAINS") |
-                                        biome("TAIGA_MOUNTAINS") |
-                                        biome("WOODED_MOUNTAINS")
+/beast-zone add far-mountains far-lands biome("*mountains*") 
 ```
 
 The `far-mountains` zone has it's own child zone called the `far-mountain-depths` which is anywhere in the `far-mountains` below Y40, provided that there is no WorldGuard protection region at the location:
