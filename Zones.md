@@ -48,7 +48,7 @@ In the scenario depicted above:
  * Location L1 (marked by the star) is in the `world` zone. There are no child zones at that location, so there is only one possibility.
  * Location L2 is in zone `A`. Zone `B`, and its child `D`, also overlap the location, but `A` is the first child of `world` and takes precedence over any subsequent children.
  * Location L3 is in zone `D`. The children of a zone take precedence over the zone, so `D` takes precedence over `B`. Also, among `B`s children, `D` is listed before `E` and so takes precedence over `E`.
- * Location L4 is in zone `C`. This is because it is outside zone `B`, so none of `B`'s children are checked.
+ * Location L4 is in zone `C`. This is because it is outside zone `B`, so none of `B`'s children are checked. Zone `E` is a circle that overhangs its parent zone, `B`, but only those parts of the circle that overlap the parent `B` will ever be counted as zone `E`.
 
 > *Note that, as in the example, where zones overlap, the applicable zone will depend on the order of the children. BeastMaster's `/beast-zone move-child` command can be used to change the order of the children of a zone.*
 
