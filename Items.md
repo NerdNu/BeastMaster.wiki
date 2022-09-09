@@ -42,15 +42,18 @@ Finally, we tell BeastMaster that the item we are holding should be referred to 
 
 Now that BeastMaster knows what a `scimitar` is, we can use commands to make them appear in the world.
 
-For example, we can specify that all zombie pigmen spawn holding them in both hands:
+For example, we can specify that all zombified piglins spawn holding them in both hands:
 ```
-/beast-mob set pigzombie main-hand scimitar
-/beast-mob set pigzombie off-hand scimitar
+/beast-mob set zombifiedpiglin main-hand scimitar
+/beast-mob set zombifiedpiglin off-hand scimitar
 ```
+
+BeastMaster uses the [EntityType name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of entities from the Bukkit API, omitting underscores, to signify the type of vanilla Minecraft mobs.
+
 
 ## Redefining Items
 
-If, on reflection, we decide that having every pigzombie armed with a sharpness 5 gold sword is a bit much, we can redefine the `scimitar`.
+If, on reflection, we decide that having every zombified piglin armed with a sharpness 5 gold sword is a bit much, we can redefine the `scimitar`.
 
 Let's imagine that some time has passed and we no longer have our original item. We can get one straight out of BeastMaster using the following command:
 ```
@@ -64,9 +67,9 @@ Then we can change the item and redefine `scimitar`:
 ```
 > *Note that we are using `/beast-item redefine` instead of `/beast-item define`. Once an item ID has been defined, BeastMaster won't allow us to `define` the same ID again. This is a simple precaution to prevent us from accidentally redefining an item by mistake.*
 
-And that's it. All pigzombies that spawn from then on will hold the new, slightly less sharp scimitar.
+And that's it. All zombified piglins that spawn from then on will hold the new, slightly less sharp scimitar.
 
-> *Note that because the item definition is separate from the thing using it (in this case `pigzombie`), the latter changed automatically when we changed the former. We didn't have to redefine `pigzombie`.*
+> *Note that because the item definition is separate from the thing using it (in this case `zombifiedpiglin`), the latter changed automatically when we changed the former. We didn't have to redefine `zombifiedpiglin`.*
 
 ***
 Start: [[Home]] ⬩ Previous: [[Command Interface]] ⬩ Next: [[Mobs]]
