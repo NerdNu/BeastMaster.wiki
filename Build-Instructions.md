@@ -21,7 +21,7 @@ mvn install
 
 ### Option 2: Install Pre-Build BlockStore
 
- 1. Download the JAR file from [NerdNu BlockStore releases page](https://www.spigotmc.org/resources/blockstore.19494/).
+ 1. Download the JAR file from [NerdNu BlockStore releases page](https://github.com/NerdNu/BlockStore/releases/).
  1. Install it in the local repository:
    ```
 mvn install:install-file -DgroupId=net.sothatsit -DartifactId=blockstore \
