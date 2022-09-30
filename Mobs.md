@@ -198,7 +198,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `fying-speed` | The `generic.flyingSpeed` [attribute](https://minecraft.gamepedia.com/Attribute) of parrots in some unknown units. Other flying mobs are unaffected by this. | `0.0` to `1024.0` |
 | `follow-range` | The value of the mob's `generic.followRange` [attribute](https://minecraft.gamepedia.com/Attribute), which is how far away (in blocks) a target must get before the mob loses interest. | `0.0` to `2048.0` blocks |
 | `friend-groups` | The set of groups that the mob type refuses to target or damage. The plugin consults the `groups` property of each potential target mob and does not target it if it is a "friend". This property also protects "friends" from accidental damage, for example with projectiles. | A [comma-separated set of strings](Mobs#tag-set-properties). |
-| `fuse-ticks` | The duration in ticks of the fuse of ignited creepers. | `0.0` or more |
+| `fuse-ticks` | The duration in ticks of the fuse of ignited creepers. | `0` or more |
 | `glowing` | Whether the mob is rendered with the glow effect, a glowing white outline. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `glowing-percent` | The percentage chance that a mob will spawn with the glow effect. | `0.0` to `100.0` |
 | `groups` | The set of groups a mob type belongs to. | A [comma-separated set of strings](Mobs#tag-set-properties). |
