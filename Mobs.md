@@ -184,6 +184,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `boots` | The ID of the [Item](Items) in the mob's boots slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `boots-drop-percent` | The percentage chance that the mob will drop its boots on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `breath-seconds` | The number of seconds the mob can hold its breath before it starts to suffocate. | `0.0` or more |
+| `burning-percent` | The percentage chance that a mob will spawn with the appearance of being on fire. The fire does not damage the mob; it is only visual. | `0.0` to `100.0` |
 | `can-despawn` | Whether the mob will despawn when players get too far away. By default, shulkers and named mobs don't despawn. Fox example, to make shulkers despawn, you could do: `/beast-mob set shulker can-despawn yes`. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `charged-percent` | The percentage chance that a creeper is charged. | `0.0` to `100.0` |
 | `chest-plate` | The ID of the [Item](Items) in the mob's chest plate slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
@@ -193,15 +194,20 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [Loot Table](Loot-Tables) ID. |
 | `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
 | `experience` | The integer number of experience points in the XP orb dropped by the mob on death. *(Note that this is not the same as XP levels. Typical hostile overworld mobs drop 5 XP.)* | `0` or more |
+| `explosion-radius` | The explosion power of a creeper, as set by the Spigot API [`setExplosionRadius()`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Creeper.html#setExplosionRadius(int)). This gets serious fast. **Start with a value below 10.** Note that this property does *not* alter the explosion power of *charged* creepers. | `0` to `127` |
 | `fying-speed` | The `generic.flyingSpeed` [attribute](https://minecraft.gamepedia.com/Attribute) of parrots in some unknown units. Other flying mobs are unaffected by this. | `0.0` to `1024.0` |
 | `follow-range` | The value of the mob's `generic.followRange` [attribute](https://minecraft.gamepedia.com/Attribute), which is how far away (in blocks) a target must get before the mob loses interest. | `0.0` to `2048.0` blocks |
 | `friend-groups` | The set of groups that the mob type refuses to target or damage. The plugin consults the `groups` property of each potential target mob and does not target it if it is a "friend". This property also protects "friends" from accidental damage, for example with projectiles. | A [comma-separated set of strings](Mobs#tag-set-properties). |
-| `glowing` | Whether the mob is rendered with a white glowing outline. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
+| `fuse-ticks` | The duration in ticks of the fuse of ignited creepers. | `0.0` or more |
+| `glowing` | Whether the mob is rendered with the glow effect, a glowing white outline. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
+| `glowing-percent` | The percentage chance that a mob will spawn with the glow effect. | `0.0` to `100.0` |
 | `groups` | The set of groups a mob type belongs to. | A [comma-separated set of strings](Mobs#tag-set-properties). |
 | `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater |
 | `helmet` | The ID of the [Item](Items) in the mob's helmet slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `helmet-drop-percent` | The percentage chance that the mob will drop its helmet on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `hurt-teleport-percent` | The percentage chance the mob will teleport away when hurt (playing the `teleport-sound`). This prevents mobs from standing still when the player has the upper hand. Damage below three health points is ignored to allow the mobs to take small falls without teleporting. | `0.0` to `100.0` |
+| `ignited-percent` | The percentage chance that a creeper-based mob will spawn with its fuse lit, i.e. already primed to explode. | `0.0` to `100.0` |
+| `invisible-percent` | The percentage chance that a mob will spawn invisible. Note that this invisibility is not potion-based, so there will be no visible potion swirls. This invisibility does *not* prevent the glow effect from rendering a visible outline. | `0.0` to `100.0` |
 | `leggings` | The ID of the [Item](Items) in the mob's leggings slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `leggings-drop-percent` | The percentage chance that the mob will drop its leggings on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `main-hand` | The ID of the [Item](Items) in the mob's main hand, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to hold. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
