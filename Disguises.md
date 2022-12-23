@@ -9,9 +9,6 @@ Custom mobs can be disguised according to their `disguise` property. Also, proje
 
 Disguise properties are a text description of the disguise as defined by the LibsDisguises plugin. You can find some examples of acceptable descriptions on the [Lib's Disguises Project Page](https://www.spigotmc.org/resources/libs-disguises.32453/) and in the [Lib's Disguises Command Documentation](https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/).
 
-
-## LibsDisguises Help and Testing
-
 LibsDisguises provides a `/dhelp` command that shows help about the properties that can be applied to a particular disguise. These proprties are case-insensitive. They are documented as mixed case (e.g. `setGlowColor`) but you can use all lower-case (`setglowcolor`) if you want.
 
 Some of these properties are specific to the type of entity used for the disguise. For example `/dhelp iron_golem` shows that it has a `setCracks` property that takes a value of type `Golem Cracked`. `/dhelp GolemCracked` shows that it can take one of four values `HEALTH_100`, `HEALTH_75`, `HEALTH_50` and `HEALTH_25`.
