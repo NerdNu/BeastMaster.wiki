@@ -14,7 +14,7 @@ Disguise properties are a text description of the disguise as defined by the Lib
 
 LibsDisguises provides a `/dhelp` command that shows help about the properties that can be applied to a particular disguise. These proprties are case-insensitive. They are documented as mixed case (e.g. `setGlowColor`) but you can use all lower-case (`setglowcolor`) if you want.
 
-Some of those properties are specific to the type of entity used for the disguise. For example `/dhelp iron_golem` shows that it has a `setCracks` property that takes a value of type `Golem Cracked`. `/dhelp GolemCracked` shows that it can take one of four values `HEALTH_100`, `HEALTH_75`, `HEALTH_50` and `HEALTH_25`.
+Some of these properties are specific to the type of entity used for the disguise. For example `/dhelp iron_golem` shows that it has a `setCracks` property that takes a value of type `Golem Cracked`. `/dhelp GolemCracked` shows that it can take one of four values `HEALTH_100`, `HEALTH_75`, `HEALTH_50` and `HEALTH_25`.
 
 You can test a disguise on yourself before applying it to a mob using the `/disguise` command. You can remove that test disguise with `/undisguise`.
 
