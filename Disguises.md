@@ -21,7 +21,7 @@ You can test a disguise on yourself before applying it to a mob using the `/disg
 
 ## Disguise Sounds
 
-When you disguise a mob as some other type of mob, LibsDisguises will player the damage sounds of the latter mob type. You can suppress those sounds by setting the BeastMaster mob property `silent` to true. Then you can specify the melee and projectile damage sounds by setting the BeastMaster `melee-hurt-sound` and `projectile-hurt-sound` properties.
+When you disguise a mob as some other type of mob, LibsDisguises will play the damage sounds of the latter mob type. You can suppress those sounds by setting the BeastMaster mob property `silent` to true. Then you can specify the melee and projectile damage sounds by setting the BeastMaster `melee-hurt-sound` and `projectile-hurt-sound` properties.
 
 
 ## Inanimate Object Disguises
