@@ -2,21 +2,31 @@ Start: [[Home]] ⬩ Previous: [[Potion Sets]] ⬩ Next: [[Objectives]]
 
 ***
  
-Custom mobs can be disguised according to their `disguise` property. Also, projectiles fired by mobs can be disguised by setting the mob type's `projectile-disguise property`.
+Custom mobs can be disguised according to their `disguise` property. Also, projectiles fired by mobs can be disguised by setting the mob type's `projectile-disguise` property.
 
 
 ## Disguise Property Syntax
 
 Disguise properties are a text description of the disguise as defined by the LibsDisguises plugin. You can find some examples of acceptable descriptions on the [Lib's Disguises Project Page](https://www.spigotmc.org/resources/libs-disguises.32453/) and in the [Lib's Disguises Command Documentation](https://www.spigotmc.org/wiki/lib-s-disguises-using-the-commands/).
 
+
+## LibsDisguises Help and Testing
+
 LibsDisguises provides a `/dhelp` command that shows help about the properties that can be applied to a particular disguise. These proprties are case-insensitive. They are documented as mixed case (e.g. `setGlowColor`) but you can use all lower-case (`setglowcolor`) if you want.
 
 Some of those properties are specific to the type of entity used for the disguise. For example `/dhelp iron_golem` shows that it has a `setCracks` property that takes a value of type `Golem Cracked`. `/dhelp GolemCracked` shows that it can take one of four values `HEALTH_100`, `HEALTH_75`, `HEALTH_50` and `HEALTH_25`.
+
+You can test a disguise on yourself before applying it to a mob using the `/disguise` command. You can remove that test disguise with `/undisguise`.
 
 
 ## Disguise Sounds
 
 When you disguise a mob as some other type of mob, LibsDisguises will player the damage sounds of the latter mob type. You can suppress those sounds by setting the BeastMaster mob property `silent` to true. Then you can specify the melee and projectile damage sounds by setting the BeastMaster `melee-hurt-sound` and `projectile-hurt-sound` properties.
+
+
+## Inanimate Object Disguises
+
+In addition to disguising a mob as a different type of mob or a player, LibsDisguises supports disguising entities as `falling_block`s and `dropped_item`s. To use these, you specify the disguise to, for example, `falling_block dirt`.
 
 
 ## Test Mob
@@ -86,17 +96,21 @@ For reasons unknown, setting a custom name on the disguise causes the outer skin
 [[/images/rogue-astronaut.png]]
 
 
-## Example: Falling Blocks
+## Example: Falling Blocks and Dropped Items
 
 A magma block:
 
     /beast-mob set test-mob disguise falling_block magma_block
 
-A glowing chorus flower:
-
-    /beast-mob set test-mob disguise falling_block chorus_flower setglowing
-
 Setting blocks on fire with `setburning` does not seem to work.
+
+A glowing chorus purple flower:
+
+    /beast-mob set test-mob disguise falling_block chorus_flower setglowing setglowcolor dark_purple
+
+A glowing red dropped redstone torch:
+
+    /beast-mob set test-mob disguise dropped_item redstone_torch setglowing setglowcolor red
 
 
 ## Example: Armour Stand Wearing Armour
