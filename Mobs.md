@@ -47,8 +47,6 @@ We can inspect the properties of `ccc` by running `/beast-mob info ccc`:
 
 [[/images/ccc1.png]]
 
-> *Note that the child type, `ccc`, inherited the `entity-type` property from the grandparent type, `zombie`. The `entity-type` property cannot be changed. It's always inherited directly or indirectly from the oldest ancestor, which is always one of the predefined, built-in, vanilla Minecraft mobs and defines the 3-D model of the mob and its basic behaviours. You can, however, change `parent-type` property of custom mobs, and that will change the `entity-type` accordingly.*
-
 If we then set the `health` property of the `ppp` mob type by running `/beast-mob set ppp health 50`:
 
 [[/images/ppp-health.png]]
@@ -81,7 +79,7 @@ After the above command, `ccc` would no longer inherit any properties from `ppp`
 
 
 ## Unset Properties
-There are many properties that *could* be applied to a mob type, but by default they are all unset (with the exception of `entity-type` which is always computed automatically from the oldest ancestor). When a property is not set and a value has not been inherited for that property from any ancestors, BeastMaster just gives you a mob that is identical to a vanilla mob with regard to that property. So, for example, if you don't set `main-hand-drop-percent` for a mob type or any of its ancestors, then the effective main hand drop chance is the vanilla Minecraft default, 8.5%.
+There are many properties that *could* be applied to a mob type, but by default they are all unset (with the exception of `entity-type`). When a property is not set and a value has not been inherited for that property from any ancestors, BeastMaster just gives you a mob that is identical to a vanilla mob with regard to that property. So, for example, if you don't set `main-hand-drop-percent` for a mob type or any of its ancestors, then the effective main hand drop chance is the vanilla Minecraft default, 8.5%.
 
 > *Note that there is no way (currently) to clear a property to the vanilla default in an ancestor that has inherited a non-default property value: `/beast-mob clear <mob-id> <property-id>` makes a property unset, which means it is inherited. If an ancestor sets a value for that property, that value will be inherited.*
 
@@ -192,7 +190,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `death-sound` | The sound played on mob death. | Any [Sound](Mobs#sound-properties). |
 | `disguise` | The disguise applied to the mob in LibsDisguises syntax. | Any [Disguise](Disguises). |
 | `drops` | The ID of a Loot Table that overrides the mob's vanilla drops. | Any [Loot Table](Loot-Tables) ID. |
-| `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. This property cannot be directly set, but will change to match the entity type of the mob's `parent-type`. | Any entity type corresponding to a mob. |
+| `entity-type` | The [EntityType](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) of the vanilla mob that this mob type is based on. | Any entity type corresponding to a mob. |
 | `experience` | The integer number of experience points in the XP orb dropped by the mob on death. *(Note that this is not the same as XP levels. Typical hostile overworld mobs drop 5 XP.)* | `0` or more |
 | `explosion-radius` | The explosion power of a creeper, as set by the Spigot API [`setExplosionRadius()`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Creeper.html#setExplosionRadius(int)). This gets serious fast. **Start with a value below 10.** Note that this property does *not* alter the explosion power of *charged* creepers. | `0` to `127` |
 | `fying-speed` | The `generic.flyingSpeed` [attribute](https://minecraft.gamepedia.com/Attribute) of parrots in some unknown units. Other flying mobs are unaffected by this. | `0.0` to `1024.0` |
