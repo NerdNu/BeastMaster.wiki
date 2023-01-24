@@ -200,7 +200,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `glowing` | Whether the mob is rendered with the glow effect, a glowing white outline. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `glowing-percent` | The percentage chance that a mob will spawn with the glow effect. | `0.0` to `100.0` |
 | `groups` | The set of groups a mob type belongs to. | A [comma-separated set of strings](Mobs#tag-set-properties). |
-| `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or greater |
+| `health` | The health of the mob in half-hearts. Most mobs have 20 half-hearts of health. | `1` or more |
 | `helmet` | The ID of the [Item](Items) in the mob's helmet slot, or the ID of a [Loot Table](Loot-Tables) used to randomly select an item to wear. | An [Item](Items) ID or [Loot Table](Loot-Tables) ID. |
 | `helmet-drop-percent` | The percentage chance that the mob will drop its helmet on death. *(Note that if the mob is wearing an item it picked up, that item is guaranteed to drop.)* | `0.0` to `100.0` |
 | `hurt-teleport-percent` | The percentage chance the mob will teleport away when hurt (playing the `teleport-sound`). This prevents mobs from standing still when the player has the upper hand. Damage below three health points is ignored to allow the mobs to take small falls without teleporting. | `0.0` to `100.0` |
@@ -228,13 +228,13 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `projectile-removed` | If true, removes projectiles launched by the mob on impact, rather than sticking around until despawned. This is useful for removing awkward-looking disguised projectiles. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `show-name-plate` | Whether the mob's name is visible on its name plate when the player is not looking directly at the mob. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `silent` | Prevents the mob from playing its default vanilla sounds. This is useful for disguised mobs that don't sound like their disguise. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
-| `size` | The integer size of a slime or phantom. | `1` or greater. |
+| `size` | The integer size of a slime or phantom. | `1` or more |
 | `slime-can-split` | If `true` or equivalent, a slime spawns smaller slimes upon death. Setting this property to `false` prevents slimes from "splitting". | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
-| `sonic-boom-damage-scale` | Scale factor applied to the damage inflicted by a warden's sonic boom attack, e.g. `0.5` to halve the damage. | `0.0` or greater |
+| `sonic-boom-damage-scale` | Scale factor applied to the damage inflicted by a warden's sonic boom attack, e.g. `0.5` to halve the damage. | `0.0` or more |
 | `spawn-sound` | The sound played when the mob spawns. | Any [Sound](Mobs#sound-properties). |
 | `speed` | The value of the mob's `generic.movementSpeed` [attribute](https://minecraft.gamepedia.com/Attribute). The mob's maximum speed in blocks/second is a bit over 43 times this value, but can be affected by various conditions. See the [Minecraft wiki entry](https://minecraft.gamepedia.com/Attribute) for more information. | `0.0` to `1024.0` |
-| `support-health` | How low the mob's health must be for it to start summoning support mobs. If unset, it is taken to be the mob's maximum health. | `0.0` or higher |
-| `support-health-step` | How much the mob's health must decrease since the last time it spawned support mobs before it will again spawn support mobs. If unset, any health decrease is an opportunity to spawn support mobs. | `0.0` or greater |
+| `support-health` | How low the mob's health must be for it to start summoning support mobs. If unset, it is taken to be the mob's maximum health. | `0.0` or more |
+| `support-health-step` | How much the mob's health must decrease since the last time it spawned support mobs before it will again spawn support mobs. If unset, any health decrease is an opportunity to spawn support mobs. | `0.0` or more |
 | `support-mobs` | The loot table ID or mob type ID that selects mobs to spawn when the mob is damaged. | A [Loot Table](Loot-Tables) ID or [Mob Type](Mobs) ID. |
 | `support-percent` | The percentage chance of spawning support mobs when the mob is damaged. If unset, it is effectively a 100% chance. | `0.0` to `100.0` |
 | `tags` | The set of [scoreboard tags](https://minecraft.gamepedia.com/Commands/tag) to be added to the mob when it spawns. Scoreboard tags can be used to restrict the targets of vanilla Minecraft commands using the `@e[tag=value]` or `@e[tag=!value]` target selectors. | A [comma-separated set of strings](Mobs#tag-set-properties). |
