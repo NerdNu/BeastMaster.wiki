@@ -230,7 +230,7 @@ All mob properties can be set on any mob type, but some properties that are spec
 | `silent` | Prevents the mob from playing its default vanilla sounds. This is useful for disguised mobs that don't sound like their disguise. | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
 | `size` | The integer size of a slime or phantom. | `1` or greater. |
 | `slime-can-split` | If `true` or equivalent, a slime spawns smaller slimes upon death. Setting this property to `false` prevents slimes from "splitting". | ["Truthy" Yes/No values](../wiki/Command-Reference#truthy-yesno-arguments) |
-| `sonic-boom-damage-scale` | Scale factor applied to the damage inflicted by a warden's sonic boom attack, e.g. 0.5 to halve the damage. | `0.0` or greater |
+| `sonic-boom-damage-scale` | Scale factor applied to the damage inflicted by a warden's sonic boom attack, e.g. `0.5` to halve the damage. | `0.0` or greater |
 | `spawn-sound` | The sound played when the mob spawns. | Any [Sound](Mobs#sound-properties). |
 | `speed` | The value of the mob's `generic.movementSpeed` [attribute](https://minecraft.gamepedia.com/Attribute). The mob's maximum speed in blocks/second is a bit over 43 times this value, but can be affected by various conditions. See the [Minecraft wiki entry](https://minecraft.gamepedia.com/Attribute) for more information. | `0.0` to `1024.0` |
 | `support-health` | How low the mob's health must be for it to start summoning support mobs. If unset, it is taken to be the mob's maximum health. | `0.0` or higher |
